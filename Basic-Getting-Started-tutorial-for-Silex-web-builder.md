@@ -1,4 +1,4 @@
-> This tutorial has been started by @jeff3211 [in this issue](https://github.com/silexlabs/Silex/issues/274)
+> This tutorial has been started by [@jeff3211](https://github.com/jeff3211) [in this issue](https://github.com/silexlabs/Silex/issues/274)
 
 ## About Silex
 
