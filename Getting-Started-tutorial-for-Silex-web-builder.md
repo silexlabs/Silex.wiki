@@ -10,6 +10,8 @@ Silex is a basic web builder that anyone can use to create webpages.
 
 The page is built in blocks; text blocks, photos, or image blocks, html blocks, container blocks, all residing inside the insert tab. 
 
+![Silex Website Builder](https://cloud.githubusercontent.com/assets/715377/9028037/8c56c512-396b-11e5-854f-e2b630177cde.png)
+
 ## Text
 
 To begin, click the insert tab and choose what you wish to begin with... Text for example can be built directly in the builder by inserting a text element. You will write your text in the window that pops up as a result of clicking on the insert button and then clicking text. A small box will appear on your page labelled: "new text box". It is a moveable text elements. Click in the center, drag it to the point on your page where you want it to be anchored, then expand it to your desired size by pointing to an edge and dragging the border. The easiest way is to anchor it into it's position to the left hand side of the page (for English languages read left to right) and pointing to the lower right hand corner and dragging the corner down and to the right until the element is the size you desire. Then double click in the middle of the element and the text editing window will pop open for you with the text "new text box" delete that text, then at the top of the element select your size, font, and other text attributes before you begin, or you will have to highlight any text you want to change attributes for.
