@@ -30,3 +30,4 @@ You might be also interested in these issues
 * [templates](https://github.com/silexlabs/Silex/labels/template)
 * [bugs](https://github.com/silexlabs/Silex/labels/bug)
 * [feature requests](https://github.com/silexlabs/Silex/labels/feature)
+* [Silex on wikipedia (EN)](https://en.wikipedia.org/wiki/Silex_website_builder) ([and FR](https://fr.wikipedia.org/wiki/SILEX-RIA))
