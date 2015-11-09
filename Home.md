@@ -25,7 +25,6 @@ Development
 
 You might be also interested in these issues
 
-* [a series of issues marked as "doc"](https://github.com/silexlabs/Silex/labels/doc)
 * [widgets](https://github.com/silexlabs/Silex/labels/widget) 
 * [templates](https://github.com/silexlabs/Silex/labels/template)
 * [bugs](https://github.com/silexlabs/Silex/labels/bug)
