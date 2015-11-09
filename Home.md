@@ -1,4 +1,4 @@
-## Silex v2 documentation
+# Silex v2 documentation
 
 > **This documentation is a collaborative effort**
 
