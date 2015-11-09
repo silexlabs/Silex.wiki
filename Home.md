@@ -1,5 +1,3 @@
-# Silex website builder docs
-
 ## This document is a collaborative effort
 
 This wiki is a collaborative documentation for [Silex](http://www.silex.me). **Click `edit` and start contributing content**, fixing typos, adding screenshots...
