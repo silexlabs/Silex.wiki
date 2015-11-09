@@ -1,6 +1,6 @@
-## Silex website builder docs
+## Silex v2 documentation
 
-### This documentation is a collaborative effort
+> **This documentation is a collaborative effort**
 
 This wiki is a collaborative documentation for [Silex](http://www.silex.me). **Click `edit` and start contributing content**.
 
@@ -10,13 +10,13 @@ Here is what you can do:
 * read these [issues marked as "doc"](https://github.com/silexlabs/Silex/labels/doc) and write wiki pages out of it
 * see this article about [how you can give 5 minutes of your time to Silex](https://github.com/silexlabs/Silex/blob/master/docs/contribute.md)
 
-### Table of content
+## Table of content
 
 Wiki
 
 * [Getting Started tutorial for Silex web builder](Getting Started tutorial for Silex web builder)
 
-### See also
+## See also
 
 You might be also interested in these issues
 
