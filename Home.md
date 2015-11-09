@@ -16,7 +16,7 @@ Wiki
 
 * [Getting Started tutorial for Silex web builder](Getting Started tutorial for Silex web builder)
 
-### Issues
+### See also
 
 You might be also interested in these issues
 
