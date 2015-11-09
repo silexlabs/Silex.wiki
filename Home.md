@@ -15,7 +15,7 @@ Here is what you can do:
 
 User docs
 
-* [Getting Started tutorial for Silex web builder](Getting Started tutorial for Silex web builder)
+* [Getting Started tutorial for Silex website builder](Getting Started tutorial for Silex website builder)
 * [How to contribute to Silex when you are not a coder](Contribute)
 
 Development
