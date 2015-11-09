@@ -12,9 +12,13 @@ Here is what you can do:
 
 ## Table of content
 
-Wiki
+User docs
 
 * [Getting Started tutorial for Silex web builder](Getting Started tutorial for Silex web builder)
+
+Development
+
+* [Change log](Change log)
 
 ## See also
 
