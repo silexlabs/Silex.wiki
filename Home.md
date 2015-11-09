@@ -9,6 +9,7 @@ Here is what you can do:
 * fix typos, add screenshots...
 * read these [issues marked as "doc"](https://github.com/silexlabs/Silex/labels/doc) and write wiki pages out of it
 * see this article about [how you can give 5 minutes of your time to Silex](https://github.com/silexlabs/Silex/blob/master/docs/contribute.md)
+* if you are a developer, look at these [help wanted issues](https://github.com/silexlabs/Silex/labels/help%20wanted)
 
 ## Table of content
 
@@ -25,5 +26,7 @@ Development
 You might be also interested in these issues
 
 * [a series of issues marked as "doc"](https://github.com/silexlabs/Silex/labels/doc)
-* [Silex widgets](https://github.com/silexlabs/Silex/labels/widget) 
-* [templates](https://github.com/silexlabs/Silex/labels/template).
+* [widgets](https://github.com/silexlabs/Silex/labels/widget) 
+* [templates](https://github.com/silexlabs/Silex/labels/template)
+* [bugs](https://github.com/silexlabs/Silex/labels/bug)
+* [feature requests](https://github.com/silexlabs/Silex/labels/feature)
