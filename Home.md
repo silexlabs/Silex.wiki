@@ -8,7 +8,7 @@ Here is what you can do:
 
 * fix typos, add screenshots...
 * read these [issues marked as "doc"](https://github.com/silexlabs/Silex/labels/doc) and write wiki pages out of it
-* see this article about [how you can give 5 minutes of your time to Silex](https://github.com/silexlabs/Silex/blob/master/docs/contribute.md)
+* see this article about how you can [give 5 minutes of your time to Silex](https://github.com/silexlabs/Silex/blob/master/docs/contribute.md)
 * if you are a developer, look at these [help wanted issues](https://github.com/silexlabs/Silex/labels/help%20wanted)
 
 ## Table of content
