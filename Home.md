@@ -1,8 +1,8 @@
 # Silex website builder docs
 
-## Collaborative?
+## This document is a collaborative effort
 
-This wiki is an attempt to make a collaborative documentation for [Silex](http://www.silex.me). Click `edit` and start fixing typos, adding screenshots...
+This wiki is a collaborative documentation for [Silex](http://www.silex.me). **Click `edit` and start contributing content**, fixing typos, adding screenshots...
 
 See [this issue about the documentation effort for Silex](https://github.com/silexlabs/Silex/issues/274).
 
