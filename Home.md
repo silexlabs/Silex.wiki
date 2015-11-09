@@ -2,9 +2,13 @@
 
 ### This documentation is a collaborative effort
 
-This wiki is a collaborative documentation for [Silex](http://www.silex.me). **Click `edit` and start contributing content**, fixing typos, adding screenshots...
+This wiki is a collaborative documentation for [Silex](http://www.silex.me). **Click `edit` and start contributing content**.
 
-See [this issue about the documentation effort for Silex](https://github.com/silexlabs/Silex/issues/274).
+Here is what you can do: 
+
+* fix typos, add screenshots...
+* read these [issues marked as "doc"](https://github.com/silexlabs/Silex/labels/doc) and write wiki pages out of it
+* see this article about [how you can give 5 minutes of your time to Silex](https://github.com/silexlabs/Silex/blob/master/docs/contribute.md)
 
 ### Table of content
 
@@ -12,8 +16,10 @@ Wiki
 
 * [Getting Started tutorial for Silex web builder](Getting Started tutorial for Silex web builder)
 
-Issues
+### Issues
 
-Here is [a series of issues marked as "doc"](https://github.com/silexlabs/Silex/labels/doc)
+You might be also interested in these issues
 
-Also you can have a look at [Silex widgets](https://github.com/silexlabs/Silex/labels/widget) and [templates](https://github.com/silexlabs/Silex/labels/template).
+* [a series of issues marked as "doc"](https://github.com/silexlabs/Silex/labels/doc)
+* [Silex widgets](https://github.com/silexlabs/Silex/labels/widget) 
+* [templates](https://github.com/silexlabs/Silex/labels/template).
