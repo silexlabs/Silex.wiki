@@ -4,7 +4,9 @@
 
 ## Description
 
-Here is where you find all the things I can do for you:
+Here is where you find all the things I can do for you. Please note that the keyboard shortcuts are written beside the menu items.
+
+Here is the menu content:
 
 * File
 
@@ -34,6 +36,18 @@ Here is where you find all the things I can do for you:
   * HTML <head> editor - edit the head section of the HTML page into which your website resides
   * js and css editors - lets you edit the script and styles of your website
   * open file browser - manage your files and assets
+
+* Insert
+
+  * text - with rich text editor, also double click on a text to edit
+  * image - double click to change the image
+  * container - an element similar to a group, into which you can drop other elements
+  * HTML box - an element containing only HTML, double click to edit
+  * page - insert a new page into your website's [[pages]]
+
+* Help
+
+  * multiple useful links
 
 ## Links
 
