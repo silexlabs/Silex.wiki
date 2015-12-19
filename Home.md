@@ -19,11 +19,11 @@ Here is what you can do:
 User docs
 
 * [Getting Started tutorial for Silex website builder](Getting Started tutorial for Silex website builder)
-* [How to contribute to Silex whether you know the code or not](Contribute)
 * [Silex UI](Silex UI)
 
-Development
+Contribute
 
+* [How to contribute to Silex whether you know the code or not](Contribute)
 * [Change log](Change log)
 
 ## See also
