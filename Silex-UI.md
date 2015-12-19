@@ -1,10 +1,10 @@
-## Description
-
-This is me, Silex.
-
 ## Screenshot
 
 ![Silex UI](screenshots/silex-ui.png)
+
+## Description
+
+This is me, Silex.
 
 ## Links
 
