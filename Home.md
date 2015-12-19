@@ -11,6 +11,9 @@ Here is what you can do:
 * see this article about how you can [give 5 minutes of your time to Silex](Contribute)
 * if you are a developer, look at these [help wanted issues](https://github.com/silexlabs/Silex/labels/help%20wanted)
 
+![Silex Website Builder](https://cloud.githubusercontent.com/assets/715377/9028037/8c56c512-396b-11e5-854f-e2b630177cde.png)
+
+
 ## Table of content
 
 User docs
