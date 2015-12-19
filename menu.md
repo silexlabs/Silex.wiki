@@ -26,6 +26,15 @@ Here is where you find all the things I can do for you:
   * rename page
   * delete page
 
+* View
+
+  * preview/preview in responsize - preview your website as the end user will see it
+  * Apollo mode - switch advanced mode on/off, which will show/hide advanced [[properties]]
+  * mobile editor - enter the mobile editor mode, to change how your site will look like on mobile phones
+  * HTML <head> editor - edit the head section of the HTML page into which your website resides
+  * js and css editors - lets you edit the script and styles of your website
+  * open file browser - manage your files and assets
+
 ## Links
 
 * [[silex-ui]]
