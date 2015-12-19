@@ -1,6 +1,6 @@
 # Change log
 
-This is where you will find the recent changes made to Silex
+This is where you will find the recent changes made to Silex. You can also look at the [detailed list of all commits here](https://github.com/silexlabs/Silex/commits/master).
 
 # Jun 2015
 
