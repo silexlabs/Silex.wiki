@@ -16,9 +16,12 @@ Here is what you can do:
 
 ## Table of content
 
-User docs
+Tutorials
 
 * [Getting Started tutorial for Silex website builder](Getting Started tutorial for Silex website builder)
+
+User docs
+
 * [[silex-ui]]
 * [[menu]]
 * [[context-menu]]
