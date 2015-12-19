@@ -1,7 +1,3 @@
-## Screenshot
-
-![Silex UI](screenshots/stage.png)
-
 ## Description
 
 The stage is where you see your website, and you can select, drag and drop the elements. 
@@ -9,6 +5,10 @@ The stage is where you see your website, and you can select, drag and drop the e
 Press shift (↑) and click on an element to select multiple elements. 
 
 Press shift (↑) and drag elements around to keep them aligned.
+
+## Screenshot
+
+![Silex UI](screenshots/stage.png)
 
 ## Links
 
