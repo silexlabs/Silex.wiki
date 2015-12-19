@@ -4,7 +4,7 @@
 
 ## Description
 
-This is a list of icons, which changes depending on what you select on the [[stage]]. Each icon is a shortcut to an element of the main [menu].
+This is a list of icons, which changes depending on what you select on the [[stage]]. Each icon is a shortcut to an element of the main [[menu]].
 
 ## Links
 
