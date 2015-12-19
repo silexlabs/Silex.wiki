@@ -10,6 +10,8 @@ Silex is a basic web builder that anyone can use to create webpages.
 
 The page is built in blocks; text blocks, photos, or image blocks, html blocks, container blocks, all residing inside the insert tab. 
 
+**See [this help section with details about Silex UI](Silex UI).**
+
 ![Silex Website Builder](https://cloud.githubusercontent.com/assets/715377/9028037/8c56c512-396b-11e5-854f-e2b630177cde.png)
 
 ## Text
