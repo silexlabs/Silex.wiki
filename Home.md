@@ -19,7 +19,14 @@ Here is what you can do:
 User docs
 
 * [Getting Started tutorial for Silex website builder](Getting Started tutorial for Silex website builder)
-* [Silex UI](Silex UI)
+* [[silex-ui]]
+* [[menu]]
+* [[context-menu]]
+* [[pages]]
+* [[properties]]
+* [[stage]]
+* [[tip-of-the-day]]
+
 
 Contribute
 
