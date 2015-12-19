@@ -2,10 +2,6 @@
 
 ![Silex UI](screenshots/silex-ui.png)
 
-## Description
-
-This is me, Silex.
-
 ## Links
 
 * [[silex-ui]]
