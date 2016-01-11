@@ -22,7 +22,7 @@ User documentation
 Tutorials
 
 * [Getting Started tutorial for Silex website builder](Getting Started tutorial for Silex website builder)
-* a series of short videos: [insert simple elements](https://www.youtube.com/watch?v=fzscKP0rqAI), [insert video, audio, html forms, and add any embed code to your website including analytics](https://www.youtube.com/watch?v=n-JAXH_XDhg), [play with CSS and preview the changes live](https://www.youtube.com/watch?v=KpqljMFTJZ8), [design the moble version (responsive)](https://www.youtube.com/watch?v=7wVIPL9wVrE), [publish your website online](https://www.youtube.com/watch?v=13MPr7fPr_M)
+* [a series of short videos](https://www.youtube.com/playlist?list=PL1YPyEPU8dDN4shc0WhmoSOvq_qVc1uw7) including: [insert simple elements](https://www.youtube.com/watch?v=fzscKP0rqAI), [insert video, audio, html forms, and add any embed code to your website including analytics](https://www.youtube.com/watch?v=n-JAXH_XDhg), [play with CSS and preview the changes live](https://www.youtube.com/watch?v=KpqljMFTJZ8), [design the moble version (responsive)](https://www.youtube.com/watch?v=7wVIPL9wVrE), [publish your website online](https://www.youtube.com/watch?v=13MPr7fPr_M)
 
 Contribute
 
