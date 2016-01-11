@@ -1,26 +1,15 @@
-# Silex v2 documentation
+# Silex website builder docs
 
 > **This documentation is a collaborative effort**
 
 This wiki is a collaborative documentation for [Silex](http://www.silex.me). **Click `edit` and start contributing content**.
-
-Here is what you can do: 
-
-* fix typos, add screenshots...
-* read these [issues marked as "doc"](https://github.com/silexlabs/Silex/labels/doc) and write wiki pages out of it
-* see this article about how you can [give 5 minutes of your time to Silex](Contribute)
-* if you are a developer, look at these [help wanted issues](https://github.com/silexlabs/Silex/labels/help%20wanted)
 
 ![Silex Website Builder](https://cloud.githubusercontent.com/assets/715377/9028037/8c56c512-396b-11e5-854f-e2b630177cde.png)
 
 
 ## Table of content
 
-Tutorials
-
-* [Getting Started tutorial for Silex website builder](Getting Started tutorial for Silex website builder)
-
-User docs
+User documentation
 
 * [[silex-ui]]
 * [[menu]]
@@ -30,11 +19,17 @@ User docs
 * [[stage]]
 * [[tip-of-the-day]]
 
+Tutorials
+
+* [Getting Started tutorial for Silex website builder](Getting Started tutorial for Silex website builder)
+* a series of short videos: [insert simple elements](https://www.youtube.com/watch?v=fzscKP0rqAI), [insert video, audio, html forms, and add any embed code to your website including analytics](https://www.youtube.com/watch?v=n-JAXH_XDhg), [play with CSS and preview the changes live](https://www.youtube.com/watch?v=KpqljMFTJZ8), [design the moble version (responsive)](https://www.youtube.com/watch?v=7wVIPL9wVrE), [publish your website online](https://www.youtube.com/watch?v=13MPr7fPr_M)
 
 Contribute
 
 * [How to contribute to Silex whether you know the code or not](Contribute)
 * [Change log](Change log)
+* read these [issues marked as "doc"](https://github.com/silexlabs/Silex/labels/doc) and write wiki pages to replace it
+* if you are a developer, look at these [help wanted issues](https://github.com/silexlabs/Silex/labels/help%20wanted)
 
 ## See also
 
