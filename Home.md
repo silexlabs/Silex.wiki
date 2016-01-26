@@ -31,6 +31,13 @@ Contribute
 * read these [issues marked as "doc"](https://github.com/silexlabs/Silex/labels/doc) and write wiki pages to replace it
 * if you are a developer, look at these [help wanted issues](https://github.com/silexlabs/Silex/labels/help%20wanted)
 
+Other articles to move to this wiki (please help!)
+
+* [Silex and HTML](https://github.com/silexlabs/Silex/issues/199)
+* [Silex CSS editor](https://github.com/silexlabs/Silex/issues/184)
+* [Silex and Javascript](https://github.com/silexlabs/Silex/issues/200)
+* [Silex publication process](https://github.com/silexlabs/Silex/issues/238)
+
 ## See also
 
 You might be also interested in these issues
