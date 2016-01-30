@@ -7,9 +7,18 @@ Here is how to help and become a [Silex contributor](https://github.com/silexlab
 ##Start here
 
 * [subscribe to the newsletter](http://eepurl.com/IuNSD) be notified of important news (less than one per month)
-*  [ask questions in the forum](https://github.com/silexlabs/Silex/labels/question)
-* star the project on github (the button is in the top right corner of this page) 
+* rate / like / follow Silex on these sites
+
+  * star the project on github (the button is in the top right corner of this page) 
+  * [CMS critics (no need to sign in)](http://www.cmscritic.com/dir/products/silex/)
+  * [Alternative to (need to sign in with facebook or google or twitter…)](http://alternativeto.net/software/silex-live-web-creation/)
+  * [Share on Facebook](https://www.facebook.com/sharer/sharer.php?u=www.silex.me&t=Silex,%20html%20website%20builder)
+  * [Share on twitter](https://twitter.com/intent/tweet?source=//www.silex.me/&text=Silex,%20html%20website%20builder:%20http://www.silex.me/&via=silexlabs) and [follow us on twitter](https://twitter.com/silexlabs)
+  * [Share on Google+](https://plus.google.com/share?url=http://www.silex.me/) and [follow the Youtube channel](https://www.youtube.com/user/Silexlabs)
+
+
 * watch the project on github so you can be notified when other ask questions in the forum (the button is in the top right corner of this page)
+* [ask questions in the forum](https://github.com/silexlabs/Silex/labels/question)
 * [edit the wiki pages](https://github.com/silexlabs/Silex/wiki) if you discover something!
 
 ##Show us that you like Silex
