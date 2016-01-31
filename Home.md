@@ -4,7 +4,7 @@
 
 This wiki is a collaborative documentation for [Silex](http://www.silex.me). **Click `edit` and start contributing content**.
 
-![Silex Website Builder](https://cloud.githubusercontent.com/assets/715377/9028037/8c56c512-396b-11e5-854f-e2b630177cde.png)
+[![Silex Website Builder](https://cloud.githubusercontent.com/assets/715377/9028037/8c56c512-396b-11e5-854f-e2b630177cde.png)](http://www.silex.me/)
 
 
 ## Table of content
