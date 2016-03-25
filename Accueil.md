@@ -17,7 +17,7 @@ Documentation utilisateur
 * [[Pages]]
 * [[Propriétés]]
 * [[Fenêtre-de-visualisation]]
-* [[Conseil-du-jour]]
+* [[Astuce-du-jour]]
 
 Tutoriels
 
