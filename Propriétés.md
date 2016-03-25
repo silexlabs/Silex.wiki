@@ -21,6 +21,6 @@ border - Ajoute une bordure aux éléments sélectionnés
 * [[menu]]
 * [[context-menu]]
 * [[pages]]
-* [[properties]]
+* [[Propriétés]]
 * [[stage]]
-* [[tip-of-the-day]]
+* [Astuce-du-jour]]
