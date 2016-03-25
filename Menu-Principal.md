@@ -23,38 +23,38 @@ Voici le contenu du menu:
   * Annuler/Retour
   * Supprimer
   * Modifier la sélection - modifier le texte, les images ou le contenu HTML dépends de l'élément sélectionné sur la fenêtre de visualisation [[stage]]
-  * Mofifier avec Pixlr et modifier avec Express - ces modifications sont disponible lorsque vous séléctionnez une image, pour la modifier avec Pixlr [Pixlr tools](https://pixlr.com/)
-  * Positionner au premier plan/à l'arrière plan/Avancer d'un plan/Reculer d'un plan - c'est comme ceci que vous modifer le z-order de vos éléments ou les éléments positionnés dans l'éditeur mobile.
+  * Modifier avec Pixlr et modifier avec Express - ces modifications sont disponible lorsque vous sélectionnez une image, pour la modifier avec Pixlr [Pixlr tools](https://pixlr.com/)
+  * Positionner au premier plan/à l'arrière plan/Avancer d'un plan/Reculer d'un plan - c'est comme ceci que vous modifier le z-order de vos éléments ou les éléments positionnés dans l'éditeur mobile.
   * Renommer la page
   * Supprimer la page
 
 * Affichage
 
   * Pré-visualisation/Pré-visualisation en responsive - pré-visualiser votre site internet comme le visiteur le verra
-  * Mode Apollo - allumer/eteindre le mode avancée, qui va afficher/cacher le mode  [[properties]]
-  * mobile editor - enter the mobile editor mode, to change how your site will look like on mobile phones
-  * HTML <head> editor - edit the head section of the HTML page into which your website resides
-  * js and css editors - lets you edit the script and styles of your website
-  * open file browser - manage your files and assets
+  * Mode Apollo - allumer/éteindre le mode avancée, qui va afficher/cacher le mode  [[properties]]
+  * Éditeur mobile - Accéder à l'éditeur mobile, pour changer la façon dont votre site s'affichera sur mobiles.
+  * HTML <head> éditeur - Modifier la section head de votre page HTML.
+  * Js et éditeur CSS - Modifier les scripts et le CSS de votre site internet.
+  * Ouvrir explorateur de fichiers - Gérer vos fichiers.
 
-* Insert
+* Insérer
 
-  * text - with rich text editor, also double click on a text to edit
-  * image - double click to change the image
-  * container - an element similar to a group, into which you can drop other elements
-  * HTML box - an element containing only HTML, double click to edit
-  * page - insert a new page into your website's [[pages]]
+  * Texte - avec l'éditeur de texte avancée, vous pouvez aussi double cliquez sur le texte pour l'éditer.
+  * Image - Double cliquer pour changer l'image.
+  * Container - un élément similaire à un groupe, dans lequel vous pouvez insérez d'autres éléments.
+  * HTML box - Un élément contenant seulement du HTML, double cliquez pour modifier.
+  * Page - Insérer une nouvelle page [[pages]]
 
-* Help
+* Aide
 
-  * multiple useful links
+  * Liens utiles
 
-## Links
+## Liens
 
 * [[silex-ui]]
-* [[menu]]
-* [[context-menu]]
+* [[Menu-Principal]]
+* [[Menu-Contextuel]]
 * [[pages]]
-* [[properties]]
-* [[stage]]
-* [[tip-of-the-day]]
+* [[Propriétés]]
+* [[Fenêtre-de-visualisation]]
+* [[Conseil-du-jour]]
