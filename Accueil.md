@@ -1,3 +1,5 @@
+English user ? [Have a look here !](https://github.com/silexlabs/Silex/wiki)
+
 # Documentation de l'éditeur de site internet Silex
 
 > **Ce document est une action collaborative**
