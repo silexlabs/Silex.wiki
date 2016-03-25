@@ -40,7 +40,7 @@ Voici le contenu du menu:
 * Insérer
 
   * Texte - avec l'éditeur de texte avancée, vous pouvez aussi double cliquez sur le texte pour l'éditer.
-  * Image - Double cliquer pour changer l'image.
+  * Image - Double cliquez pour changer l'image.
   * Container - un élément similaire à un groupe, dans lequel vous pouvez insérez d'autres éléments.
   * HTML box - Un élément contenant seulement du HTML, double cliquez pour modifier.
   * Page - Insérer une nouvelle page [[pages]]
