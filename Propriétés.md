@@ -23,4 +23,4 @@ border - Ajoute une bordure aux éléments sélectionnés
 * [[pages]]
 * [[Propriétés]]
 * [[stage]]
-* [Astuce-du-jour]]
+* [[Astuce-du-jour]]
