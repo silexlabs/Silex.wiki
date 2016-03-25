@@ -21,7 +21,7 @@ Documentation utilisateur
 
 Tutoriels
 
-* [Introduction aux tutoriels pour le constructeur de site Silex](Introduction aux tutoriels pour le constructeur de site Silex)
+* [Introduction aux tutoriels pour l'éditeur de site Silex](Introduction aux tutoriels pour le constructeur de site Silex)
 * [Une série de courtes vidéos](https://www.youtube.com/playlist?list=PL1YPyEPU8dDN4shc0WhmoSOvq_qVc1uw7) incluant: [Insertion d'éléments simples](https://www.youtube.com/watch?v=fzscKP0rqAI), [Insertion de videos, d'audios, de formulaire HTML, et ajoutez du code à votre site internet tel que analytics](https://www.youtube.com/watch?v=n-JAXH_XDhg), [jouez avec le CSS et pré-visualiser les changements en direct](https://www.youtube.com/watch?v=KpqljMFTJZ8), [concevez la version mobile (responsive)](https://www.youtube.com/watch?v=7wVIPL9wVrE), [publiez votre site internet en ligne](https://www.youtube.com/watch?v=13MPr7fPr_M)
 * [Les vidéos des ateliers que SilexLabs a organisé à Paris (FR)](https://www.youtube.com/playlist?list=PLLW5YfXlahjMnHoiMoUaKRqGZO5V5diWC) pour amener les personnes défavorisées à s'initier au Web Design
 * [Une autre liste de vidéos des ateliers que SilexLabs a organisé à Paris (FR) (https://www.youtube.com/playlist?list=PLLW5YfXlahjNucRoKj4fAal17fNlPmeht) pour amener les personnes défavorisées à s'initier au Web Design.
