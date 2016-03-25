@@ -1,3 +1,5 @@
+Accéder à la [documentation française](https://github.com/silexlabs/Silex/wiki/Accueil)
+
 # Silex website builder docs
 
 > **This documentation is a collaborative effort**
