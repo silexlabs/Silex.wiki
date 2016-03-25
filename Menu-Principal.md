@@ -4,7 +4,7 @@
 
 ## Description
 
-C'est ici que vous allez trouvez tout ce que je peux faire pour toi. Remarquez que les raccourcis claviers sont précisés sous les éléments du menu.
+C'est ici que vous allez trouvez tout ce que je peux faire pour vous. Remarquez que les raccourcis claviers sont précisés sous les éléments du menu.
 
 Voici le contenu du menu:
 
