@@ -1,4 +1,4 @@
-## Capture d'écrans
+## Capture d'écran
 
 ![Silex menu](screenshots/menu.png)
 
