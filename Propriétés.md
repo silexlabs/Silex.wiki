@@ -2,7 +2,7 @@
 
 C'est à cet endroit ci où vous pourrez modifier les proprités des éléments sélectionnés dans l'éditeur :
 
-* advanced mdoe on/off - Affiche les propriétés avancées lorsque ce mode est activé
+* advanced mode on/off - Affiche les propriétés avancées lorsque ce mode est activé
 * position and size - La position et la taille de l'élément
 * visible on - Vous pouvez décidez dans quelle(s) page(s) l'élément sélectionné sera visible. Décochez toutes les pages pour toujours l'afficher
 * link - Permet de créer un lien
