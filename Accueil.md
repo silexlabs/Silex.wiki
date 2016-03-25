@@ -1,4 +1,4 @@
-# Documentation du constructeur de site internet Silex
+# Documentation de l'éditeur de site internet Silex
 
 > **Ce document est une action collaborative**
 
