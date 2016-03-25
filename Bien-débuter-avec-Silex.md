@@ -7,11 +7,12 @@ Cet article a besoin de captures d'écrans et de ré écriture. Connectez-vous e
 Silext est un outil de création de page web statique, que tout le monde peut utiliser afin de créer des pages 
 
 La page est composée de blocs :
-1. Blocs de texte
-2. Bloc de photos
-3. Bloc d'images
-4. Bloc contenant directement du code HTML
-5. Bloc containeur
+
+* Blocs de texte
+* Bloc de photos
+* Bloc d'images
+* Bloc contenant directement du code HTML
+* Bloc containeur
 
 Vous pourrez retrouver tout ces blocs dans l'onglet Insertion 
 
