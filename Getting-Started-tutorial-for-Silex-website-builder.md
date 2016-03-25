@@ -1,19 +1,26 @@
-> This tutorial has been started by [@jeff3211](https://github.com/jeff3211) [in this issue](https://github.com/silexlabs/Silex/issues/274)
+> Ce tutorial a été débuté par [@jeff3211](https://github.com/jeff3211) [](https://github.com/silexlabs/Silex/issues/274)
 
-This article needs screen shots and rewriting. Login and click "edit" to contribute. Ask [here if you need help] (https://github.com/silexlabs/Silex/issues). 
+Cet article a besoin de captures d'écrans et de ré écriture. Connectez-vous et cliquer sur "Editer" pour contribuer. [Demander de l'aide](https://github.com/silexlabs/Silex/issues)
 
-## About Silex
+## A propos de Silex
 
-Silex is a basic web builder that anyone can use to create webpages.
+Silext est un outil de création de page web statique, que tout le monde peut utiliser afin de créer des pages 
 
-The page is built in blocks; text blocks, photos, or image blocks, html blocks, container blocks, all residing inside the insert tab. 
+La page est composée de blocs :
+1. Blocs de texte
+2. Bloc de photos
+3. Bloc d'images
+4. Bloc contenant directement du code HTML
+5. Bloc containeur
 
-**See [this help section with details about Silex UI](Silex UI).**
+Vous pourrez retrouver tout ces blocs dans l'onglet Insertion 
 
-## Text
+**Voir [cette section à propos de l'interface utilisateur](Silex UI).**
 
-To begin, click the insert tab and choose what you wish to begin with... Text for example can be built directly in the builder by inserting a text element. You will write your text in the window that pops up as a result of clicking on the insert button and then clicking text. A small box will appear on your page labelled: "new text box". It is a moveable text elements. Click in the center, drag it to the point on your page where you want it to be anchored, then expand it to your desired size by pointing to an edge and dragging the border. The easiest way is to anchor it into it's position to the left hand side of the page (for English languages read left to right) and pointing to the lower right hand corner and dragging the corner down and to the right until the element is the size you desire. Then double click in the middle of the element and the text editing window will pop open for you with the text "new text box" delete that text, then at the top of the element select your size, font, and other text attributes before you begin, or you will have to highlight any text you want to change attributes for.
-You can add box after box, anywhere you want sized just the way you want, and you can move them around any time you wish, just point to the element and drag... If you size them too small some text may be hidden, expand the box...
+## Texte
+
+Pour commencer, appuyer sur l'onglet Insertion et choisissez avec quoi vous voulez commencer... Le texte peut par exemple être crée directement dans l'outil de construction en insérant un élément de texte. Vous écrivez votre texte dans la fenêtre qui apparaît. Une petite boîte de dialogue va apparaître sur la page, intitulé "new text box". Il s'agit d'un texte que vous pourrez déplacer. Cliquez sur le centre de l'élément, déplacer le à l'endroit souhaité puis agrandissez le à la taille désiré. Afin de l'agrandir, déplacez votre curseur en bas à droite de l'élément, puis cliquer et maintenez votre clic, et augmenter le à la taille désiré. Ensuite, double cliquer au milieu de l'élément et la fenêtre d'édition de texte va apparaître avec un texte déjà pré défini. Effacer ce texte, puis en haut de la fenêtre, sélectionnez la taille désiré, la police et d'autres attributs pour votre texte avant de commencer.
+Vous pouvez rajouter autant d'éléments désiré, à la taille désiré, et vous pouvez les déplacer comme bon vous semble juste en les glissant/déposant. Si vous mettez une taille trop petit, le texte pourrait être caché. Afin d y remédier, ré agrandissez simplement la boîte
 
 ## Graphics
 
