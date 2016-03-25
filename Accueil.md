@@ -14,7 +14,7 @@ Ce Wiki est une documentation collaborative pour [Silex](http://www.silex.me). *
 Documentation utilisateur
 
 * [[Interfaces-Utilisateur-Silex]]
-* [[menu]]
+* [[Menu-Principal]]
 * [[Menu-contextuelle]]
 * [[Pages]]
 * [[Propriétés]]
