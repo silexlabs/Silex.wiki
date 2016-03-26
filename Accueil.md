@@ -15,7 +15,7 @@ Documentation utilisateur
 
 * [[Interfaces-Utilisateur-Silex]]
 * [[Menu-Principal]]
-* [[Menu-contextuelle]]
+* [[Menu-contextuel]]
 * [[Pages]]
 * [[Propriétés]]
 * [[Fenêtre-de-visualisation]]
