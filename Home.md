@@ -5,7 +5,7 @@ Accéder à la [documentation française](https://github.com/silexlabs/Silex/wik
 > **A collaborative effort**: This wiki is a collaborative documentation for [Silex](http://www.silex.me). **Click `edit` and start contributing content**.
 
 > **Live events**: There are several live performances [here on twitch](https://www.twitch.tv/lexoyo/)
-> * In French [tomorrow](https://www.silexlabs.org/event/atelier-silex-ligne-1-webinar-fr/) and April 12(https://www.silexlabs.org/event/atelier-silex-ligne-2-webinar-fr/)
+> * In French [tomorrow](https://www.silexlabs.org/event/atelier-silex-ligne-1-webinar-fr/) and [April 12](https://www.silexlabs.org/event/atelier-silex-ligne-2-webinar-fr/)
 > * In English on [April the 19th](https://www.silexlabs.org/event/silex-webinar-1-eng/) and [April the 26th](https://www.silexlabs.org/event/silex-webinar-2-eng/)
 > 
 > Let's meet online and let the world know about Silex ([twitter](https://twitter.com/silexlabs), [Facebook](https://www.facebook.com/silexlabs), [Diaspora](https://framasphere.org/people/f37438103a9b013250aa2a0000053625))
