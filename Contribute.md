@@ -10,7 +10,6 @@ Here is how to help and become a [Silex contributor](https://github.com/silexlab
 * rate / like / follow Silex on these sites
 
   * star the project on github (the button is in the top right corner of this page) 
-  * [CMS critics (no need to sign in)](http://www.cmscritic.com/dir/products/silex/)
   * [Alternative to (need to sign in with facebook or google or twitter…)](http://alternativeto.net/software/silex-live-web-creation/)
   * [Share on Facebook](https://www.facebook.com/sharer/sharer.php?u=www.silex.me&t=Silex,%20html%20website%20builder)
   * [Share on twitter](https://twitter.com/intent/tweet?source=//www.silex.me/&text=Silex,%20html%20website%20builder:%20http://www.silex.me/&via=silexlabs) and [follow us on twitter](https://twitter.com/silexlabs)
