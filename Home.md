@@ -39,6 +39,7 @@ Contribute
 * [Change log](Change log)
 * read these [issues marked as "doc"](https://github.com/silexlabs/Silex/labels/doc) and write wiki pages to replace it
 * if you are a developer, look at these [help wanted issues](https://github.com/silexlabs/Silex/labels/help%20wanted)
+* here is [[Silex Code of Conduct]]
 
 Other articles to move to this wiki (please help!)
 
