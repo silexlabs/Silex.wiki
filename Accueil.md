@@ -50,5 +50,5 @@ Vous pourriez aussi être intéressé par ces sujets
 * [Silex sur Wikipedia (EN)](https://en.wikipedia.org/wiki/Silex_website_builder) ([and FR](https://fr.wikipedia.org/wiki/SILEX-RIA))
 * [Widgets](https://github.com/silexlabs/Silex/labels/widget) 
 * [templates](https://github.com/silexlabs/Silex/labels/template)
-* [Erreur](https://github.com/silexlabs/Silex/labels/bug)
+* [Erreur](https://github.com/404)
 * [Requête de fonctionnalités](https://github.com/silexlabs/Silex/labels/feature)
