@@ -17,6 +17,7 @@ Accéder à la [documentation française](https://github.com/silexlabs/Silex/wik
 
 User documentation
 
+* [[FAQ]]
 * [[silex-ui]]
 * [[menu]]
 * [[context-menu]]
