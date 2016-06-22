@@ -1,9 +1,10 @@
 Accéder à la [documentation française](https://github.com/silexlabs/Silex/wiki/Accueil)
 
-# Silex website builder docs
+Feel free to ask for help in [github issues](https://github.com/silexlabs/Silex/labels/doc), ([twitter](https://twitter.com/silexlabs), [Facebook](https://www.facebook.com/silexlabs), [Diaspora](https://framasphere.org/people/f37438103a9b013250aa2a0000053625))
 
-> **A collaborative effort**: This wiki is a collaborative documentation for [Silex](http://www.silex.me). **Click `edit` and start contributing content**.
-> Feel free to ask for help in [github issues](https://github.com/silexlabs/Silex/labels/doc), ([twitter](https://twitter.com/silexlabs), [Facebook](https://www.facebook.com/silexlabs), [Diaspora](https://framasphere.org/people/f37438103a9b013250aa2a0000053625))
+This wiki is a collaborative documentation for [Silex](http://www.silex.me). **Click `edit` and start contributing content**.
+
+# Silex website builder docs
 
 [![Silex Website Builder](https://cloud.githubusercontent.com/assets/715377/9028037/8c56c512-396b-11e5-854f-e2b630177cde.png)](http://www.silex.me/)
 
