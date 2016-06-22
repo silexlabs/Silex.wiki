@@ -1,4 +1,4 @@
-Accéder à la [documentation française](https://github.com/silexlabs/Silex/wiki/Accueil)
+> Accéder à la [documentation française](https://github.com/silexlabs/Silex/wiki/Accueil)
 
 Feel free to ask for help in [github issues](https://github.com/silexlabs/Silex/labels/doc), ([twitter](https://twitter.com/silexlabs), [Facebook](https://www.facebook.com/silexlabs), [Diaspora](https://framasphere.org/people/f37438103a9b013250aa2a0000053625))
 
