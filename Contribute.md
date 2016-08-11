@@ -34,6 +34,8 @@ Here is how to help and become a [Silex contributor](https://github.com/silexlab
 
 **Answer questions**. Hunt down people [questions being asked about Silex on github](https://github.com/silexlabs/Silex/issues?labels=question&state=open) and provide a clear answer to their question.
 
+**Help maintain the docs**, use [the questions With the label "doc"](https://github.com/silexlabs/Silex/labels/doc) and add info to [the existing documentation](https://github.com/silexlabs/Silex/wiki)
+
 **Create tutorials**. Create text or video guides and upload them to your favorite video sharing website.
 
 **Create marketing tools**. Create some marketing material such as memes from the 90s, put it online and send it through to us and we will spam social media and other places.
