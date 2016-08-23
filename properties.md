@@ -2,7 +2,7 @@
 
 This is where you can edit the properties of the elements selected on the [[stage]]:
 
-* advanced mdoe on/off - displays advanced properties when on
+* advanced mode on/off - displays advanced properties when on
 * position and size
 * visible on - you can choose the pages where the selected elements are visible, uncheck all for "always visible" 
 * link - link the selected elements to a specific page so that it opens the page when you click on the element(s)
