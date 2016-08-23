@@ -10,40 +10,43 @@ Here is the menu content:
 
 * File
 
-  * new
-  * open
-  * save
-  * save as
-  * publish (see [[Silex publication process]])
-  * settings
+  * New File
+  * Open File...
+  * Save File
+  * Save As...
+  * Publish (see [[Silex publication process]])
+  * Settings...
 
 * Edit
 
-  * copy/paste
-  * undo/redo
-  * delete
-  * edit selection - change text, pictures or HTML content depending on the current selection on the [[stage]]
+  * Copy
+  * Paste
+  * Undo
+  * Redo
+  * Delete Selection
+  * Edit Selection - change text, pictures or HTML content depending on the current selection on the [[stage]]
   * edit with pixlr and edit with express - this is available when you have selected an image, to edit it in [Pixlr tools](https://pixlr.com/)
-  * bring to front/back/forward/backward - this is how you change elements z-order or the element order in mobile editor
-  * rename page
-  * delete page
+  * Bring to Front/Back/Forward/Backward - this is how you change elements z-order or the element order in the mobile editor
+  * Rename Page
+  * Delete Page
 
 * View
 
-  * preview/preview in responsize - preview your website as the end user will see it
+  * Preview - preview your website in your browser as the end user will see it
+  * Preview in Responsize - preview your website in a range of simulated devices to examine performance at differing sizes
   * Apollo mode - switch advanced mode on/off, which will show/hide advanced [[properties]]
-  * mobile editor - enter the mobile editor mode, to change how your site will look like on mobile phones
+  * Mobile editor - enter the mobile editor mode, to change how your site will look like on mobile phones
   * HTML <head> editor - edit the head section of the HTML page into which your website resides
-  * js and css editors - lets you edit the script and styles of your website
-  * open file browser - manage your files and assets
+  * JS and CSS editors - lets you edit the script and styles of your website
+  * Open file browser - manage your files and assets
 
 * Insert
 
-  * text - with rich text editor, also double click on a text to edit
-  * image - double click to change the image
-  * container - an element similar to a group, into which you can drop other elements
-  * HTML box - an element containing only HTML, double click to edit
-  * page - insert a new page into your website's [[pages]]
+  * Text box - with rich text editor, also double click on a text box to edit it
+  * Image... - double click to change the image
+  * Container - an element similar to a group, into which you can drop other elements
+  * HTML box - an element containing only HTML, again double click to edit
+  * New page - insert a new page into your website's [[pages]]
 
 * Help
 
