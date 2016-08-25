@@ -44,12 +44,6 @@ Here is how to help and become a [Silex contributor](https://github.com/silexlab
 
 We have more and more people using the online version of Silex. Here you will find [instructions to install Silex](https://github.com/silexlabs/Silex) on a server you own or on a node.js hosting. If you do so, and you feel like maintaining your server over the years, Silex Labs will help you advertise your Silex instance and attract people.
 
-##Help improve Silex code
-
-**Write Tests**. We are looking forward to build a QA team. Look at [the existing functional tests](https://github.com/silexlabs/Silex/tree/master/test/functional) and search through the issues and wiki for outstanding issues to reproduce with tests.
-
-**Improve security**. Install Silex locally - [instructions provided here](https://github.com/silexlabs/Silex), and attack it, patch and submit a pull request with a fix then let us know before going public.
-
 ##Contribute code and design
 
 It gives you a chance to be helpful to the community and to gain credibility as a person who knows Silex, which is great for building client relationships. After several contributions, you will be added to [Silex contributors page](https://github.com/silexlabs/Silex/blob/master/docs/contributors.md).
@@ -58,4 +52,4 @@ It gives you a chance to be helpful to the community and to gain credibility as 
 
 **Give the community a [free widget](https://github.com/silexlabs/Silex/issues?labels=widget&state=open)**. Show off your programming skills, build a widget and release it as open source. Let us know, we will help you distribute it and advertize it.
 
-**Contribute code**. We are open to contributions to the Silex code. If you find a bug or want to contribute a functionnality, [fork Silex source code](https://github.com/silexlabs/Silex/), follow the readme instructions to run Silex on your computer, make changes and then make [a pull request](https://help.github.com/articles/using-pull-requests). Please respect the comments and style of the rest of the code.
+**Contribute code**. We are open to contributions to the Silex code. If you feel like joining the dev team, [choose one of these issues](https://github.com/silexlabs/Silex/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22), ask questions about it and we will guide you. When you are ready you will want to [fork Silex source code](https://github.com/silexlabs/Silex/), follow the readme instructions to run Silex on your computer, make changes and then make [a pull request](https://help.github.com/articles/using-pull-requests). Please respect the comments and style of the rest of the code.
