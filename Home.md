@@ -9,9 +9,7 @@ This wiki is a collaborative documentation for [Silex](http://www.silex.me). **C
 [![Silex Website Builder](https://cloud.githubusercontent.com/assets/715377/9028037/8c56c512-396b-11e5-854f-e2b630177cde.png)](http://www.silex.me/)
 
 
-## Table of content
-
-User documentation
+## User documentation
 
 * [[FAQ]]
 * [[silex-ui]]
@@ -22,7 +20,7 @@ User documentation
 * [[stage]]
 * [[tip-of-the-day]]
 
-Tutorials
+## Tutorials
 
 * [Getting Started tutorial for Silex website builder](Getting Started tutorial for Silex website builder)
 * [a series of short videos](https://www.youtube.com/playlist?list=PL1YPyEPU8dDN4shc0WhmoSOvq_qVc1uw7) including: [insert simple elements](https://www.youtube.com/watch?v=fzscKP0rqAI), [insert video, audio, html forms, and add any embed code to your website including analytics](https://www.youtube.com/watch?v=n-JAXH_XDhg), [play with CSS and preview the changes live](https://www.youtube.com/watch?v=KpqljMFTJZ8), [design the moble version (responsive)](https://www.youtube.com/watch?v=7wVIPL9wVrE), [publish your website online](https://www.youtube.com/watch?v=13MPr7fPr_M)
@@ -30,7 +28,7 @@ Tutorials
 * [another list of videos of the workshops that Silex Labs gives in Paris (FR)](https://www.youtube.com/playlist?list=PLLW5YfXlahjNucRoKj4fAal17fNlPmeht) to get disadvantaged people started with web design
 
 
-Contribute
+## Contribute
 
 * [How to contribute to Silex whether you know the code or not](Contribute)
 * [Change log](Change log)
@@ -38,7 +36,7 @@ Contribute
 * if you are a developer, look at these [help wanted issues](https://github.com/silexlabs/Silex/labels/help%20wanted)
 * here is [[Silex Code of Conduct]]
 
-Other articles to move to this wiki (please help!)
+## Other articles to move to this wiki (help wanted!)
 
 * [Silex and HTML](https://github.com/silexlabs/Silex/issues/199)
 * [Silex CSS editor](https://github.com/silexlabs/Silex/issues/184)
