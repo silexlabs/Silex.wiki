@@ -11,7 +11,10 @@ This wiki is a collaborative documentation for [Silex](http://www.silex.me). **C
 
 ## User documentation
 
-* [[FAQ]]
+Here is the [[FAQ]]
+
+User interface
+
 * [[silex-ui]]
 * [[menu]]
 * [[context-menu]]
@@ -19,6 +22,10 @@ This wiki is a collaborative documentation for [Silex](http://www.silex.me). **C
 * [[properties]]
 * [[stage]]
 * [[tip-of-the-day]]
+
+Services to which Silex can connect
+
+* [[cloud services to store your data]], e.g. Cozycloud, Owncloud, Dropbox, Github...
 
 ## Tutorials
 
