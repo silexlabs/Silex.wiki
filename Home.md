@@ -25,7 +25,7 @@ User interface
 
 Services to which Silex can connect
 
-* [[cloud services to store your data]], e.g. Cozycloud, Owncloud, Dropbox, Github...
+* [[cloud services to store your data]], e.g. Cozycloud, Owncloud, ftp, Dropbox, Github...
 
 ## Tutorials
 
