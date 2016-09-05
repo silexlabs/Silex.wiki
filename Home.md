@@ -26,7 +26,7 @@ This wiki is a collaborative documentation for [Silex](http://www.silex.me). **C
 * [a series of short videos](https://www.youtube.com/playlist?list=PL1YPyEPU8dDN4shc0WhmoSOvq_qVc1uw7) including: [insert simple elements](https://www.youtube.com/watch?v=fzscKP0rqAI), [insert video, audio, html forms, and add any embed code to your website including analytics](https://www.youtube.com/watch?v=n-JAXH_XDhg), [play with CSS and preview the changes live](https://www.youtube.com/watch?v=KpqljMFTJZ8), [design the moble version (responsive)](https://www.youtube.com/watch?v=7wVIPL9wVrE), [publish your website online](https://www.youtube.com/watch?v=13MPr7fPr_M)
 * [videos of the workshops that Silex Labs gives in Paris (FR)](https://www.youtube.com/playlist?list=PLLW5YfXlahjMnHoiMoUaKRqGZO5V5diWC) to get disadvantaged people started with web design
 * [another list of videos of the workshops that Silex Labs gives in Paris (FR)](https://www.youtube.com/playlist?list=PLLW5YfXlahjNucRoKj4fAal17fNlPmeht) to get disadvantaged people started with web design
-
+* [[contribute to a website hosted on github]]
 
 ## Contribute
 
