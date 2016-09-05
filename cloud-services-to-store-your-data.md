@@ -9,6 +9,7 @@ Among the online "drives", there is a very special one, Github. Initially Github
 1. [collaboration (click here to know more)](https://github.com/silexlabs/Silex/wiki/contribute-to-a-website-hosted-on-github)
 2. [hosting (click here to know more)](https://github.com/silexlabs/Silex/wiki/hosted-a-website-on-github)
 
+Please note that Github is a company and there are conditions to accept when leting them host your data.
 ## Cozycloud
 
 > contribution / help wanted
