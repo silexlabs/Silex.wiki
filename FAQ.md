@@ -1,5 +1,11 @@
 Here are questions asked by first time users and the answers by Silex team. Feel free to add more yourself here or on Social Networks.
 
+> is Silex really free and why?
+
+We are passionate contributors and people who use Silex for personal and professional use. Silex Labs use Silex to teach web design to beginners. We put our efforts together to develop our tool our way.
+
+No hidden cost, no need to monetize you or your users, no business driven decisions. And nobody will prevent you from doing business with Silex nor to add features to it.
+
 > on my first attempt to save a web page I was asked to provide either my Dropbox or FTP user name and password.  I don't want to give up that private information to Silex. I have no assurance that your organization will safeguard that information and not maliciously access my Dropbox or FTP account.  
 
 We do not have access to your Dropbox, we use the OAuth mechanism they provide - notice that when you grant access, you are on dropbox.com
