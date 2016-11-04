@@ -35,3 +35,6 @@ Context menu
 * HTML HEAD editor: **Alt E**
 * Javascript editor: **Alt J**
 * CSS editor: **Alt D**
+
+Pages
+* Add a page: Alt P
