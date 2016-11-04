@@ -1,0 +1,29 @@
+Context menu
+* Edit: **↵**
+* Delete: **SUPPR**
+* Copy: **Ctrl C**
+* Paste: **Ctrl V**
+* Move to top - z-index or position depending on the positioning: **⇧ Alt UP**
+* Move Up: **Alt UP**
+* Move Down: **Alt DOWN**
+* Move to bottom - z-index or position depending on the positioning: **⇧ Alt DOWN**
+
+1st level menu items
+* Undo: **Ctrl Z**
+* Redo: **⇧ Ctrl Z**
+* Preview: **Alt V**
+* Responsize: **⇧ Alt V**
+* Toggle Mobile/Desktop editors: **Alt M**
+
+2nd level menu items
+* Open website: **Ctrl O**
+* Save website: **Ctrl S**
+* Publish: **Alt P**
+* Add Text: **Alt T**
+* Add Image: **Alt I**
+* Add Container: **Alt C**
+* Add Html: **Alt H**
+* Add Section: **Alt S**
+* HTML HEAD editor: **Alt E**
+* Javascript editor: **Alt J**
+* CSS editor: **Alt D**
