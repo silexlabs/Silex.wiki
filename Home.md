@@ -22,6 +22,7 @@ User interface
 * [[properties]]
 * [[stage]]
 * [[tip-of-the-day]]
+* [[keyboard shortcuts]]
 
 Services to which Silex can connect
 
