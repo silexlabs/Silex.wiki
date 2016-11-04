@@ -1,3 +1,11 @@
+Stage
+* Edit: **↵** or double click
+* Delete: **SUPPR**
+* Move with keyboard arrow keys
+* Select multiple: ⇧ + click
+* Move on the same axis: ⇧ + drag/drop
+* Resize and keep proportions: ⇧ + drag/drop
+
 Context menu
 * Edit: **↵**
 * Delete: **SUPPR**
