@@ -15,6 +15,7 @@ Here is the [[FAQ]]
 
 User interface
 
+* [[start a new website]]
 * [[silex-ui]]
 * [[menu]]
 * [[context-menu]]
