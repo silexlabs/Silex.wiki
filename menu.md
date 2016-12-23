@@ -54,11 +54,5 @@ Here is the menu content:
 
 ## Links
 
-* [[silex-ui]]
-* [[menu]]
-* [[context-menu]]
-* [[pages]]
-* [[properties]]
-* [[stage]]
-* [[tip-of-the-day]]
+* see [[Home#user-documentation]] for links to other pages like this one
 
