@@ -16,11 +16,5 @@ This is where you can edit the properties of the elements selected on the [[stag
 
 ## Links
 
-* [[silex-ui]]
-* [[menu]]
-* [[context-menu]]
-* [[pages]]
-* [[properties]]
-* [[stage]]
-* [[tip-of-the-day]]
+* see [[Home#user-documentation]] for links to other pages like this one
 
