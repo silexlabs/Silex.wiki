@@ -6,7 +6,7 @@ This wiki is a collaborative documentation for [Silex](http://www.silex.me). **C
 
 # Silex website builder docs
 
-[![Silex Website Builder](https://cloud.githubusercontent.com/assets/715377/9028037/8c56c512-396b-11e5-854f-e2b630177cde.png)](http://www.silex.me/)
+[![Silex Website Builder](https://cloud.githubusercontent.com/assets/715377/21454062/ad097ba2-c915-11e6-86ff-b6d749a51dca.png)](http://www.silex.me/)
 
 
 ## User documentation
@@ -25,7 +25,7 @@ User interface
 * [[tip-of-the-day]]
 * [[keyboard shortcuts]]
 
-Services to which Silex can connect
+Services which Silex can connect to
 
 * [[cloud services to store your data]], e.g. Cozycloud, Owncloud, ftp, Dropbox, Github...
 
