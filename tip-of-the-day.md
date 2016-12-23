@@ -8,11 +8,5 @@ This will appear only the few first times you use Silex, it links to [these issu
 
 ## Links
 
-* [[silex-ui]]
-* [[menu]]
-* [[context-menu]]
-* [[pages]]
-* [[properties]]
-* [[stage]]
-* [[tip-of-the-day]]
+* see [[Home#user-documentation]] for links to other pages like this one
 
