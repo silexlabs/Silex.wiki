@@ -1,3 +1,5 @@
+> this page needs to be updated with the latest version of Silex (help needed)
+
 ## Description
 
 This is where you can edit the properties of the elements selected on the [[stage]]:
