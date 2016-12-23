@@ -15,8 +15,8 @@ Here is the [[FAQ]]
 
 User interface
 
-* [[silex-ui]]
 * [[Dashboard]] (start a new website)
+* [[Silex Editor|silex-ui]] (edit desktop and mobile version)
 * [[menu]]
 * [[context-menu]]
 * [[pages]]
