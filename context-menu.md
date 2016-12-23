@@ -8,11 +8,5 @@ This is a list of icons, which changes depending on what you select on the [[sta
 
 ## Links
 
-* [[silex-ui]]
-* [[menu]]
-* [[context-menu]]
-* [[pages]]
-* [[properties]]
-* [[stage]]
-* [[tip-of-the-day]]
+* see [[Home#user-documentation]] for links to other pages like this one
 
