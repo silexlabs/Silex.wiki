@@ -24,6 +24,7 @@ Context menu
 * Toggle Mobile/Desktop editors: **Alt M**
 
 2nd level menu items
+* Open Dashboard: **Alt N**
 * Open website: **Ctrl O**
 * Save website: **Ctrl S**
 * Publish: **Alt P**
