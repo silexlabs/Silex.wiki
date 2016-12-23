@@ -14,11 +14,5 @@ Double click on a text, HTML box or image to open an editor and change it.
 
 ## Links
 
-* [[silex-ui]]
-* [[menu]]
-* [[context-menu]]
-* [[pages]]
-* [[properties]]
-* [[stage]]
-* [[tip-of-the-day]]
+* see [[Home#user-documentation]] for links to other pages like this one
 
