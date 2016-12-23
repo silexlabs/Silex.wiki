@@ -13,11 +13,5 @@ In mobile editor, use the keyboard arrow keys to move elements up/down in their 
 
 ## Links
 
-* [[Dashboard]] (start a new website)
-* [[menu]]
-* [[context-menu]]
-* [[pages]]
-* [[properties]]
-* [[stage]]
-* [[tip-of-the-day]]
-* [[keyboard shortcuts]]
+* see [[Home#user-documentation]] for links to other pages like this one
+
