@@ -8,3 +8,8 @@ Here you can do these actions
 * Select a template and start adding your content in a pre-made, ready to use website
 
 These actions will lead you to [the main interface of Silex, the editor](https://github.com/silexlabs/Silex/wiki/Silex-UI), where you will be able to edit a website. You can find [more help in the wiki pages](https://github.com/silexlabs/Silex/wiki/).
+
+## Links
+
+* see [[Home#user-documentation]] for links to other pages like this one
+
