@@ -17,6 +17,7 @@ User interface
 
 * [[Dashboard]] (start a new website)
 * [[Silex Editor|silex-ui]] (edit desktop and mobile version)
+* [[Silex building blocks: the different types of elements|silex-elements]]
 * [[menu]]
 * [[context-menu]]
 * [[pages]]
