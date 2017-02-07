@@ -12,3 +12,14 @@ The different types of elements:
 You can add elements with the "+" [[menu]]
 
 ![the + menu](https://cloud.githubusercontent.com/assets/6483546/22599370/0010270a-ea37-11e6-94e2-1178f6c2cebd.png)
+
+### Sections
+
+Sections make it possible to do the following
+
+* header/footer pattern
+* stripes layouts like in these [great website designs](http://www.land-of-web.com/inspiration/web-design/eye-catching-website-designs-based-on-horizontal-stripe-layout.html)
+* hero images (see [wikipedia definition of hero images here](https://en.wikipedia.org/wiki/Hero_image))
+* websites with pages of different height
+* rearrange content (move sections up/down with keyboard arrow keys)
+
