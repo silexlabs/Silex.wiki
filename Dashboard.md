@@ -9,7 +9,7 @@ Here you can do these actions
 
 These actions will lead you to [the main interface of Silex, the editor](https://github.com/silexlabs/Silex/wiki/Silex-UI), where you will be able to edit a website. You can find [more help in the wiki pages](https://github.com/silexlabs/Silex/wiki/).
 
-## Screenshots
+## Usage
 
 Here is how to use the Dashboard to edit a template:
 
