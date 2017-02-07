@@ -23,3 +23,4 @@ Sections make it possible to do the following
 * websites with pages of different height
 * rearrange content (move sections up/down with keyboard arrow keys)
 
+> help wanted: tutorials for each possibility, e.g. "websites with pages of different height", ask in [the forum](https://github.com/silexlabs/Silex/issues) to know more
