@@ -8,6 +8,7 @@ The different types of elements:
 * HTML box
 * Container
 * Sections
+* Components
 
 You can add elements with the "+" [[menu]]
 
@@ -32,3 +33,15 @@ Sections are meant to do the following
 * rearrange content (move sections up/down with keyboard arrow keys)
 
 > help wanted: tutorials for each possibility, e.g. "websites with pages of different height", ask in [the forum](https://github.com/silexlabs/Silex/issues) to know more
+
+## Components
+
+Components are like elements in that they can be added to the stage and manipulated like the base elements, e.g. the text box.
+
+A component is based on an element, but it adds special functionality. It has additional parameters which depend on the component, e.g. a list of images for a slideshow.
+
+Components are [defined here in Silex code base](https://github.com/silexlabs/Silex/tree/develop/src/components), they are made of two files:
+* a template file (.ejs) which contains HTML code (it may include Javascript and CSS)
+* a yaml file (.yml) which holds all the info about the component, the description of its parameters, etc
+
+Silex uses [Prodotype](https://github.com/lexoyo/Prodotype) to compile the components and create the UI to edit it.
