@@ -15,7 +15,15 @@ You can add elements with the "+" [[menu]]
 
 ### Sections
 
-Sections make it possible to do the following
+Sections have a background and a foreground, which are both containers in which you can drop elements and which you can style as you like. The background container is 100% width and behind the foreground. The foreground container is centered and you can change its width in with the mouse like any container. 
+
+![screenshot from 2017-03-01 13-43-37](https://cloud.githubusercontent.com/assets/6483546/23460325/2303f9aa-fe85-11e6-956e-df257d5d3462.png)
+
+There is a way to force the width of the foreground container of all sections of the website: got to settings and "website width".
+
+![screenshot from 2017-03-01 13-42-24](https://cloud.githubusercontent.com/assets/6483546/23460333/2eee5486-fe85-11e6-88bd-8e61904f1d72.png)
+
+Sections are meant to do the following
 
 * header/footer pattern
 * stripes layouts like in these [great website designs](http://www.land-of-web.com/inspiration/web-design/eye-catching-website-designs-based-on-horizontal-stripe-layout.html)
