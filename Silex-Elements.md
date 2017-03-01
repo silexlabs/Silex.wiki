@@ -13,7 +13,7 @@ You can add elements with the "+" [[menu]]
 
 ![the + menu](https://cloud.githubusercontent.com/assets/6483546/22599370/0010270a-ea37-11e6-94e2-1178f6c2cebd.png)
 
-### Sections
+## Sections
 
 Sections have a background and a foreground, which are both containers in which you can drop elements and which you can style as you like. The background container is 100% width and behind the foreground. The foreground container is centered and you can change its width in with the mouse like any container. 
 
