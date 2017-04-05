@@ -39,10 +39,27 @@ We have more and more people using the online version of Silex. You can [host](h
 
 This is a great chance to give back to the open source community, develop skills, and to gain credibility as a Silex pro, which is great for building client relationships and beefing up your portfolio. After several contributions, you will be added to the Silex [contributors](https://github.com/silexlabs/Silex/blob/master/docs/contributors.md) page.
 
-**Build a free [template](https://github.com/silexlabs/Silex/issues?labels=template&state=open)** - Show off your creative skills or just release an unsold work with a creative commons license. Let us know so we can help you distribute and advertise it.
+**Build a [template](https://github.com/silexlabs/Silex/issues?labels=template&state=open)** - Show off your creative skills or just release an unsold work with a creative commons license. Let us know so we can help you distribute and advertise it.
 
-**Create a free [widget](https://github.com/silexlabs/Silex/issues?labels=widget&state=open)** - Show off your programming skills by building a widget and releasing it as open source. Tell us about it so we can help get the word out.
+**Create a [widget](https://github.com/silexlabs/Silex/issues?labels=widget&state=open)** - Show off your programming skills by building a widget and releasing it as open source. Tell us about it so we can help get the word out.
 
-**Write Code** - We are open to contributions to the Silex code. If you would like to join the dev team, choose one of these [issues](https://github.com/silexlabs/Silex/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22). Ask questions about it so we can help you. When you are ready, you will [fork](https://github.com/silexlabs/Silex/) the Silex source code. Follow the [readme](https://github.com/silexlabs/Silex/blob/develop/readme.md) instructions to run Silex on your computer, make your changes, and then make a [pull](https://help.github.com/articles/using-pull-requests) request. Please respect the comments and style of the rest of the code.
+**Write Code** - We are open to contributions to the Silex code. If you would like to join the dev team, pick from:
+* [help wanted issue](https://github.com/silexlabs/Silex/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) 
+* [Feature Request](https://github.com/silexlabs/Silex/labels/feature)
+* [bug](https://github.com/silexlabs/Silex/labels/bug)
+
+Ask questions, we're happy to help. When you are ready, you will [fork](https://github.com/silexlabs/Silex/) the Silex source code. Follow the [readme](https://github.com/silexlabs/Silex/blob/develop/readme.md) instructions to run Silex on your computer, make your changes, and then make a [pull](https://help.github.com/articles/using-pull-requests) request. Please respect the comments and style of the rest of the code. Here is our [Code of Conduct](Silex-Code-of-Conduct)
+
+
+## Help Organize
+
+Here are some articles that need to be moved to this wiki:
+
+* [Silex and HTML](https://github.com/silexlabs/Silex/issues/199)
+* [Silex CSS editor](https://github.com/silexlabs/Silex/issues/184)
+* [Silex and Javascript](https://github.com/silexlabs/Silex/issues/200)
+* [Silex publication process](https://github.com/silexlabs/Silex/issues/238)
+
+## Thank You!
 
 We really appreciate having you involved! We depend on your help to continue to improve this open source project. Do not hesitate to contact us by email, contact[at]silexlabs[dot]org.
