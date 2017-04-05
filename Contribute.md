@@ -1,55 +1,48 @@
-#Contribute to Silex
+# Contribute to Silex
 
-We really appreciate having you involved! Do not hesitate to contact us by email, contact[at]silexlabs[dot]org
+Here are some ways for you to help out and maybe even become an official Silex [contributor](https://github.com/silexlabs/Silex/blob/master/docs/contributors.md). For people wanting to invest a significant amount of time, there are also open positions on the team.
 
-Here is how to help and become a [Silex contributor](https://github.com/silexlabs/Silex/blob/master/docs/contributors.md). For people wanting to invest a significant amount of time, there are also [open positions in Silex team](https://github.com/silexlabs/Silex/issues?labels=help+wanted&state=open)
+## Stay Informed
+* [Subscribe](http://eepurl.com/IuNSD) to our newsletter to be notified of important news (less than one per month)
+* Star and Watch the project on GitHub (buttons in the top right corner of this page)  
+* [Subscribe](https://www.youtube.com/user/Silexlabs) to our YouTube channel 
+* Help us build up our documentation by asking a question on the [forum](https://github.com/silexlabs/Silex/labels/question)
 
-##Start here
-
-* [subscribe to the newsletter](http://eepurl.com/IuNSD) be notified of important news (less than one per month)
-* rate / like / follow Silex on these sites
-
-  * star the project on github (the button is in the top right corner of this page) 
-  * [Alternative to (need to sign in with facebook or google or twitter…)](http://alternativeto.net/software/silex-live-web-creation/)
-  * [Share on Facebook](https://www.facebook.com/sharer/sharer.php?u=www.silex.me&t=Silex,%20html%20website%20builder)
-  * [Share on twitter](https://twitter.com/intent/tweet?source=//www.silex.me/&text=Silex,%20html%20website%20builder:%20http://www.silex.me/&via=silexlabs) and [follow us on twitter](https://twitter.com/silexlabs)
-  * [Share on Google+](https://plus.google.com/share?url=http://www.silex.me/) and [follow the Youtube channel](https://www.youtube.com/user/Silexlabs)
+## Show Silex Some Love
+ * [Recommend](http://alternativeto.net/software/silex-live-web-creation/) us on AlternativeTo
+  * [Share](https://www.facebook.com/sharer/sharer.php?u=www.silex.me&t=Silex,%20html%20website%20builder) and [like](https://www.facebook.com/silexlabs/) us on Facebook
+  * [Share](https://twitter.com/intent/tweet?source=//www.silex.me/&text=Silex,%20html%20website%20builder:%20http://www.silex.me/&via=silexlabs) and [follow](https://twitter.com/silexlabs) us on Twitter
+  * [Share](https://plus.google.com/share?url=http://www.silex.me/) us on Google+ 
+  * **Share Silex with the ones you love** - If you tell someone about Silex and they release a website, we'll send you a free t-shirt!
+  * **Get the word out** - If you're talking about Silex in public, let us know and we will send you stickers!
 
 
-* watch the project on github so you can be notified when other ask questions in the forum (the button is in the top right corner of this page)
-* [ask questions in the forum](https://github.com/silexlabs/Silex/labels/question)
-* [edit the wiki pages](https://github.com/silexlabs/Silex/wiki) if you discover something!
+## Share knowledge
 
-##Show us that you like Silex
+**Answer Questions** - Find questions about Silex on [github](https://github.com/silexlabs/Silex/issues?labels=question&state=open) and provide clear and helpful answers.
 
-**Share Silex with the ones you love**. If someone you have informed about Silex releases a website, claim your free t-shirt :)
+**Update and Maintain our Docs** - [Grab a question](https://github.com/silexlabs/Silex/labels/doc) with the "doc" label and add details to our existing [documentation](https://github.com/silexlabs/Silex/wiki). If you see any other issues in the docs, please feel free to edit them.
 
-**Get the word out**. When you talk about Silex in public, let us know and we will send you stickers!
+**Create Tutorials** - Create text or video guides and upload them to your favorite video sharing website.
 
-**Organize your Event**. Are you active in your local web design community? Whether you're hosting a local Silex meetup, or demoing what Silex can do, let us know how we can help.
+**Create Marketing Tools** - Create some fun marketing material, like a meme for example. Send it to us so we can help share. 
 
-**Write articles and blog posts**. Do not hesitate to draft a blog post and email it through, if we like it we will publish it on Silex Labs blog. Alternatively self publish on your own blog and bump us and we will help promote it.
+**Organize an Event** - Are you active in your local web design community? If you want to host a local Silex Meetup or demo, let us know how we can support you.
 
-##Share knowledge
+**Write Articles and Blog Posts** - If you're interested in writing a blog for Silex, please do so and share it with us. If we like it, we will publish it on the Silex Labs blog. Alternatively, self publish on your own blog and tag us so we can help promote it.
 
-**Answer questions**. Hunt down people [questions being asked about Silex on github](https://github.com/silexlabs/Silex/issues?labels=question&state=open) and provide a clear answer to their question.
+## Host an instance of Silex
 
-**Help maintain the docs**, use [the questions With the label "doc"](https://github.com/silexlabs/Silex/labels/doc) and add info to [the existing documentation](https://github.com/silexlabs/Silex/wiki)
+We have more and more people using the online version of Silex. You can [host](https://github.com/silexlabs/Silex) an instance of Silex on your own server or on node.js. If you do so, and plan to maintain your server long term, Silex Labs will help you attract business by advertising your Silex instance.
 
-**Create tutorials**. Create text or video guides and upload them to your favorite video sharing website.
+## Contribute Code and Designs
 
-**Create marketing tools**. Create some marketing material such as memes from the 90s, put it online and send it through to us and we will spam social media and other places.
+This is a great chance to give back to the open source community, develop skills, and to gain credibility as a Silex pro, which is great for building client relationships and beefing up your portfolio. After several contributions, you will be added to the Silex [contributors](https://github.com/silexlabs/Silex/blob/master/docs/contributors.md) page.
 
-##Host an instance of Silex
+**Build a free [template](https://github.com/silexlabs/Silex/issues?labels=template&state=open)** - Show off your creative skills or just release an unsold work with a creative commons license. Let us know so we can help you distribute and advertise it.
 
-We have more and more people using the online version of Silex. Here you will find [instructions to install Silex](https://github.com/silexlabs/Silex) on a server you own or on a node.js hosting. If you do so, and you feel like maintaining your server over the years, Silex Labs will help you advertise your Silex instance and attract people.
+**Create a free [widget](https://github.com/silexlabs/Silex/issues?labels=widget&state=open)** - Show off your programming skills by building a widget and releasing it as open source. Tell us about it so we can help get the word out.
 
-##Contribute code and design
+**Write Code** - We are open to contributions to the Silex code. If you would like to join the dev team, choose one of these [issues](https://github.com/silexlabs/Silex/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22). Ask questions about it so we can help you. When you are ready, you will [fork](https://github.com/silexlabs/Silex/) the Silex source code. Follow the [readme](https://github.com/silexlabs/Silex/blob/develop/readme.md) instructions to run Silex on your computer, make your changes, and then make a [pull](https://help.github.com/articles/using-pull-requests) request. Please respect the comments and style of the rest of the code.
 
-It gives you a chance to be helpful to the community and to gain credibility as a person who knows Silex, which is great for building client relationships. After several contributions, you will be added to [Silex contributors page](https://github.com/silexlabs/Silex/blob/master/docs/contributors.md).
-
-**Give the community a [free template](https://github.com/silexlabs/Silex/issues?labels=template&state=open)**. Show off your creative skills, or just release an unsold work with a creative commons license. Let us know, we will help you distribute it and advertize it.
-
-**Give the community a [free widget](https://github.com/silexlabs/Silex/issues?labels=widget&state=open)**. Show off your programming skills, build a widget and release it as open source. Let us know, we will help you distribute it and advertize it.
-
-**Contribute code**. We are open to contributions to the Silex code. If you feel like joining the dev team, [choose one of these issues](https://github.com/silexlabs/Silex/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22), ask questions about it and we will guide you. When you are ready you will want to [fork Silex source code](https://github.com/silexlabs/Silex/), follow the readme instructions to run Silex on your computer, make changes and then make [a pull request](https://help.github.com/articles/using-pull-requests). Please respect the comments and style of the rest of the code.
+We really appreciate having you involved! We depend on your help to continue to improve this open source project. Do not hesitate to contact us by email, contact[at]silexlabs[dot]org.
