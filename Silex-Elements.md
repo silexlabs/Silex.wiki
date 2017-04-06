@@ -8,11 +8,11 @@ Think of Silex elements as building blocks. You use them to create your website 
 
 
 ### Base Elements:
-* [Text](#Text) 
-* [Images](#Images)
-* [Containers](#Containers)
-* [HTML](#HTML)
-* [Sections](#Sections)
+* [Text](#text) 
+* [Images](#images)
+* [Containers](#containers)
+* [HTML](#html)
+* [Sections](#sections)
 
 ![the + menu](https://cloud.githubusercontent.com/assets/6483546/22599370/0010270a-ea37-11e6-94e2-1178f6c2cebd.png)
 
