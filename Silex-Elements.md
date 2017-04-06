@@ -20,11 +20,11 @@ Think of Silex elements as building blocks. You use them to create your website 
 * [Components](#Components)
 
 
-## Text
+### Text
 
-## Images
+### Images
 
-## Containers
+### Containers
 
 
 *Tip*: You can force the width of the foreground containers for all sections of the website: 
@@ -33,10 +33,10 @@ Think of Silex elements as building blocks. You use them to create your website 
 
 ![screenshot from 2017-03-01 13-42-24](https://cloud.githubusercontent.com/assets/6483546/23460333/2eee5486-fe85-11e6-88bd-8e61904f1d72.png)
 
-## HTML
+### HTML
 
 
-## Sections
+### Sections
 
 Sections have a background and a foreground, which are both containers in which you can drop elements and which you can style as you like. The background container is 100% width and behind the foreground. The foreground container is centered within the background container. You can change its width just as you would with any other container. 
 
@@ -50,9 +50,9 @@ Sections are designed to be used for:
 * Websites containing pages of different heights
 * Easy rearranging of content - move sections up/down with keyboard arrow keys
 
-> help wanted: tutorials for each possibility, e.g. "websites with pages of different height", ask in [the forum](https://github.com/silexlabs/Silex/issues) to know more
+> help wanted: Add tutorials for the options above - ask in the [forum](https://github.com/silexlabs/Silex/issues) to learn more
 
-## Components
+### Components
 
 Components are like elements in that they can be added to the stage and manipulated like the base elements, e.g. the text box.
 
@@ -64,6 +64,7 @@ A component is based on an element, but it adds special functionality. It has ad
 
 Silex uses [Prodotype](https://github.com/lexoyo/Prodotype) to compile the components and create and edit the UI.
 
+## More About Elements
 
 ### Adding an Element
 You can add an element by simply pressing the "+" from the left vertical menu bar in the [editor](https://editor.silex.me/).
