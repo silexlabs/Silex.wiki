@@ -20,7 +20,7 @@ But remember, Silex is open source so you can host it yourself and keep your dat
 ### Why am I routed to GitHub when I select the help menu? I want to ask a question, but I don't want to have to log into GitHub. 
 
 If you don't want to ask on GitHub, you can ask on [Twitter](https://twitter.com/silexlabs) or 
-[Facebook](https://www.facebook.com/silexlabs) or even [email](contact@silexlabs.org) us.
+[Facebook](https://www.facebook.com/silexlabs) or even email us at contact[at]silexlabs[dot]org.
 
 ### Will you sell my personal information or the information of my site visitors? 
 
