@@ -12,7 +12,7 @@ Next open the [Silex project](https://github.com/silexlabs/www.silex.me) in GitH
 
 
 
-## Open your copy of Silex
+## Open your copy of silex.me
 
 Go to silex editor, in the `File` menu click on `open`. It will open a dialog like this one:
 
@@ -28,7 +28,7 @@ Click on `www.silex.me` and then click on `gh-pages` and then click on `editable
 
 ![editing www.silex.me with silex](https://cloud.githubusercontent.com/assets/715377/18255346/20d2ae4a-73a9-11e6-8039-5c27bb1c2518.png)
 
-## Edit your copy of www.silex.me
+## Edit your copy of silex.me
 
 Now make the changes you want and save the website. The changes will not be live on www.silex.me, don't worry!
 
@@ -38,7 +38,7 @@ Check that everything is ok on the published site - click the link:
 
 ![after publication](https://cloud.githubusercontent.com/assets/715377/18255464/206f3d64-73aa-11e6-8794-47349b98c919.png)
 
-## Contribute changes to the authors
+## Submit your pull request
 
 Go back to the GitHub [Silex Project Page](https://github.com/silexlabs/www.silex.me). Click on the "pull request" button:
 
