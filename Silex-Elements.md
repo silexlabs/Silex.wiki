@@ -58,11 +58,17 @@ Components are like elements in that they can be added to the stage and manipula
 
 A component is based on an element, but it adds special functionality. It has additional parameters which depend on the component, e.g. a list of images for a slideshow.
 
-[Components](https://github.com/silexlabs/Silex/tree/develop/src/components) are made of two files:
+So the components can be added the same way ("+" menu) and they also have properties (editable with [property panel](https://github.com/silexlabs/Silex/wiki/properties)). But they also have parameters, which can be changed with the params panel. Double click on a component to display the params panel.
+
+#### Technical overview of Silex components 
+
+In Silex, components are made of two files:
 * a template file (.ejs) which contains HTML code (it may include Javascript and CSS)
 * a yaml file (.yml) which holds all the info about the component, the description of its parameters, etc
 
-Silex uses [Prodotype](https://github.com/lexoyo/Prodotype) to compile the components and create and edit the UI.
+See the [component files in Silex source code](https://github.com/silexlabs/Silex/tree/develop/src/components).
+
+Silex uses [Prodotype](https://github.com/lexoyo/Prodotype) to compile the components and to create the UI which allows you to edit their parameters.
 
 ## More About Elements
 
