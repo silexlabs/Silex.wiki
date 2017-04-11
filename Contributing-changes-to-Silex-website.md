@@ -1,18 +1,18 @@
-Silex uses online "drives" (or cloud services) to store your files, [read more here](cloud-services-to-store-your-data).
+Silex uses online "drives" (or cloud services) for [data storage](data-storage).
 
-To benefit Github contribution features is easy with Silex. Let's take the example of someone who would like to contribute to [Silex official website](http://www.silex.me/) which is hosted on Github pages and has [its files here](https://github.com/silexlabs/www.silex.me).
+Contributing to Silex is easy with Github. Here are the steps you need to take to contribute to the [Silex website](http://www.silex.me/) project.
 
 ## Fork
 
-Create an account or log in in [github.com](https://github.com/).
+Create an account or log in to [GitHub](https://github.com/).
 
-Then go to this page: https://github.com/silexlabs/www.silex.me and click the "Fork" button
+Next open the [Silex project](https://github.com/silexlabs/www.silex.me) and click the "Fork" button. This will create a copy of Silex website in your Github account.
 
 ![fork button on github](https://github-images.s3.amazonaws.com/help/bootcamp/Bootcamp-Fork.png)
 
-This will create a copy of Silex website in your Github account.
 
-## Open your copy of www.silex.me
+
+## Open your copy of Silex
 
 Go to silex editor, in the `File` menu click on `open`. It will open a dialog like this one:
 
@@ -40,7 +40,7 @@ Check that everything is ok on the published site - click the link:
 
 ## Contribute changes to the authors
 
-[Go back to github where you started, here](https://github.com/silexlabs/www.silex.me). Click on the "pull request" button:
+Go back to the GitHub [Silex Project Page](https://github.com/silexlabs/www.silex.me). Click on the "pull request" button:
 
 ![screenshot from 2016-09-05 20-51-51](https://cloud.githubusercontent.com/assets/715377/18255499/9b043084-73aa-11e6-9be8-e3a422486082.png)
 
