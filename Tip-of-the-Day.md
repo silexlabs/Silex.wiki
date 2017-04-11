@@ -9,5 +9,5 @@ This informative block on the [[Dashboard]] displays a random message taken from
 
 ## Links
 
-* see [[Home#user-documentation]] for links to other pages like this one
+* Check out the wiki [home](Home#user-documentation) for links to other pages like this one
 
