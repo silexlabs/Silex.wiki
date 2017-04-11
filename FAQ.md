@@ -30,4 +30,12 @@ Never!
 
 Silex is made by the people who use it and volunteer to give time and energy, so it has fewer features than other commercial tools. In addition to its price (FREE), and its customizability, Silex allows you to roll up your sleeves and really start to learn standards and understand the code.
 
+### I'm new to GitHub, but I want to contribute. How can I get up to speed? 
+
+Here is a great video on [how to contribute to an open source project](https://egghead.io/courses/how-to-contribute-to-an-open-source-project-on-github).
+
+### How do I propose a code change or open a bug? 
+
+You can [open a GitHub issue](https://github.com/silexlabs/Silex/issues/) here.
+
 If you're interested in contributing your time to make Silex a more robust product, we'd love to have your [help](https://github.com/silexlabs/Silex/wiki/Contribute). 
