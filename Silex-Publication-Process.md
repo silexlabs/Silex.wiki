@@ -1,0 +1,42 @@
+The publication is a way to prepare your website for the web so that you will be able to make it available online. 
+
+## Publish your website
+
+When you click on the File menu and then Publish, Silex will generate an optimized version of your website, without the data needed to edit the file, and with several improvements for the search engines and users.
+
+[[https://cloud.githubusercontent.com/assets/715377/5568331/0f0a0a78-8f58-11e4-8292-6a8d1b8b525a.png]]
+
+Silex will put the new version of your website to the location of your choice. You can set this location from the settings panel - File menu, then Settings. Click on the Browse button to choose a folder with the file browser.
+
+[[https://cloud.githubusercontent.com/assets/715377/5568351/bb8cc178-8f58-11e4-92c4-5402eaa56592.png]]
+
+note: In the file browser, click the arrow on the right of the folder name to select this folder.
+
+
+[[https://cloud.githubusercontent.com/assets/715377/6135270/8383cd5e-b167-11e4-8af3-47de9f718563.png]]
+
+## Make your site available online
+
+The next step for you will probably be to make it available to the public. If you want to make your site available online, you will need a hosting. With Silex you have several options:
+
+### Use Dropbox + a service provider
+
+If you do not want to deal with the complexity of a "real" hosting, you can publish to your Dropbox, and then use a service like [My.DropPages](http://my.droppages.com/), [Site 44](http://www.site44.com/), [Pancake.io](https://pancake.io/) or [Forge](https://getforge.com/), to get it live on the web. Or you can use [Bitballoon](https://www.bitballoon.com/) or [netlify](https://www.netlify.com/), but these do not support Dropbox.
+
+These services let you make a dropbox folder available online, with a domain name like yourname.site44.com. They are free to use, but you need to pay to use your own domain name, and it is a little bit more expensive than a "real" hosting - around $10/year instead. In fact the only drawback I see for these services is that the companies behind them are very fragile and may close from one day to another.
+
+### Host it yourself
+
+It is recommended that you host your site yourself. This means that you will let a web hosting company or a non profit organization to put your data online - this may be free or paid service. You will then receive codes to access the folder they provide, so that you can transfer your data through FTP (automatic with Silex).
+
+In the settings panel described above, click the browse button to open the file browser, and select FTP from the side bar - the second icon in the picture below.
+
+[[https://cloud.githubusercontent.com/assets/715377/5568518/f3b5e656-8f5d-11e4-8e44-c09de9d7b1a7.png]]
+
+Then publish your site. Silex will transfer all the files to the remote folder.
+
+Any web host can host the web sites I publish, since it is only HTML, CSS and Javascript files. In case you need one, Silex Labs foundation recommends these hosting companies:
+
+* [Toile libre](http://www.toile-libre.org/) (website in french), french non profit organizations which offers a web hosting service for free, accepting donations and using only free software
+* [Ouvaton](http://ouvaton.coop/Hebergement) (website in french), french cooperative hosting company
+* [Arvixe](http://www.arvixe.com/2933.html) which supports Silex development since 2010.
