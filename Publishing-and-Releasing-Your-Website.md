@@ -1,6 +1,6 @@
 The publication is a way to prepare your website for the web so that you will be able to make it available online. 
 
-## Publish your website
+## Publishing your website
 
 When you click on the File menu and then Publish, Silex will generate an optimized version of your website, without the data needed to edit the file, and with several improvements for the search engines and users.
 
@@ -15,7 +15,7 @@ note: In the file browser, click the arrow on the right of the folder name to se
 
 [[https://cloud.githubusercontent.com/assets/715377/6135270/8383cd5e-b167-11e4-8af3-47de9f718563.png]]
 
-## Make your site available online
+## Releasing you website
 
 The next step for you will probably be to make it available to the public. If you want to make your site available online, you will need a hosting. With Silex you have several options:
 
