@@ -6,7 +6,7 @@ Contributing to Silex is easy with Github. Here are the steps you need to take t
 
 Create an account or log in to [GitHub](https://github.com/).
 
-Next open the [Silex project](https://github.com/silexlabs/www.silex.me) and click the "Fork" button. This will create a copy of Silex website in your Github account.
+Next open the [Silex project](https://github.com/silexlabs/www.silex.me) in GitHub and click the "Fork" button. This will create a copy of Silex website in your Github account.
 
 ![fork button on github](https://github-images.s3.amazonaws.com/help/bootcamp/Bootcamp-Fork.png)
 
