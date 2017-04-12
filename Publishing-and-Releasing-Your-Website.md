@@ -29,13 +29,13 @@ These services let you make a dropbox folder available online, with a domain nam
 
 It is recommended that you host your site yourself. This means that you will let a web hosting company or a non profit organization to put your data online - this may be free or paid service. You will then receive codes to access the folder they provide, so that you can transfer your data through FTP (automatic with Silex).
 
-In the settings panel described above, click the browse button to open the file browser, and select FTP from the side bar - the second icon in the picture below.
+In the settings panel described above, click the browse button to open the file browser, and select FTP from the side bar - the third icon in the picture below.
 
 [[https://cloud.githubusercontent.com/assets/715377/5568518/f3b5e656-8f5d-11e4-8e44-c09de9d7b1a7.png]]
 
 Then publish your site. Silex will transfer all the files to the remote folder.
 
-Any web host can host the web sites I publish, since it is only HTML, CSS and Javascript files. In case you need one, Silex Labs foundation recommends these hosting companies:
+Any web host can host the web sites you published, since it is only HTML, CSS and Javascript files. In case you need one, Silex Labs foundation recommends these hosting companies:
 
 * [Toile libre](http://www.toile-libre.org/) (website in french), french non profit organizations which offers a web hosting service for free, accepting donations and using only free software
 * [Ouvaton](http://ouvaton.coop/Hebergement) (website in french), french cooperative hosting company
