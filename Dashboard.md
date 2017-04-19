@@ -8,7 +8,7 @@ A new menu bar will open that provides the following options:
 ### Import
 * Users can import Silex projects from cloud storage. 
 ### Blank Layouts
-Below the html file history is a set of four basic web page sectional layouts that can be used to start deesigning a new website from scratch.
+Below the html file history is a set of four basic web page sectional layouts that can be used to start designing a new website from scratch.
 
 * A _**"Blank"**_ layout allows users to set up a complete layout from scratch with no predefined headers or footers.
 * A **_Desktop_** layout allows users to set up a layout predefined to properly fit larger desktop computer screens including a predefined header and footer section for the page.
