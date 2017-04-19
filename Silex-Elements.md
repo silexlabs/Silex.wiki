@@ -1,11 +1,12 @@
 > this page needs more details (help needed)
 
 # Elements
+
 Think of Silex elements as building blocks. You use them to create your website content.
 
+Double click on an element to edit its content.
 
 ## Element Types
-
 
 ### Base Elements:
 * [Text](#text) 
@@ -19,19 +20,15 @@ Think of Silex elements as building blocks. You use them to create your website 
 ### Specialty Elements:
 * [Components](#Components)
 
+### Text (<p>)
 
-### Text
+This is what you need to add text to your website. Double click to open it in the text editor.
 
-### Images
+### Images (<img>)
 
-### Containers
+When you want
 
-
-*Tip*: You can force the width of the foreground containers for all sections of the website: 
- * Open **Settings**
- * Under **Website Width**, enter the desired width value
-
-![screenshot from 2017-03-01 13-42-24](https://cloud.githubusercontent.com/assets/6483546/23460333/2eee5486-fe85-11e6-88bd-8e61904f1d72.png)
+### Containers (<div>)
 
 ### HTML
 
@@ -51,6 +48,12 @@ Sections are designed to be used for:
 * Easy rearranging of content - move sections up/down with keyboard arrow keys
 
 > help wanted: Add tutorials for the options above - ask in the [forum](https://github.com/silexlabs/Silex/issues) to learn more
+
+*Tip*: You can force the width of the foreground containers for all sections of the website: 
+ * Open **Settings**
+ * Under **Website Width**, enter the desired width value
+
+![screenshot from 2017-03-01 13-42-24](https://cloud.githubusercontent.com/assets/6483546/23460333/2eee5486-fe85-11e6-88bd-8e61904f1d72.png)
 
 ### Components
 
