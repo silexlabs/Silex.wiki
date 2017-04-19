@@ -1,4 +1,4 @@
-The publication is a way to prepare your website for the web so that you will be able to make it available online. 
+The publication is a way to prepare your website for the web so that you can make it available online with a hosting service.
 
 ## Publishing your website
 
@@ -15,7 +15,7 @@ note: In the file browser, click the arrow on the right of the folder name to se
 
 [[https://cloud.githubusercontent.com/assets/715377/6135270/8383cd5e-b167-11e4-8af3-47de9f718563.png]]
 
-## Releasing you website
+## Make your website available online
 
 The next step for you will probably be to make it available to the public. If you want to make your site available online, you will need a hosting. With Silex you have several options:
 
