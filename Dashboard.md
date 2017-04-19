@@ -1,9 +1,9 @@
 To build a new Silex page click on the cloud icon at the top of the menu on the left border of the screen. 
 
 ![Silex dialog: create a new website](https://cloud.githubusercontent.com/assets/715377/20286622/f58e04e0-aac7-11e6-8afd-1136d0771513.png)
-
-A new menu bar will open that provides the following options:
 ## Dashboard
+A new menu bar will open that provides the following options:
+
 * Users can open an existing website, via import from cloud storage, or by selecting one of the html files from the recent html file history listed.
 ### Blank Layouts
 Below the html file history is a set of four basic web page sectional layouts
