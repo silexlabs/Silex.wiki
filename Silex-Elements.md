@@ -4,6 +4,8 @@
 
 Think of Silex elements as building blocks. You use them to create your website content.
 
+You can add an element by simply pressing the "+" from the left vertical menu bar in the [editor](https://editor.silex.me/).
+
 Double click on an element to edit its content.
 
 ## Element Types
@@ -22,18 +24,25 @@ Double click on an element to edit its content.
 
 ### Text (<p>)
 
-This is what you need to add text to your website. Double click to open it in the text editor.
+This is what you need to add text to your website. Double click to open it in the text editor. 
 
 ### Images (<img>)
 
-When you want
+When you want to add an image and move it and resize it freely you need an image element. In the contrary, when you need an image to cover a zone and keep the proportions you can use a container element and set its background image.
+
+Double click on an image to select a new image with the file explorer.
 
 ### Containers (<div>)
 
-### HTML
+When you want to group elements, or when you need to have a border around an element which is larger than the element itself, put it in a container. To move elements inside a container, add the container, select the elements and drag and drop them in the container.
 
+### HTML (<iframe>)
 
-### Sections
+When you want to add HTML code to your website, or an embed code which comes from Youtube or open street or twitter map or any service, then you will need an HTML element.
+
+Double click on the HTML element to edit its content in the HTML editor.
+
+### Sections (<section>)
 
 Sections have a background and a foreground, which are both containers in which you can drop elements and which you can style as you like. The background container is 100% width and behind the foreground. The foreground container is centered within the background container. You can change its width just as you would with any other container. 
 
@@ -73,8 +82,4 @@ See the [component files in Silex source code](https://github.com/silexlabs/Sile
 
 Silex uses [Prodotype](https://github.com/lexoyo/Prodotype) to compile the components and to create the UI which allows you to edit their parameters.
 
-## More About Elements
-
-### Adding an Element
-You can add an element by simply pressing the "+" from the left vertical menu bar in the [editor](https://editor.silex.me/).
 
