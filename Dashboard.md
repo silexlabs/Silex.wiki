@@ -1,21 +1,36 @@
-This is where you typically start with Silex
+To build a new Silex page click on the cloud icon at the top of the menu on the left border of the screen. 
 
 ![Silex dialog: create a new website](https://cloud.githubusercontent.com/assets/715377/20286622/f58e04e0-aac7-11e6-8afd-1136d0771513.png)
 
-Here you can do these actions
-* Open an existing website, either by importing it from a cloud storage or by selecting it in the list of recent websites you have opened
-* Select a "blank layout" _help wanted, give a description_
-* Select a template and start adding your content in a pre-made, ready to use website
+A new menu bar will open that provides the following options:
+## Dashboard
+* Users can open an existing website, via import from cloud storage, or by selecting one of the html files from the recent html file history listed.
+### Blank Layouts
+Below the html file history is a set of four basic web page sectional layouts
 
-These actions will lead you to [the main interface of Silex, the editor](https://github.com/silexlabs/Silex/wiki/Silex-UI), where you will be able to edit a website. You can find [more help in the wiki pages](https://github.com/silexlabs/Silex/wiki/).
+* A _**"Blank"**_ layout allows users to set up a complete layout from scratch with no predefined headers or footers.
+* A **_Desktop_** layout allows users to set up a layout predefined to properly fit larger desktop computer screens including a predefined header and footer section for the page.
+* A **_Narrow_** layout allows users to set up a layout predefined -fill with proper description-
+* A **_Responsive_** layout allows users to set up a layout predefined -fill with proper description-
 
-## Usage
+ ### Community Templates 
+Users can also start building a website based on pre-made templates provided to Silex users for free.
+
+A set of thumbnails is listed that gives users a quick preview of the templates available for use. 
+Under each thumbnail the name of template is listed on the left and users can click on three other options to the right to get more information about the template they are interested in
+* **_Preview_** opens the template demo website in a new browser tab so users can review the sections of each template in detail.
+* **_Detail_** opens up the readme.md file associated with the template on GitHub so users can get more information about each template.
+* **_Select_** opens the template a user is interested in, in the Silex editing window. 
+
+Once a blank layout or community template is selected [the primary Silex editing window will open](https://github.com/silexlabs/Silex/wiki/Silex-UI), where you will be able to edit a website. You can find [more help in the wiki pages](https://github.com/silexlabs/Silex/wiki/).
+
+## Quick Usage Examples 
 
 Here is how to use the Dashboard to edit a template:
 
 ![templates](https://cloud.githubusercontent.com/assets/6483546/22692819/feabf472-ed40-11e6-8f9e-8ddfe926dd68.gif)
 
-Here is how to use the Dashboard to open a website from a cloud storage (Dropbox, github, owncloud...):
+Here is how to use the Dashboard to open a website from cloud storage (Dropbox, github, owncloud...):
 
 ![import](https://cloud.githubusercontent.com/assets/6483546/22692817/fe7364d6-ed40-11e6-8237-7abb4cca1d0d.gif)
 
