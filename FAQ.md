@@ -34,6 +34,10 @@ Silex is made by the people who use it and volunteer to give time and energy, so
 
 Here is a great video on [how to contribute to an open source project](https://egghead.io/courses/how-to-contribute-to-an-open-source-project-on-github).
 
+### I'm ready to publish my website! How do I do that? 
+
+First of all, congratulations, you made a website! Now go celebrate by reading the article on [how to publish your website](https://github.com/silexlabs/Silex/wiki/Publishing-and-Releasing-Your-Website/).
+
 ### How do I propose a code change or open a bug? 
 
 You can [open a GitHub issue](https://github.com/silexlabs/Silex/issues/) here.
