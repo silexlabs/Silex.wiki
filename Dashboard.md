@@ -4,11 +4,11 @@ To build a new Silex page click on the cloud icon at the top of the menu on the 
 # Dashboard
 A new menu bar will open that provides the following options:
 ### File History
-* Users can select an html file from the recent html file history listing to open for further editing, which is pulled from cloud storage.
+* Users can select an html file from the recent html file history listing to open for further editing (files are pulled from cloud storage). 
 ### Import
 * Users can import Silex projects from cloud storage. 
 ### Blank Layouts
-Below the html file history is a set of four basic web page sectional layouts
+Below the html file history is a set of four basic web page sectional layouts that can be used to start deesigning a new website from scratch.
 
 * A _**"Blank"**_ layout allows users to set up a complete layout from scratch with no predefined headers or footers.
 * A **_Desktop_** layout allows users to set up a layout predefined to properly fit larger desktop computer screens including a predefined header and footer section for the page.
@@ -16,10 +16,10 @@ Below the html file history is a set of four basic web page sectional layouts
 * A **_Responsive_** layout allows users to set up a layout predefined -fill with proper description-
 
  ### Community Templates 
-Users can also start building a website based on pre-made templates provided to Silex users for free.
+Users can also start building a website based on pre-made templates provided to Silex users under the creative commons license.
 
 A set of thumbnails is listed that gives users a quick preview of the templates available for use. 
-Under each thumbnail the name of template is listed on the left and users can click on three other options to the right to get more information about the template they are interested in
+Under each thumbnail the template name is listed on the left and users can click on three other options to the right to get more information about the template they are interested in
 * **_Preview_** opens the template demo website in a new browser tab so users can review the sections of each template in detail.
 * **_Detail_** opens up the readme.md file associated with the template on GitHub so users can get more information about each template.
 * **_Select_** opens the template a user is interested in, in the Silex editing window. 
