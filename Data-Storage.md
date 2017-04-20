@@ -23,7 +23,7 @@ Please note that Github is a company and there are conditions to accept when let
 ## Dropbox
 **Overview**
 
-Dropbox provides free cloud file storage which caps out at 2 gigabytes. Users of the service can store any type of file and access their data from desktop computers, tablets, or smart phones using the dropbox app which is compatable with Windows, Mac, Linux, Android and IOS. 
+Dropbox provides free cloud file storage which caps out at 2 gigabytes. Users of the service can store any type of file and access their data from desktop computers, tablets, or smart phones using the dropbox app which is compatable with Windows, Mac, Linux, Android and iOS. 
 
 **Features**
 
