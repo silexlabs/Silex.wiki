@@ -10,10 +10,10 @@ A new menu bar will open that provides the following options:
 ### Blank Layouts
 Below the html file history is a set of four basic web page sectional layouts that can be used to start designing a new website from scratch.
 
-* A _**"Blank"**_ layout allows users to set up a complete layout from scratch with no predefined headers or footers.
-* A **_Desktop_** layout allows users to set up a layout predefined to properly fit larger desktop computer screens including a predefined header and footer section for the page.
-* A **_Narrow_** layout allows users to set up a layout predefined -fill with proper description-
-* A **_Responsive_** layout allows users to set up a layout predefined -fill with proper description-
+* _**Blank**_ layout allows users to set up a complete layout from scratch with no predefined headers or footers.
+* **_Desktop_** layout allows users to set up a layout predefined to properly fit larger desktop computer screens including a predefined header and footer section for the page.
+* **_Narrow_** layout allows users to set up a layout predefined -fill with proper description-
+* **_Responsive_** layout allows users to set up a layout predefined -fill with proper description-
 
  ### Community Templates 
 Users can also start building a website based on pre-made templates provided to Silex users under the creative commons license.
