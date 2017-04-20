@@ -9,7 +9,7 @@ Among the online "drives", there is a very special one, Github. Initially Github
 1. [collaboration (click here to know more)](contribute-to-a-website-hosted-on-github)
 2. [hosting on github pages (click here to know more)](host-a-website-on-github-pages)
 
-Please note that Github is a company and there are conditions to accept when leting them host your data.
+Please note that Github is a company and there are conditions to accept when letting them host your data.
 ## Cozycloud
 
 > contribution / help wanted
@@ -21,9 +21,21 @@ Please note that Github is a company and there are conditions to accept when let
 > explain what it is, how it is good/bad for users privacy, price, etc.
 
 ## Dropbox
+**Overview**
 
-> contribution / help wanted
-> explain what it is, how it is good/bad for users privacy, price, etc.
+Dropbox provides free cloud file storage which caps out at 2 gigabytes. Users of the service can store any type of file and access their data from desktop computers, tablets, or smart phones using the dropbox app which is compatable with Windows, Mac, Linux, Android and IOS. 
+
+**Features**
+
+[Share files by simply sharing a link](https://www.dropbox.com/?landing=cntl) and collaborate through synchronized shared folders.
+
+**Positive**
+
+Dropbox uses a very intuitive interface, sharing files and collaborating is simple as navigating the web. Dropbox uses industry standard encryption for private file storage and transmission (128 bit and 256 bit AES).
+
+**Negative**
+
+Dropbox saves user data provided when individuals sign up for the service including: usernames, emails, addresses, phone numbers, credit card information and social network details. Dropbox shares acquired information with Amazon based on usage of Amazon technology. 
 
 See  [[publish on Dropbox and then host your website online]]
 
