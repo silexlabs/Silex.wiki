@@ -29,6 +29,10 @@ Dropbox provides free cloud file storage which caps out at 2 gigabytes. Users of
 
 [Share files by simply sharing a link](https://www.dropbox.com/?landing=cntl) and collaborate through synchronized shared folders.
 
+**Pricing**
+
+Dropbox provides yearly subscription plans with expanded services for professionals that are probably far beyond the needs of Silex users. Subscriptions start with the Plus plan which includes 1 terabyte of storage and collaboration tools for software such as Microsoft Office. Users also get expanded file sharing bandwidth
+
 **Positive**
 
 Dropbox uses a very intuitive interface, sharing files and collaborating is simple as navigating the web. Dropbox uses industry standard encryption for private file storage and transmission (128 bit and 256 bit AES).
