@@ -21,24 +21,19 @@ Please note that Github is a company and there are conditions to accept when let
 > explain what it is, how it is good/bad for users privacy, price, etc.
 
 ## Dropbox
-**Overview**
-
+**Overview**  
 Dropbox provides free cloud file storage which caps out at 2 gigabytes. Users of the service can store any type of file and access their data from desktop computers, tablets, or smart phones using the dropbox app which is compatable with Windows, Mac, Linux, Android and iOS. 
 
-**Features**
-
+**Features**  
 [Share files by simply sharing a link](https://www.dropbox.com/?landing=cntl) and collaborate through synchronized shared folders.
 
-**Pricing**
+**Pricing**  
+Besides the free basic service, Dropbox provides yearly subscription plans with expanded services for professionals that are probably far beyond the needs of Silex users. Subscriptions start with the Plus plan at $99, which includes 1 terabyte of storage and collaboration tools for software such as Microsoft Office. Users also get expanded file sharing bandwidth
 
-Dropbox provides yearly subscription plans with expanded services for professionals that are probably far beyond the needs of Silex users. Subscriptions start with the Plus plan at $99, which includes 1 terabyte of storage and collaboration tools for software such as Microsoft Office. Users also get expanded file sharing bandwidth
-
-**Positive**
-
+**Positive**  
 Dropbox uses a very intuitive interface, sharing files and collaborating is simple as navigating the web. Dropbox uses industry standard encryption for private file storage and transmission (128 bit and 256 bit AES).
 
-**Negative**
-
+**Negative**  
 Dropbox saves user data provided when individuals sign up for the service including: usernames, emails, addresses, phone numbers, credit card information and social network details. Dropbox shares acquired information with Amazon based on usage of Amazon technology. 
 
 See  [[publish on Dropbox and then host your website online]]
@@ -48,7 +43,19 @@ See  [[publish on Dropbox and then host your website online]]
 > contribution / help wanted
 > explain what it is, how it is good/bad for users privacy, price, etc.
 
-## webdav
+## WebDav
+**Overview**  
+WebDav is provided by StorageMadeEasy.com as a web app that allows users to access multiple cloud services through a single interface. The free WebDav service allows for access to over 50 cloud storage service providers: Google drive, Office 365, Dropbox, iCloud and many more. However, a free user account is limited to synchronizing 3 cloud services with their WebDav account. 
+
+**Features**  
+* WebDav is compatible with all major operating systems: Windows, Mac, Linux, Android, iOS, Blackberry, and Windows Mobile. 
+* Free users get a 5 gigabyte Amazon S3 account for data storage. 
+* The SME dashboard allows users to: 
+* access multiple cloud storage accounts and open files  
+* upload files to multiple storage accounts
+* search for files by name
+* set up group access for collaboration on files in your cloud storage accounts
+**More to Come**
 
 > contribution / help wanted
 > explain what it is, how it is good/bad for users privacy, price, etc.
