@@ -1,8 +1,8 @@
-To build a new Silex page click on the cloud icon at the top of the menu on the left border of the window. 
+The dashboard is this panel which is opened when Silex starts.
 
 ![Silex dialog: create a new website](https://cloud.githubusercontent.com/assets/715377/20286622/f58e04e0-aac7-11e6-8afd-1136d0771513.png)
 # Dashboard
-A new menu bar will open that provides the following options:
+The dashboard provides the following options:
 ### File History
 * Select an html file from the recent html file history listing to open for further editing (files are pulled from cloud storage). 
 ### Import
