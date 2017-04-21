@@ -34,7 +34,7 @@ Besides the free basic service, Dropbox provides yearly subscription plans with 
 Dropbox uses a very intuitive interface, sharing files and collaborating is simple as navigating the web. Dropbox uses industry standard encryption for private file storage and transmission (128 bit and 256 bit AES).
 
 **Negative**  
-Dropbox saves user data provided when individuals sign up for the service including: usernames, emails, addresses, phone numbers, credit card information and social network details. Dropbox shares acquired information with Amazon based on usage of Amazon technology. 
+Dropbox saves user data provided when individuals sign up for the service including: usernames, emails addresses, ip addresses, phone numbers, credit card information and social network details. Dropbox shares acquired information with Amazon based on usage of Amazon S3 cloud technology. Also connecting to Dropbox through services such as Google gives them access to some of the personal info listed above, which they will certainly use for profit.  
 
 See  [[publish on Dropbox and then host your website online]]
 
