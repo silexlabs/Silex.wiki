@@ -49,12 +49,12 @@ WebDav is provided by StorageMadeEasy.com as a web app that allows users to acce
 
 **Features**  
 * WebDav is compatible with all major operating systems: Windows, Mac, Linux, Android, iOS, Blackberry, and Windows Mobile. 
- * Free users get a 5 gigabyte Amazon S3 account for data storage. 
- * The SME dashboard allows users to: 
- * access multiple cloud storage accounts and open files  
- * upload files to multiple storage accounts
- * search for files by name
- * set up group access for collaboration on files in your cloud storage accounts  
+* Free users get a 5 gigabyte Amazon S3 account for data storage. 
+* The SME dashboard allows users to: 
+  * access multiple cloud storage accounts and open files  
+  * upload files to multiple storage accounts
+  * search for files by name
+  * set up group access for collaboration on files in your cloud storage accounts  
 **More to Come**
 
 > contribution / help wanted
