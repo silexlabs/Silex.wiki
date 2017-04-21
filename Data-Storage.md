@@ -31,10 +31,10 @@ Dropbox provides free cloud file storage which caps out at 2 gigabytes. Users of
 Besides the free basic service, Dropbox provides yearly subscription plans with expanded services for professionals that are probably far beyond the needs of Silex users. Subscriptions start with the Plus plan at $99, which includes 1 terabyte of storage and collaboration tools for software such as Microsoft Office. Users also get expanded file sharing bandwidth
 
 **Positive**  
-Dropbox uses a very intuitive interface, sharing files and collaborating is simple as navigating the web. Dropbox uses industry standard encryption for private file storage and transmission (128 bit and 256 bit AES).
+Dropbox uses a very intuitive interface, sharing files and collaborating is as simple as modern browser navigation. Dropbox uses industry standard encryption for private file storage and transmission (128 bit - 256 bit AES).
 
 **Negative**  
-Dropbox saves user data provided when individuals sign up for the service including: usernames, emails addresses, ip addresses, phone numbers, credit card information and social network details. Dropbox shares acquired information with Amazon based on usage of Amazon S3 cloud technology. Also connecting to Dropbox through services such as Google gives them access to some of the personal info listed above, which they will certainly use for profit.  
+Dropbox saves user data provided when individuals sign up for the service including: usernames, emails addresses, ip addresses, phone numbers, credit card information and social network details. Dropbox shares acquired information with Amazon based on usage of Amazon S3 cloud technology. Also connecting to Dropbox through services such as Google gives them access to some of the personal info listed above, which will certainly be uses for profit.  
 
 See  [[publish on Dropbox and then host your website online]]
 
@@ -54,7 +54,7 @@ WebDav is provided by StorageMadeEasy.com as a web app that allows users to acce
 * access multiple cloud storage accounts and open files  
 * upload files to multiple storage accounts
 * search for files by name
-* set up group access for collaboration on files in your cloud storage accounts
+* set up group access for collaboration on files in your cloud storage accounts  
 **More to Come**
 
 > contribution / help wanted
