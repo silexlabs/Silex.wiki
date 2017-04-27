@@ -51,14 +51,20 @@ This is a great chance to give back to the open source community, develop skills
 Ask questions, we're happy to help. When you are ready, you will [fork](https://github.com/silexlabs/Silex/) the Silex source code. Follow the [readme](https://github.com/silexlabs/Silex/blob/develop/readme.md) instructions to run Silex on your computer, make your changes, and then make a [pull](https://help.github.com/articles/using-pull-requests) request. Please respect the comments and style of the rest of the code. Here is our [Code of Conduct](Silex-Code-of-Conduct)
 
 
-## Help Organize
+## Help Organize and Write
+Not sure where to start?
 
-Here are some articles that need to be moved to this wiki:
+Here are some articles and tutorials that need to be moved to this wiki:
 
+* [How to Host An Instance of Silex](https://github.com/silexlabs/Silex/blob/develop/readme.md)
 * [Silex and HTML](https://github.com/silexlabs/Silex/issues/199)
 * [Silex CSS editor](https://github.com/silexlabs/Silex/issues/184)
 * [Silex and Javascript](https://github.com/silexlabs/Silex/issues/200)
 * [Silex publication process](https://github.com/silexlabs/Silex/issues/238)
+
+Here are some tutorials that need to be written or rewritten:
+
+* [Getting Started With Silex Website Builder](https://github.com/silexlabs/Silex/wiki/Getting-Started-With-Silex-Website-Builder)
 
 ## Thank You!
 
