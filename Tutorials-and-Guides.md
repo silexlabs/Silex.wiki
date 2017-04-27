@@ -1,0 +1,44 @@
+We're always working to improve our documentation. If there is a document or video that you would find particularly helpful, [let us know](https://github.com/silexlabs/Silex/wiki/contact-us). If you are interested in contributing content, please visit our [contribute](https://github.com/silexlabs/Silex/wiki/Contribute) page to see how you can help.
+
+## Documents
+[Contributing Changes to the Silex Website](https://github.com/silexlabs/Silex/wiki/Contributing-changes-to-Silex-website)  
+[Data Storage Options](https://github.com/silexlabs/Silex/wiki/Data-Storage)  
+[Forking, Branching, and Making a Pull Request](https://github.com/silexlabs/Silex/wiki/making-a-pull-request)  
+[Getting Started with Silex Website Builder](https://github.com/silexlabs/Silex/wiki/Getting-Started-With-Silex-Website-Builder)  
+[Hosting a Silex Instance](https://github.com/silexlabs/Silex/blob/develop/readme.md)    
+[Keyboard Shortcuts](https://github.com/silexlabs/Silex/wiki/Keyboard-Shortcuts)  
+[Publish and Release Your Website](https://github.com/silexlabs/Silex/wiki/Publishing-and-Releasing-Your-Website)  
+[Publish on Dropbox and Host Your Website Online](https://github.com/silexlabs/Silex/wiki/Publish-on-Dropbox-and-Host-Your-Website-Online)  
+[Silex and HTML](https://github.com/silexlabs/Silex/issues/199)   
+[Silex and JavaScript](https://github.com/silexlabs/Silex/issues/200)   
+[Silex CSS Editor](https://github.com/silexlabs/Silex/issues/184)
+[Tip of the Day](https://github.com/silexlabs/Silex/wiki/Tip-of-the-Day)
+
+## Videos
+
+##### Playlists
+
+[Introductory Demo Series](https://www.youtube.com/playlist?list=PL1YPyEPU8dDN4shc0WhmoSOvq_qVc1uw7)  
+ 
+##### Videos  
+[Inserting and Embedding](https://www.youtube.com/watch?v=n-JAXH_XDhg)  
+[Inserting Simple Elements](https://www.youtube.com/watch?v=fzscKP0rqAI)  
+[Make a Website in Under 30 mins Without Writing Code](https://www.youtube.com/watch?v=LZl_owOFQLQ&feature=youtu.be&t=20m19s)  
+[Playing with CSS and Live Preview](https://www.youtube.com/watch?v=KpqljMFTJZ8)  
+[Publishing your Website Online](https://www.youtube.com/watch?v=13MPr7fPr_M)
+[Responsive Mobile Design](https://www.youtube.com/watch?v=7wVIPL9wVrE)  
+
+
+#### French Language
+
+##### Playlists 
+
+[Introductory Silex Series](https://www.youtube.com/playlist?list=PLLW5YfXlahjMnHoiMoUaKRqGZO5V5diWC)  
+[Advanced Silex Series](https://www.youtube.com/playlist?list=PLLW5YfXlahjNucRoKj4fAal17fNlPmeht)
+
+##### Videos 
+
+[Publishing a Silex Website on Netlify](https://www.youtube.com/watch?v=eg_4QnQR4kw)  
+[Publishing a Silex Website on Netlify, version 2](https://www.youtube.com/watch?v=tJVIfFhZN4g)  
+[SEO Optimization for a Silex Website on Netlify](https://www.youtube.com/watch?v=j500skZbcDU)
+
