@@ -32,7 +32,9 @@ Silex is made by the people who use it and volunteer to give time and energy, so
 
 ### I'm new to GitHub, but I want to contribute. How can I get up to speed? 
 
-Here is a great video on [how to contribute to an open source project](https://egghead.io/courses/how-to-contribute-to-an-open-source-project-on-github).
+No matter what is your background, you can [give back and contribute to Silex](https://github.com/silexlabs/Silex/wiki/Contribute). 
+
+And if you feel rather technical, here is a great video on [how to contribute to an open source project with GitHub](https://egghead.io/courses/how-to-contribute-to-an-open-source-project-on-github).
 
 ### I'm ready to publish my website! How do I do that? 
 
