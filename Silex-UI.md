@@ -1,17 +1,310 @@
-## Screenshot
-
-* Silex Editor:
-  ![Silex Editor](https://cloud.githubusercontent.com/assets/715377/21454062/ad097ba2-c915-11e6-86ff-b6d749a51dca.png)
-* Silex Mobile Editor:
-  ![Silex Mobile Editor](https://cloud.githubusercontent.com/assets/715377/21454063/ad0d55e2-c915-11e6-8884-7ee5a824acaf.png)
-
 ## Description
 
-The editor is where you can edit, add, remove, resize elements with the mouse or the property panel or the context menu (the one at the top).
+The Silex editor is where you build and edit your website. Here we'll go through the various components that make up the editor UI.  
+
+## UI Components
+
+Explore the editor by clicking the links to see more detailed information about specific parts of the UI:
+
+[Context Menu](#context-menu)  
+[Dashboard](#dashboard)  
+[Elements](#elements)  
+[Main Menu](#main-menu)  
+[Pages](#pages)  
+[Property Panel](#properties)  
+[Settings](#settings)  
+[Stage](#stage)  
+
+## Editing Techniques
+You can edit, add, remove, resize elements with the mouse, the [property panel](#properties) or the [context menu](#context-menu).
 
 In mobile editor, use the keyboard arrow keys to move elements up/down in their container. Style elements - resize, change background color or image, and this will not change the desktop version. If you change the structure of the website - add or remove elements or move elements to another container, this will affect the desktop version.
 
-## Links
+<hr></hr>
 
-* see [[Home#user-documentation]] for links to other pages like this one
+## UI Component Details
+
+### <h3 id="context-menu">Context Menu</h3>
+> this section needs to be updated with the latest version of Silex (help needed)
+
+#### Description
+
+This is a list of icons, which changes depending on what you select on the [stage](#stage). Each icon is a shortcut to an element of the [main menu](#main-menu).
+
+![Silex UI](screenshots/context-menu.png)
+
+<hr></hr>
+
+### <h3 id="dashboard">Dashboard</h3>
+The dashboard is this panel which is opened when Silex starts.
+
+![Silex dialog: create a new website](https://cloud.githubusercontent.com/assets/715377/20286622/f58e04e0-aac7-11e6-8afd-1136d0771513.png)
+
+The dashboard provides the following options:
+#### File History
+* Select an html file from the recent html file history listing to open for further editing (files are pulled from cloud storage).   
+
+#### Import
+* The import button allows users to open Silex projects from the storage service they are using: GitHub, Dropbox, GetDav or ftp services are currently available. 
+
+#### Blank Layouts
+Below the html file history is a set of four basic web page sectional layouts that can be used to start designing a new website from scratch.
+
+* _**Blank**_ layout allows users to set up a complete layout from scratch with no predefined headers or footers.
+* **_Desktop_** layout allows users to set up a layout predefined to properly fit larger desktop computer screens including a predefined header and footer section for the page.
+* **_Narrow_** layout allows users to set up a layout predefined -fill with proper description-
+* **_Responsive_** layout allows users to set up a layout predefined -fill with proper description-
+
+#### Community Templates 
+Users can also start building a website based on pre-made templates provided for Silex users under the creative commons license.
+
+A set of thumbnails is listed that gives users a quick preview of the templates available for use. 
+Under each thumbnail the template name is listed on the left and users can click on three other options to the right to get more information about the template they are interested in
+* **_Preview_** opens the template demo website in a new browser tab so users can review the sections of each template in detail.
+* **_Detail_** opens up the readme.md file associated with the template on GitHub so users can get background info for  each template.
+* **_Select_** opens a chosen template the Silex editing window. 
+
+Once a blank layout or community template is selected the [primary Silex editing window](https://github.com/silexlabs/Silex/wiki/Silex-UI) will open and users can begin designing and exploring the full functionality of Silex. You can find [more help in the wiki pages](https://github.com/silexlabs/Silex/wiki/).
+
+#### Quick Usage Examples 
+
+Here is how to use the Dashboard to edit a template:
+
+![templates](https://cloud.githubusercontent.com/assets/6483546/22692819/feabf472-ed40-11e6-8f9e-8ddfe926dd68.gif)
+
+Here is how to use the Dashboard to open a website from cloud storage (Dropbox, github, owncloud...):
+
+![import](https://cloud.githubusercontent.com/assets/6483546/22692817/fe7364d6-ed40-11e6-8237-7abb4cca1d0d.gif)
+
+Here is how to start a website from scratch with a "blank layout":
+
+![layouts](https://cloud.githubusercontent.com/assets/6483546/22692818/fe9764da-ed40-11e6-92c3-8c194d1949c1.gif)
+
+<hr></hr>
+
+### <h3 id="elements">Elements</h3>
+> this section needs more details (help needed)
+
+Think of Silex elements as building blocks. You use them to create your website content.
+
+You can add an element by simply pressing the "+" from the left vertical menu bar in the [editor](https://editor.silex.me/).
+
+Double click on an element to edit its content.
+
+#### Element Types
+
+##### Base Elements:
+* [Text](#text) 
+* [Images](#images)
+* [Containers](#containers)
+* [HTML](#html)
+* [Sections](#sections)
+
+![the + menu](https://cloud.githubusercontent.com/assets/6483546/22599370/0010270a-ea37-11e6-94e2-1178f6c2cebd.png)
+
+##### Specialty Elements:
+* [Components](#components)
+
+##### <h5 id="text">Text</h5>
+
+This is what you need to add text to your website. Double click to open it in the text editor. 
+
+##### <h5 id="images">Images</h5>
+
+When you want to add an image and move it and resize it freely you need an image element. In the contrary, when you need an image to cover a zone and keep the proportions you can use a container element and set its background image.
+
+Double click on an image to select a new image with the file explorer.
+
+##### <h5 id="containers">Containers</h5>
+
+When you want to group elements, or when you need to have a border around an element which is larger than the element itself, put it in a container. To move elements inside a container, add the container, select the elements and drag and drop them in the container.
+
+##### <h5 id="html">HTML</h5>
+
+When you want to add HTML code to your website, or an embed code which comes from Youtube or open street or twitter map or any service, then you will need an HTML element.
+
+Double click on the HTML element to edit its content in the HTML editor.
+
+##### <h5 id="sections">Sections</h5>
+
+Sections have a background and a foreground, which are both containers in which you can drop elements and which you can style as you like. The background container is 100% width and behind the foreground. The foreground container is centered within the background container. You can change its width just as you would with any other container. 
+
+![screenshot from 2017-03-01 13-43-37](https://cloud.githubusercontent.com/assets/6483546/23460325/2303f9aa-fe85-11e6-956e-df257d5d3462.png)
+
+Sections are designed to be used for:
+
+* Header/footer patterns
+* Stripes layouts - here are some great [examples](http://www.land-of-web.com/inspiration/web-design/eye-catching-website-designs-based-on-horizontal-stripe-layout.html)
+* [Hero images](https://en.wikipedia.org/wiki/Hero_image)
+* Websites containing pages of different heights
+* Easy rearranging of content - move sections up/down with keyboard arrow keys
+
+> help wanted: Add tutorials for the options above - ask in the [forum](https://github.com/silexlabs/Silex/issues) to learn more
+
+*Tip*: You can force the width of the foreground containers for all sections of the website: 
+ * Open **Settings**
+ * Under **Website Width**, enter the desired width value
+
+![screenshot from 2017-03-01 13-42-24](https://cloud.githubusercontent.com/assets/6483546/23460333/2eee5486-fe85-11e6-88bd-8e61904f1d72.png)
+
+##### <h5 id="components">Components</h5>
+
+Components are like elements in that they can be added to the stage and manipulated like the base elements, e.g. the text box.
+
+A component is based on an element, but it adds special functionality. It has additional parameters which depend on the component, e.g. a list of images for a slideshow.
+
+So the components can be added the same way ("+" menu) and they also have properties (editable with [property panel](https://github.com/silexlabs/Silex/wiki/properties)). But they also have parameters, which can be changed with the params panel. Double click on a component to display the params panel.
+
+##### Technical overview of Silex components 
+
+In Silex, components are made of two files:
+* a template file (.ejs) which contains HTML code (it may include Javascript and CSS)
+* a yaml file (.yml) which holds all the info about the component, the description of its parameters, etc
+
+See the [component files in Silex source code](https://github.com/silexlabs/Silex/tree/develop/src/components).
+
+Silex uses [Prodotype](https://github.com/lexoyo/Prodotype) to compile the components and to create the UI which allows you to edit their parameters.
+
+<hr></hr>
+
+### <h3 id="main-menu">Main Menu</h3>
+
+> this section needs to be updated with the latest version of Silex (help needed)
+
+![Silex menu](screenshots/menu.png)
+
+#### Description
+
+Here is where you find all the things I can do for you. Please note that the keyboard shortcuts are written beside the menu items.
+
+Here is the menu content:
+
+* File
+
+  * New File
+  * Open File...
+  * Save File
+  * Save As...
+  * Publish (see [Publishing and Releasing Your Website](https://github.com/silexlabs/Silex/wiki/Publishing-and-Releasing-Your-Website)
+  * Settings...
+
+* Edit
+
+  * Copy
+  * Paste
+  * Undo
+  * Redo
+  * Delete Selection
+  * Edit Selection - change text, pictures or HTML content depending on the current selection on the [stage](#stage)
+  * edit with pixlr and edit with express - this is available when you have selected an image, to edit it in [Pixlr tools](https://pixlr.com/)
+  * Bring to Front/Back/Forward/Backward - this is how you change elements z-order or the element order in the mobile editor
+  * Rename Page
+  * Delete Page
+
+* View
+
+  * Preview - preview your website in your browser as the end user will see it
+  * Preview in Responsize - preview your website in a range of simulated devices to examine performance at differing sizes
+  * Apollo mode - switch advanced mode on/off, which will show/hide advanced [properties](#properties)
+  * Mobile editor - enter the mobile editor mode, to change how your site will look like on mobile phones
+  * HTML <head> editor - edit the head section of the HTML page into which your website resides
+  * JS and CSS editors - lets you edit the script and styles of your website
+  * Open file browser - manage your files and assets
+
+* Insert
+
+  * Text box - with rich text editor, also double click on a text box to edit it
+  * Image... - double click to change the image
+  * Container - an element similar to a group, into which you can drop other elements
+  * HTML box - an element containing only HTML, again double click to edit
+  * New page - insert a new page into your website's [pages](#pages)
+
+* Help
+
+  * multiple useful links
+
+<hr></hr>
+
+### <h3 id="pages">Pages</h3>
+
+![Page panel opened](https://cloud.githubusercontent.com/assets/715377/21454592/047f018c-c91a-11e6-92ca-d36f25896003.png)
+
+#### Description
+
+List of the pages in the opened website. 
+
+#### Usage
+
+You can open this page panel from the side menu:
+
+![open page panel](https://cloud.githubusercontent.com/assets/715377/21454519/855babda-c919-11e6-8a72-4ae8d4e0474a.png)
+
+You can add, rename, delete, reorder pages with the buttons at the bottom:
+
+![manage pages](https://cloud.githubusercontent.com/assets/715377/21454556/d369cb4a-c919-11e6-909a-1ac5dcecb055.png)
+
+When you select an element, you can set on which pages it is visible from the [properties panel](#properties). You can also "link" it to a specific page with the "link to" dropdown list from the [properties panel](#properties), so that it opens the selected page when you click on the element.
+
+<hr></hr>
+
+### <h3 id="properties">Property Panel</h3>
+
+> this section needs to be updated with the latest version of Silex (help needed)
+
+#### Description
+
+This is where you can edit the properties of the elements selected on the [[stage]]:
+
+* advanced mode on/off - displays advanced properties when on
+* position and size
+* visible on - you can choose the pages where the selected elements are visible, uncheck all for "always visible" 
+* link - link the selected elements to a specific page so that it opens the page when you click on the element(s)
+* background color
+* background image - this is another way of adding images to your site, with more control on how it is scaled
+* border - add a border to the selected elements
+
+![Silex UI](screenshots/properties.png)
+
+<hr></hr>
+
+### <h3 id="settings">Settings</h3>
+
+> this section needs to be updated with the latest version of Silex (help needed)
+
+The settings button
+
+![the settings button](https://cloud.githubusercontent.com/assets/715377/22371729/0bab0826-e499-11e6-9d1e-c1493a4e39a4.png)
+
+The settings panel 
+
+![Silex settings panel](https://cloud.githubusercontent.com/assets/715377/22371749/25de5806-e499-11e6-9f73-bd3aedae8c2d.png)
+
+#### Description
+
+This panel lets you change the settings of your website, such as
+
+* enable or disable the mobile mode
+* website width
+* SEO info
+* social networks info
+* publish settings (see [Silex publication process](https://github.com/silexlabs/Silex/issues/238))
+
+Please read the help texts which are provided on top of each setting.
+
+<hr></hr>
+
+
+### <h3 id="stage">Stage</h3>
+
+#### Description
+
+The stage is where you see your website, and you can select, drag and drop the elements. 
+
+Press shift (↑) and click on an element to select multiple elements. 
+
+Press shift (↑) and drag elements around to keep them aligned.
+
+Double click on a text, HTML box or image to open an editor and change it.
+
+![Silex UI](screenshots/stage.png)
 
