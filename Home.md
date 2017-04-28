@@ -8,7 +8,7 @@ Welcome! This is the main documentation site for developers working with, or con
 
 #### Quick Start Menu
 * [Tutorials and Guides](https://github.com/silexlabs/Silex/wiki/tutorials-and-guides) - Here you will find all of our text and video guides and tutorials.
-* [Website Builder UI](https://github.com/silexlabs/Silex/wiki/Silex-UI) - Here you'll find details on all of the components and settings you'll use to create your website. 
+* [Website Builder UI](https://github.com/silexlabs/Silex/wiki/editor-ui) - Here you'll find details on all of the components and settings you'll use to create your website. 
 * [How to Contribute](https://github.com/silexlabs/Silex/wiki/Contribute) - There are many ways for you to contribute to Silex.
 * [FAQ](https://github.com/silexlabs/Silex/wiki/FAQ) - Have a question? Start here. 
 * [Contact Us](https://github.com/silexlabs/Silex/wiki/contact-us) 
