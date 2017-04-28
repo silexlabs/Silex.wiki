@@ -11,12 +11,15 @@ Explore the editor by clicking the links to see more detailed information about 
 [Elements](#elements)  
 [Main Menu](#main-menu)  
 [Pages](#pages)  
-[Property Panel](#properties)  
+[Properties](#properties)  
 [Settings](#settings)  
 [Stage](#stage)  
 
 ## Editing Techniques
-You can edit, add, remove, resize elements with the mouse, the [property panel](#properties) or the [context menu](#context-menu).
+
+> Update this section  
+
+You can edit, add, remove, resize elements with the mouse, [properties](#properties) or the [context menu](#context-menu).
 
 In mobile editor, use the keyboard arrow keys to move elements up/down in their container. Style elements - resize, change background color or image, and this will not change the desktop version. If you change the structure of the website - add or remove elements or move elements to another container, this will affect the desktop version.
 
@@ -153,7 +156,7 @@ Components are like elements in that they can be added to the stage and manipula
 
 A component is based on an element, but it adds special functionality. It has additional parameters which depend on the component, e.g. a list of images for a slideshow.
 
-So the components can be added the same way ("+" menu) and they also have properties (editable with [property panel](https://github.com/silexlabs/Silex/wiki/properties)). But they also have parameters, which can be changed with the params panel. Double click on a component to display the params panel.
+So the components can be added the same way ("+" menu) and they also have [properties] (#properties). But they also have parameters, which can be changed with the params panel. Double click on a component to display the params panel.
 
 ##### Technical overview of Silex components 
 
@@ -185,7 +188,7 @@ Here is the menu content:
   * Open File...
   * Save File
   * Save As...
-  * Publish (see [Publishing and Releasing Your Website](https://github.com/silexlabs/Silex/wiki/Publishing-and-Releasing-Your-Website)
+  * Publish (see [Publishing and Releasing Your Website](https://github.com/silexlabs/Silex/wiki/Publishing-and-Releasing-Your-Website))
   * Settings...
 
 * Edit
@@ -243,17 +246,17 @@ You can add, rename, delete, reorder pages with the buttons at the bottom:
 
 ![manage pages](https://cloud.githubusercontent.com/assets/715377/21454556/d369cb4a-c919-11e6-909a-1ac5dcecb055.png)
 
-When you select an element, you can set on which pages it is visible from the [properties panel](#properties). You can also "link" it to a specific page with the "link to" dropdown list from the [properties panel](#properties), so that it opens the selected page when you click on the element.
+When you select an element, you can set on which pages it is visible from [properties](#properties). You can also "link" it to a specific page with the "link to" dropdown list from [properties](#properties), so that it opens the selected page when you click on the element.
 
 <hr></hr>
 
-### <h3 id="properties">Property Panel</h3>
+### <h3 id="properties">Properties</h3>
 
 > this section needs to be updated with the latest version of Silex (help needed)
 
 #### Description
 
-This is where you can edit the properties of the elements selected on the [[stage]]:
+This is where you can edit the properties of the elements selected on the [stage](#stage):
 
 * advanced mode on/off - displays advanced properties when on
 * position and size
