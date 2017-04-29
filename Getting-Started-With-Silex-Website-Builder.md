@@ -1,6 +1,6 @@
 > This tutorial has been started by [@jeff3211](https://github.com/jeff3211) [in this issue](https://github.com/silexlabs/Silex/issues/274)
 
-This article needs screen shots and rewriting. Login and click "edit" to contribute. Ask [here if you need help] (https://github.com/silexlabs/Silex/issues). 
+This article needs screen shots and rewriting. Login and click "edit" to contribute. Ask [here if you need help](https://github.com/silexlabs/Silex/issues). 
 
 ## About Silex
 
@@ -8,7 +8,7 @@ Silex is a basic web builder that anyone can use to create webpages.
 
 The page is built in blocks; text blocks, photos, or image blocks, html blocks, container blocks, all residing inside the insert tab. 
 
-**See [this help section with details about Silex UI](Silex UI).**
+**See [[this help section with details about Silex UI|editor-ui]].**
 
 ## Text
 
