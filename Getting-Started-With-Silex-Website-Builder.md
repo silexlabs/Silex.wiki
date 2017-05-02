@@ -10,10 +10,37 @@ The page is built in blocks; text blocks, photos, or image blocks, html blocks, 
 
 **See [[this help section with details about Silex UI|editor-ui]].**
 
-## Text
+## Dashboard
 
-To begin, click the insert tab and choose what you wish to begin with... Text for example can be built directly in the builder by inserting a text element. You will write your text in the window that pops up as a result of clicking on the insert button and then clicking text. A small box will appear on your page labelled: "new text box". It is a moveable text elements. Click in the center, drag it to the point on your page where you want it to be anchored, then expand it to your desired size by pointing to an edge and dragging the border. The easiest way is to anchor it into it's position to the left hand side of the page (for English languages read left to right) and pointing to the lower right hand corner and dragging the corner down and to the right until the element is the size you desire. Then double click in the middle of the element and the text editing window will pop open for you with the text "new text box" delete that text, then at the top of the element select your size, font, and other text attributes before you begin, or you will have to highlight any text you want to change attributes for.
-You can add box after box, anywhere you want sized just the way you want, and you can move them around any time you wish, just point to the element and drag... If you size them too small some text may be hidden, expand the box...
+When the Silex Editor is opened the first page a new designer will see is the dashboard. The dashboard gives two options for building a new webpage. 
+
+### Blank Layouts
+The user can select one of four blank layouts. The layouts allow users to build pages that can be formatted to fit specific types of devices: 
+* Blank - does not setup specific page formatting
+* Desktop - desktop computers 
+* Narrow - tablets
+* Responsive - mobile phones
+
+### Community Templates
+Community templates are generic webpages that have been designed using Silex and made available to the public under the creative commons license. Templates give users a starting point to work from so that they don't have to assemble their own fonts, page layout concepts, and design elements. Users can simply swap out text and pictures or move around pre-made design elements to fit their custom design requirements.
+
+## Creating Elements
+To begin, click the add elements button. A menu will pop up that gives several options: 
+* Add Text
+* Add Image
+* Add Container
+* Add HTML
+* Add Section  
+There is no limit to the number of element blocks users can creating, and the positioning and sizing options are quite flexible.
+
+### Element Block Position and Size
+Text, image, container and html blocks can be resized, and re-positioned using the following basic edit functions:
+* Users can left click and drag to move boxes around the edit window.
+* The height and width of a block can be changed by left clicking and dragging the sides to the appropriate height and width.
+* Block height and width can also be proportionally changed by clicking and dragging a corner point of a block to make it larger or smaller. 
+
+### Add Text
+ To include text in a webpage click the _Add Text_ option. A re-sizable box will appear on the page. To edit text, users can click on the pencil icon at the top of the screen or double click the text box they would like to edit. A standard menu bar runs along the top of the editing window, which allows users to change text attributes using standard word processor text formatting options such as: size, font, list type, alignment, text color, etc. To edit the content of a text block simply click in the text window, and start typing. Once the user is done they can simply close the box and their text block will be updated. 
 
 ## Graphics
 
