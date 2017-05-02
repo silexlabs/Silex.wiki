@@ -46,11 +46,27 @@ Text, image, container and html blocks can be resized, and re-positioned using t
 
 ## Graphics
 
-Text is pretty simple, but you want to add a photo or graphic don't you? OK, but you can't! Not yet anyway! First the web builder needs to have access to your files, somewhere where your text and graphics can be saved. It offers you two options: Dropbox, or FTP. If you know what FTP is, then you probably won't be looking at this because you probably already own a domain name, have hosting set up and have transferred bulk files to the server space you purchased to host your website. If you didn't know what FTP was, then reread the sentence above because I just explained it to you in basic details. If you don't own web space, you probably have never used FTP (File Transfer Protocol) FTP allows you to move bulk folders to a server. It's kind of like copying your pictures folder to another hard drive or USB drive. Usually you have to move one file at a time when uploading to a server, but with FTP you can just move an entire folder full of files in one operation. But if you have no where to move them, then what? Dropbox gives you a place to save these items for the web builder to access. Go to Dropbox to learn more, then open your free account. You can save up to 2Gb for free on Dropbox. You can password protect your files which become encrypted on the server, but you can also access them from any internet connected device capable of allowing you to sign into your account. Full disclosure: I didn't own a Dropbox account until (today when) I started trying to use Silex.
+Text is only one part of the equation when we're designing a webpage. The modern internet user will take one quick look at the endless stream of text on a flat colored background, sigh and just close the page. To really grab the average users attention you need graphics, which takes a little more work than working with text. Text is embedded in your HTML page right along with the code, but images cannot be saved in the HTML document. To solve this problem you will need to setup and manage storage space for your graphical page elements.
+### Storage
 
-Once you create a Dropbox account, an installation download will be made available to you, download it, install it, and a new "drive" will exist on your computer, except it will really be resident in the "cloud" not on your hard drive. This, by the way would be an excellent place to store all the things you can't live without in case your computer crashes. Simply copy the items you desire to your new "drive" named Dropbox. Once all the photos or graphics you want on your web page are in Dropbox you can use them in your webpage. (Don't forget your 2Gb limit!)
+The Silex Editor allows users to use several different cloud storage services and local storage tools to manage your website. The simplest service to link your Silex project to in the beginning will be Dropbox.
 
-Insert -> Image, then select Dropbox (NOT FTP), if you're already logged into your Dropbox account, then the window will open with the files you copied into Dropbox. Click the one you desire and it will appear on the page, drag it where you want to place it. If you need to resize it, you can drag the borders like a text element, or use one of the editors in Silex (which I haven't used yet, so can't explain). If you click on a selection and it appears as if nothing is happening, then you may have selected a file which is not an image. If your photo, image or graphic is too large, it will have to be resized. Again, you can experiment with the tools built into Silex, or resize your image using your favorite image editing program. 
+First you will need to sign up for a dropbox account at [dropbox.com](www.dropbox.com). After your account is setup download the Dropbox app. This app will give you access to 2 gigabytes (available for free) on the Dropbox cloud server. The Dropbox app links your computer to your cloud account allowing you to upload and download files in larger folders and archives that would otherwise be difficult to transfer. 
+
+Once your account is setup you the first thing you should do is create a folder for your website graphics. Click on the folder option and name the new folder graphics. You can click on the folder and drag your images into the browser to save them in your Dropbox account.
+
+### Accessing Images From Sylex
+
+Now that you have your images folder with graphic files setup on in your Dropbox account you can go back to Silex to add graphic blocks to your page.  
+1. Click on the add elements button and select Add Image from the menu. A new window will open up asking you to select the icon that represents the file storage service you are using. 
+2. Click on the Dropbox icon and you will be asked if you want to authorize Cloud Explorer to access your Dropbox account.   3. Click the continue link and then click the allow button on the Dropbox page that opens. You will be brought back to Silex. A Browse Your Cloud Drives window will show a list of the files and folders currently saved on Dropbox.  
+4. Open the graphics folder and click on the file you want to import into your Silex project.     
+5.You will be brought back to the main Silex editing window with the image in the middle of the screen. 
+
+You can move and resize the image using the standard mouse options. Opacity and borders can be edited in the menu on the right side of the screen. 
+
+
+
 
 ## And more
 
