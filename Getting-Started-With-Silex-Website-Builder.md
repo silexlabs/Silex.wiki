@@ -26,11 +26,14 @@ Community templates are generic webpages that have been designed using Silex and
 
 ## Creating Elements
 To begin, click the add elements button. A menu will pop up that gives several options: 
+
 * Add Text
 * Add Image
 * Add Container
 * Add HTML
-* Add Section  There is no limit to the number of element blocks users can creating, and the positioning and sizing options are quite flexible.
+* Add Section  
+
+There is no limit to the number of element blocks users can creating, and the positioning and sizing options are quite flexible.
 
 ### Element Block Position and Size
 Text, image, container and html blocks can be resized, and re-positioned using the following basic edit functions:
