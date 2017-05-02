@@ -46,24 +46,27 @@ Text, image, container and html blocks can be resized, and re-positioned using t
 
 ## Graphics
 
-Text is only one part of the equation when we're designing a webpage. The modern internet user will take one quick look at the endless stream of text on a flat colored background, sigh and just close the page. To really grab the average users attention you need graphics, which takes a little more work than working with text. Text is embedded in your HTML page right along with the code, but images cannot be saved in the HTML document. To solve this problem you will need to setup and manage storage space for your graphical page elements.
+Text is only one part of the equation when we're designing a webpage. The modern internet user will take one quick look at the endless stream of text on a flat colored background, sigh and just close your page out of boredom. To really grab the average user's attention you need graphics, which takes a little more effort than text. Text is embedded in your HTML page right along with the code, but images cannot be saved in the HTML document. To solve this problem you will need to setup and manage storage space for your graphical page elements.
 ### Storage
 
 The Silex Editor allows users to use several different cloud storage services and local storage tools to manage your website. The simplest service to link your Silex project to in the beginning will be Dropbox.
 
-First you will need to sign up for a dropbox account at [dropbox.com](www.dropbox.com). After your account is setup download the Dropbox app. This app will give you access to 2 gigabytes (available for free) on the Dropbox cloud server. The Dropbox app links your computer to your cloud account allowing you to upload and download files in larger folders and archives that would otherwise be difficult to transfer. 
+First you will need to sign up for a dropbox account at [dropbox.com](www.dropbox.com). After your account is setup download the Dropbox app. This app will give you access to 2 gigabytes (available for free) on the Dropbox cloud server. The Dropbox app links your computer to your cloud account allowing you to upload and download files in larger folders and archives that would otherwise be difficult to transfer. You can also access your account directly from a browser window.
 
-Once your account is setup you the first thing you should do is create a folder for your website graphics. Click on the folder option and name the new folder graphics. You can click on the folder and drag your images into the browser to save them in your Dropbox account.
+Once your account is setup the first thing you should do is create a folder for your website graphics. Click on the folder option and name the new folder graphics. You can click on the folder and drag your images into the browser to save them in your Dropbox account.
 
 ### Accessing Images From Sylex
 
-Now that you have your images folder with graphic files setup on in your Dropbox account you can go back to Silex to add graphic blocks to your page.  
-1. Click on the add elements button and select Add Image from the menu. A new window will open up asking you to select the icon that represents the file storage service you are using. 
-2. Click on the Dropbox icon and you will be asked if you want to authorize Cloud Explorer to access your Dropbox account.   3. Click the continue link and then click the allow button on the Dropbox page that opens. You will be brought back to Silex. A Browse Your Cloud Drives window will show a list of the files and folders currently saved on Dropbox.  
-4. Open the graphics folder and click on the file you want to import into your Silex project.     
-5.You will be brought back to the main Silex editing window with the image in the middle of the screen. 
+Now that you have images saved in your graphics folder in the Dropbox cloud you can go back to Silex to add graphic blocks to your webpage.  
+1. Click on the add elements button and select _Add Image_ from the menu. A new window will open up asking you to select the icon that represents the file storage service you are using.  
+ 
+2. Click on the Dropbox icon and you will be asked if you want to authorize Cloud Explorer to access your Dropbox account.  
+3. Click the _continue_ link and then click the _allow_ button on the Dropbox page that opens. You will be brought back to Silex. A _Browse Your Cloud Drives_ window will show a list of the files and folders currently saved on Dropbox.  
+4. Open the graphics folder and click on the file you want to import into your Silex project.  
+     
+5. You will be brought back to the main Silex editing window with the image in the middle of the screen.  
 
-You can move and resize the image using the standard mouse options. Opacity and borders can be edited in the menu on the right side of the screen. 
+You can move and resize the image using the standard block editing mouse options. Opacity and borders can be edited in the menu on the right side of the screen. 
 
 
 
