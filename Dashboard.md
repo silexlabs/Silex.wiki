@@ -6,7 +6,7 @@ The dashboard provides the following options:
 ### File History
 * Select an html file from the recent html file history listing to open for further editing (files are pulled from cloud storage). 
 ### Import
-* The import button allows users to open Silex projects from the storage service they are using: GitHub, Dropbox, GetDav or ftp services are currently available. 
+* The import button allows users to open Silex projects from the storage service they are using: GitHub, Dropbox, WebDav or ftp services are currently available. 
 ### Blank Layouts
 Below the html file history is a set of four basic web page sectional layouts that can be used to start designing a new website from scratch.
 
