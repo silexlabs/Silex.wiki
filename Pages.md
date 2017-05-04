@@ -14,7 +14,11 @@ You can add, rename, delete, reorder pages with the buttons at the bottom:
 
 ![manage pages](https://cloud.githubusercontent.com/assets/715377/21454556/d369cb4a-c919-11e6-909a-1ac5dcecb055.png)
 
-When you select an element, you can set on which pages it is visible from the [[properties]] panel. You can also "link" it to a specific page with the "link to" dropdown list from the [[properties]] panel, so that it opens the selected page when you click on the element.
+## Elements properties linked to pages
+
+When you select an element, you can set on which pages it is visible from the [[properties]] panel. 
+
+You can also "link" it to a specific page with the "link to" dropdown list from the [[properties]] panel, so that it opens the selected page when you click on the element.
 
 ## Links
 
