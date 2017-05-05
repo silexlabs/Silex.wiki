@@ -28,6 +28,10 @@ We're always working to improve our documentation. If there is a document or vid
 [Publishing your Website Online](https://www.youtube.com/watch?v=13MPr7fPr_M)
 [Responsive Mobile Design](https://www.youtube.com/watch?v=7wVIPL9wVrE)  
 
+Silex + Github = ♡
+* [Github as a free Cloud storage](https://youtu.be/Lf5r70ZvIQ4)
+* [Collaborative web design](https://youtu.be/6nVdJNjWWiU)
+* [Free web hosting](https://youtu.be/_B7VyV_iTVw)
 
 #### French Language
 
@@ -41,4 +45,9 @@ We're always working to improve our documentation. If there is a document or vid
 [Publishing a Silex Website on Netlify](https://www.youtube.com/watch?v=eg_4QnQR4kw)  
 [Publishing a Silex Website on Netlify, version 2](https://www.youtube.com/watch?v=tJVIfFhZN4g)  
 [SEO Optimization for a Silex Website on Netlify](https://www.youtube.com/watch?v=j500skZbcDU)
+
+Silex + Github = ♡
+* [Github comme un service cloud](https://youtu.be/vUNVJtOVyHg)
+* [Web design collaboratif](https://youtu.be/pV5jnl3KWC0)
+* [Hébergement gratuit](https://youtu.be/zVKmULxSO3k)
 
