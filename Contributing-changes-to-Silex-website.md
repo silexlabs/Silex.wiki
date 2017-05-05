@@ -1,6 +1,6 @@
 Silex uses online "drives" (or cloud services) for [data storage](data-storage).
 
-Contributing to Silex is easy with Github. Here are the steps you need to take to contribute to the [Silex website](http://www.silex.me/) project.
+Contributing to someone else's website is easy with Silex+Github. Here are the steps you need to take to contribute to the [Silex website](http://www.silex.me/) project.
 
 ## Fork
 
