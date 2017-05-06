@@ -40,6 +40,8 @@ Silex + Github = ♡
 [Introductory Silex Series](https://www.youtube.com/playlist?list=PLLW5YfXlahjMnHoiMoUaKRqGZO5V5diWC)  
 [Advanced Silex Series](https://www.youtube.com/playlist?list=PLLW5YfXlahjNucRoKj4fAal17fNlPmeht)
 
+[Tutoriels vidéo Silex](https://www.silexlabs.org/tutoriels-video-silex/)
+
 ##### Videos 
 
 [Publishing a Silex Website on Netlify](https://www.youtube.com/watch?v=eg_4QnQR4kw)  
