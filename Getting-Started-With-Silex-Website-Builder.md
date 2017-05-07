@@ -6,7 +6,7 @@ This article needs screen shots and rewriting. Login and click "edit" to contrib
 
 Silex is a basic web builder that anyone can use to create webpages.
 
-The page is built in blocks; text blocks, photos, or image blocks, html blocks, container blocks, all residing inside the insert tab. 
+The page is built in blocks: text blocks, photos, or image blocks, html blocks, container blocks, all reside inside the insert tab. 
 
 **See [[this help section with details about Silex UI|editor-ui]].**
 
@@ -41,22 +41,28 @@ Text, image, container and html blocks can be resized, and re-positioned using t
 * The height and width of a block can be changed by left clicking and dragging the sides to the appropriate height and width.
 * Block height and width can also be proportionally changed by clicking and dragging a corner point of a block to make it larger or smaller. 
 
-### Add Text
- To include text in a webpage click the _Add Text_ option. A re-sizable box will appear on the page. To edit text, users can click on the pencil icon at the top of the screen or double click the text box they would like to edit. A standard menu bar runs along the top of the editing window, which allows users to change text attributes using standard word processor text formatting options such as: size, font, list type, alignment, text color, etc. To edit the content of a text block simply click in the text window, and start typing. Once the user is done they can simply close the box and their text block will be updated. 
+## Add Text
+ To include text in a web page click the _Add Text_ option. The following options are available:
+*  A re-sizable box will appear on the page that allows you to change block size and position.
+*  To edit text, you can click on the pencil icon at the top of the screen or double click the text box you would like to edit. 
+*  Now you can start typing. Once you're done you can simply close the box and their text block will be updated.  
 
-### Graphics
+A standard menu bar runs along the top of the text editing window, which allows users to change text attributes using standard word processor formatting options such as: size, font, list type, alignment, text color, etc. 
 
-Text is only one part of the equation when we're designing a webpage. The modern internet user will take one quick look at the endless stream of text on a flat colored background, sigh and just close your page out of boredom. To really grab the average user's attention you need graphics, which takes a little more effort than text. Text is embedded in your HTML page right along with the code, but images cannot be saved in the HTML document. To solve this problem you will need to setup and manage storage space for your graphical page elements.
+## Graphics
+Text is only one part of the equation when we're designing a webpage. To really grab the average internet user's attention you need graphics, which takes a little more effort than text. Text is embedded in your HTML page right along with the code, but images cannot be saved in the HTML document. To solve this problem you will need to setup and manage storage space for your graphical page elements.
 ### Storage
 
-The Silex Editor allows users to use several different cloud storage services and local storage tools to manage your website. The simplest service to link your Silex project to in the beginning will be Dropbox.
+The Silex Editor allows users to choose from several different cloud storage services and local storage tools to manage projects. The simplest service to use in the beginning will be Dropbox.
 
-First you will need to sign up for a dropbox account at [dropbox.com](www.dropbox.com). After your account is setup download the Dropbox app. This app will give you access to 2 gigabytes (available for free) on the Dropbox cloud server. The Dropbox app links your computer to your cloud account allowing you to upload and download files in larger folders and archives that would otherwise be difficult to transfer. You can also access your account directly from a browser window.
+### Dropbox
+First you will need to sign up for a Dropbox account at [dropbox.com](www.dropbox.com). After your account is setup you have access to 2 gigabytes of cloud storage directly from your browser. The browser window links your computer to the Dropbox account, allowing you to upload and download files in larger folders and archives that would otherwise be difficult to transfer. 
 
-Once your account is setup the first thing you should do is create a folder for your website graphics. Click on the folder option and name the new folder graphics. You can click on the folder and drag your images into the browser to save them in your Dropbox account.
+Now that your account is set up the first thing you should do is create a folder for your website graphics.   
+* Click on the folder option to create a new folder, and name it graphics. 
+* You can click on the folder and drag your images into the browser to save them in your Dropbox account.
 
 ### Accessing Images From Sylex
-
 Now that you have images saved in your graphics folder in the Dropbox cloud you can go back to Silex to add graphic blocks to your webpage.  
 1. Click on the add elements button and select _Add Image_ from the menu. A new window will open up asking you to select the icon that represents the file storage service you are using.  
  
@@ -68,11 +74,27 @@ Now that you have images saved in your graphics folder in the Dropbox cloud you 
 
 You can move and resize the image using the standard block editing mouse options. Opacity and borders can be edited in the menu on the right side of the screen. 
 
+## Add Container
+Containers can be used as graphical framing devices to offset text or images from complex backgrounds. Container color is changed in the _background color_ drop-down in the menu on the right side of the editor. You can click on a color in the color palette window to change block color, or select a hex color code. 
+
+## Don't Forget To Save!
+You've created a lovely page promoting your exciting new service to the community. Eye catching images draw the reader's attention to engaging promotional writing. The final step in your day's work is to save your files in Dropbox:
+1. Create a new folder with the name of your project in Dropbox.  
+2. Drag and drop the graphics folder into the new folder.
+3. In Silex open the file menu and click on _Save website_. 
+4. The Cloud Explorer page will open your Dropbox account. Click on your project folder to open it.
+5. In the blue bar at the bottom of the window you can type in the name of your html file and click save.
+
+You now have a brand new web site! 
+At this point you have all the files needed to build a website saved in your Dropbox account. In order to actually publish your website, you will need to setup server space, upload your files, and assign an official domain name. This process is covered in more detail [here](https://github.com/silexlabs/Silex/issues/238).
+
+## Further Learning Opportunities
+
+The tools available in Silex allow you to build a basic static page using layers, text, graphics, and color at the click of a mouse button. This is great, because it removes a lot of the boring coding work that used be involved in creating websites.
+
+When your ready html blocks and the CSS section of the Silex Editor allow you to do advanced design work, and develop the fundamental skills to take your web development skills to the next level. You can learn to add interactive logic using javascript, flashy effects and animation to any element on your page using HTML5 and CSS3, or simply link your site to other media and websites that you want to share with your audience. The only limit is your imagination. 
 
 
+       
 
-## And more
 
-I'm not explaining an HTML element... If you knew THAT, you wouldn't be reading THIS! But just for those of you who wanted to know, if you wanted to link to another website, a photo that already is hosted somewhere online, or embed a You-Tube video into your page, the HTML block is what you need to use for that. You'll need to know HTML programming language, or know how to copy embed code into the block to make it work... That's too much information for this simple tutorial to contain, but sources exist where you can learn more, search in google for HTML coding tutorials. Or simply use [embed.ly](http://embed.ly/) to create an embed code.
-
-Now you know how to create a basic web page with text, graphics and photos using Silex. Don't forget to save your creation in your dropbox folder before you close the browser tab, or window you're working in, or all your effort will disappear into cyberspace! Save the file with the name you want (avoid accents and strange characters). Once it's saved in dropbox, you can preview it! No one else can see it yet.... You'll need a domain name, server space from a web host and a hosting account for that (see this [issue about publishing your site online](https://github.com/silexlabs/Silex/issues/238)), then you can learn more about FTP where you'll transfer your saved page and all the graphics you used from dropbox to the web host's server... If you built multiple pages, you'll upload them all, that's how you'll "go live online" with your creation.
