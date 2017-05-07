@@ -92,7 +92,7 @@ At this point you have all the files needed to build a website saved in your Dro
 
 The tools available in Silex allow you to build a basic static page using layers, text, graphics, and color at the click of a mouse button. This is great, because it removes a lot of the boring coding work that used be involved in creating websites.
 
-When you're ready html blocks and the CSS section of the Silex Editor allow you to do advanced design work, and develop the fundamental skills to take your web development skills to the next level. You can learn to add interactive logic using javascript, flashy effects and animation to any element on your page using HTML5 and CSS3, or simply link your site to other media and websites that you want to share with your audience. The only limit is your imagination! 
+When you're ready, html blocks and the CSS section of the Silex Editor allow you to do advanced design work, and take your web development skills to the next level. You can learn to add interactive logic using javascript, flashy effects and animation to any element on your page using HTML5 and CSS3, or simply link your site to media and websites that you want to share with your audience. The only limit is your imagination! 
 
 
        
