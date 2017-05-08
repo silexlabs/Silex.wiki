@@ -156,7 +156,7 @@ Components are like elements in that they can be added to the stage and manipula
 
 A component is based on an element, but it adds special functionality. It has additional parameters which depend on the component, e.g. a list of images for a slideshow.
 
-So the components can be added the same way ("+" menu) and they also have [properties] (#properties). But they also have parameters, which can be changed with the params panel. Double click on a component to display the params panel.
+So the components can be added the same way ("+" menu) and they also have [properties](#properties). But they also have parameters, which can be changed with the params panel. Double click on a component to display the params panel.
 
 ##### Technical overview of Silex components 
 
