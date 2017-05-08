@@ -159,7 +159,7 @@ A component is based on an element, but it adds special functionality. It has ad
 So the components can be added the same way ("+" menu) and they also have [properties](#properties). But they also have parameters, which can be changed with the params panel. Double click on a component to display the params panel.
 
 Here are the available components
-* [[live map component]]
+* [[Live map component]]
 * [[Contact form component]]
 * [[Share bar component]]
 * [[Slideshow component]]
