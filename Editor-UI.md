@@ -48,15 +48,15 @@ The dashboard provides the following options:
 * Select an html file from the recent html file history listing to open for further editing (files are pulled from cloud storage).   
 
 #### Import
-* The import button allows users to open Silex projects from the storage service they are using: GitHub, Dropbox, WetDav or ftp services are currently available. 
+* The import button allows users to open Silex projects from the storage service they are using: GitHub, Dropbox, WebDav or ftp services are currently available. 
 
 #### Blank Layouts
 Below the html file history is a set of four basic web page sectional layouts that can be used to start designing a new website from scratch.
 
 * _**Blank**_ layout allows users to set up a complete layout from scratch with no predefined headers or footers.
 * **_Desktop_** layout allows users to set up a layout predefined to properly fit larger desktop computer screens including a predefined header and footer section for the page.
-* **_Narrow_** layout allows users to set up a layout predefined -fill with proper description-
-* **_Responsive_** layout allows users to set up a layout predefined -fill with proper description-
+* **_Narrow_** layout allows users to set up a layout predefined to work with smaller mobile devices, such as tablets.
+* **_Responsive_** layout allows users to set up a layout predefined to initially fit mobile phones, but a responsive page can easily be resized to fit other device screens without formatting issues coming up.
 
 #### Community Templates 
 Users can also start building a website based on pre-made templates provided for Silex users under the creative commons license.
