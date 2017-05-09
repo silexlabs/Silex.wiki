@@ -58,30 +58,23 @@ Below the html file history is a set of four basic web page sectional layouts th
 * **_Narrow_** layout allows users to set up a layout predefined to work with smaller mobile devices, such as tablets.
 * **_Responsive_** layout allows users to set up a layout predefined to initially fit mobile phones, but a responsive page can easily be resized to fit other device screens without formatting issues coming up.
 
-#### Community Templates 
+#### Community Templates
 Users can also start building a website based on pre-made templates provided for Silex users under the creative commons license.
 
 A set of thumbnails is listed that gives users a quick preview of the templates available for use. 
 Under each thumbnail the template name is listed on the left and users can click on three other options to the right to get more information about the template they are interested in
 * **_Preview_** opens the template demo website in a new browser tab so users can review the sections of each template in detail.
-* **_Detail_** opens up the readme.md file associated with the template on GitHub so users can get background info for  each template.
+* **_Detail_** opens up the readme.md file associated with the template on GitHub so users can get background info for each template.
 * **_Select_** opens a chosen template the Silex editing window. 
 
-Once a blank layout or community template is selected the [primary Silex editing window](https://github.com/silexlabs/Silex/wiki/Silex-UI) will open and users can begin designing and exploring the full functionality of Silex. You can find [more help in the wiki pages](https://github.com/silexlabs/Silex/wiki/).
+Once a blank layout or community template is selected, the primary Silex editing window (below) will open and users can begin designing and exploring the full functionality of Silex. 
 
-#### Quick Usage Examples 
+![Blank Silex Editor](https://cloud.githubusercontent.com/assets/22356441/25876498/70f96f7c-34d2-11e7-8ffb-7901b45e0c59.png)
 
-Here is how to use the Dashboard to edit a template:
-
-![templates](https://cloud.githubusercontent.com/assets/6483546/22692819/feabf472-ed40-11e6-8f9e-8ddfe926dd68.gif)
-
-Here is how to use the Dashboard to open a website from cloud storage (Dropbox, github, owncloud...):
-
-![import](https://cloud.githubusercontent.com/assets/6483546/22692817/fe7364d6-ed40-11e6-8237-7abb4cca1d0d.gif)
-
-Here is how to start a website from scratch with a "blank layout":
-
-![layouts](https://cloud.githubusercontent.com/assets/6483546/22692818/fe9764da-ed40-11e6-92c3-8c194d1949c1.gif)
+For further information, you can find these short dashboard-related videos under [Tutorials and Guides](https://github.com/silexlabs/Silex/wiki/Tutorials-and-Guides):   
+* [Opening a Website from Cloud Storage via the Dashboard](https://github.com/silexlabs/Silex/wiki/Opening-Website-from-Cloud-Storage-via-Dashboard)   
+* [Starting a Website from a Blank Layout](https://github.com/silexlabs/Silex/wiki/Starting-a-Website-From-a-Blank-Layout)   
+* [Using the Dashboard to Edit a Template](https://github.com/silexlabs/Silex/wiki/Using-the-Dashboard-to-Edit-a-Template) 
 
 <hr></hr>
 
