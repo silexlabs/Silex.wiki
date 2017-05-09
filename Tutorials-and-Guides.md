@@ -23,10 +23,13 @@ We're always working to improve our documentation. If there is a document or vid
 ##### Videos  
 [Inserting and Embedding](https://www.youtube.com/watch?v=n-JAXH_XDhg)  
 [Inserting Simple Elements](https://www.youtube.com/watch?v=fzscKP0rqAI)  
-[Make a Website in Under 30 mins Without Writing Code](https://www.youtube.com/watch?v=LZl_owOFQLQ&feature=youtu.be&t=20m19s)  
+[Make a Website in Under 30 mins Without Writing Code](https://www.youtube.com/watch?v=LZl_owOFQLQ&feature=youtu.be&t=20m19s)   
+[Opening a Website from Cloud Storage via the Dashboard](https://github.com/silexlabs/Silex/wiki/Opening-Website-from-Cloud-Storage-via-Dashboard)   
 [Playing with CSS and Live Preview](https://www.youtube.com/watch?v=KpqljMFTJZ8)  
 [Publishing your Website Online](https://www.youtube.com/watch?v=13MPr7fPr_M)
 [Responsive Mobile Design](https://www.youtube.com/watch?v=7wVIPL9wVrE)  
+[Starting a Website from a Blank Layout](https://github.com/silexlabs/Silex/wiki/Starting-a-Website-From-a-Blank-Layout)  
+[Using the Dashboard to Edit a Template](https://github.com/silexlabs/Silex/wiki/Using-the-Dashboard-to-Edit-a-Template)
 
 Silex + Github = ♡
 * [Github as a free Cloud storage](https://youtu.be/Lf5r70ZvIQ4)
