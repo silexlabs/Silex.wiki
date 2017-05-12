@@ -3,7 +3,7 @@ We're always working to improve our documentation. If there is a document or vid
 ## Documents
 [Contributing Changes to the Silex Website](https://github.com/silexlabs/Silex/wiki/Contributing-changes-to-Silex-website)  
 [Data Storage Options](https://github.com/silexlabs/Silex/wiki/Data-Storage)  
-[Forking, Branching, and Making a Pull Request](https://github.com/silexlabs/Silex/wiki/making-a-pull-request)  
+[Forking, Branching, and Making a Pull Request](https://github.com/silexlabs/Silex/blob/develop/CONTRIBUTING.md)  
 [Getting Started with Silex Website Builder](https://github.com/silexlabs/Silex/wiki/Getting-Started-With-Silex-Website-Builder)  
 [Hosting a Silex Instance](https://github.com/silexlabs/Silex/blob/develop/readme.md)    
 [Keyboard Shortcuts](https://github.com/silexlabs/Silex/wiki/Keyboard-Shortcuts)  
