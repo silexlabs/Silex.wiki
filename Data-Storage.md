@@ -39,23 +39,33 @@ Dropbox saves user data provided when individuals sign up for the service includ
 See  [[publish on Dropbox and then host your website online]]
 
 ## ftp
+**Overview**   
+The ftp protocol allows developers working online to manage file transfers between home computers and servers that are used to store data and develop websites and apps. Wed developers in the pasted used ftp clients to connect with servers to manage files.   
+**Logging In**  
+To begin the process you need to log in to your server account. You will need the following information:
+* host
+* username
+* password
+* port
 
-> contribution / help wanted
-> explain what it is, how it is good/bad for users privacy, price, etc.
+1. In order to make a connection with your server you will need to get the hostname used to make an ftp connection to your server account. You can acquire this by logging in to your account. host name example- files.000webhost.com.  
+2. Use the username given for ftp access to your server account.
+3. For ftp access users generally use the same password they would use to access their server account.
+4. Port 21 is the standard for ftp server access, unless otherwise noted by your webhost.  
+
+Once you are logged in a list of file folders are displayed in a list. You can click folders to open them. Drag and drop files to put them on the server in the same files are managed in Dropbox.
+
+**Positives**
+Users don't have to rely on third party companies to back data in the cloud. Ftp users only have to rely on ftp client applications to manage file transfers from local computers to servers.
+
+**Negatives**
+Users have to have access to a local computer to transfer files to the server via ftp. If other individuals get a user's webhost login information they will be able to manipulate a users hosting account any way they see fit, until the logins are changed. 
+  
+    
 
 ## WebDav
 **Overview**  
-WebDav is provided by StorageMadeEasy.com as a web app that allows users to access multiple cloud services through a single interface. The free WebDav service allows for access to over 50 cloud storage service providers: Google drive, Office 365, Dropbox, iCloud and many more. However, a free user account is limited to synchronizing 3 cloud services with their WebDav account. 
 
-**Features**  
-* WebDav is compatible with all major operating systems: Windows, Mac, Linux, Android, iOS, Blackberry, and Windows Mobile. 
-* Free users get a 5 gigabyte Amazon S3 account for data storage. 
-* The SME dashboard allows users to: 
-  * access multiple cloud storage accounts and open files  
-  * upload files to multiple storage accounts
-  * search for files by name
-  * set up group access for collaboration on files in your cloud storage accounts  
-**More to Come**
 
 > contribution / help wanted
 > explain what it is, how it is good/bad for users privacy, price, etc.
