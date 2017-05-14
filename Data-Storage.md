@@ -55,13 +55,13 @@ To begin the process you need to log in to your server account. You will need th
 
 Once you are logged in a list of file folders are displayed in a list. You can click folders to open them. Drag and drop files to put them on the server in the same files are managed in Dropbox.
 
-**Price**
+**Price:**
 Free
 
-**Positives**
+**Positives**  
 Users don't have to rely on third party companies to back data in the cloud. Ftp users only have to rely on ftp client applications to manage file transfers from local computers to servers.
 
-**Negatives**
+**Negatives**  
 Users have to have access to a local computer to transfer files to the server via ftp. If other individuals get a user's webhost login information they will be able to manipulate a users hosting account any way they see fit, until the logins are changed. 
   
     
