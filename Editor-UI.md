@@ -6,6 +6,7 @@ The Silex editor is where you build and edit your website. Here we'll go through
 
 Explore the editor by clicking the links to see more detailed information about specific parts of the UI:
 
+[Components](#components)  
 [Context Menu](#context-menu)  
 [Dashboard](#dashboard)  
 [Elements](#elements)  
@@ -28,8 +29,36 @@ In mobile editor, use the keyboard arrow keys to move elements up/down in their 
 
 ## UI Component Details
 
+### <h3 id="components">Components</h3>
+
+Components are like elements in that they can be added to the stage and manipulated like the base elements, e.g. the text box.
+
+A component is based on an element, but it adds special functionality. It has additional parameters which depend on the component, e.g. a list of images for a slideshow.
+
+So the components can be added the same way ("+" menu) and they also have [properties](#properties). But they also have parameters, which can be changed with the params panel. Double click on a component to display the params panel.
+
+> [Help wanted](): add these pages into this page
+Here are the available components:
+* [[Live map component]]
+* [[Contact form component]]
+* [[Share bar component]]
+* [[Slideshow component]]
+* [[Skill bar component]]
+
+##### Technical overview of Silex components 
+
+In Silex, components are made of two files:
+* a template file (.ejs) which contains HTML code (it may include Javascript and CSS)
+* a yaml file (.yml) which holds all the info about the component, the description of its parameters, etc
+
+See the [component files in Silex source code](https://github.com/silexlabs/Silex/tree/develop/src/components).
+
+Silex uses [Prodotype](https://github.com/lexoyo/Prodotype) to compile the components and to create the UI which allows you to edit their parameters.
+
+<hr></hr>
+
 ### <h3 id="context-menu">Context Menu</h3>
-> this section needs to be updated with the latest version of Silex (help needed)
+> this section needs to be updated with the latest version of Silex - [help needed](https://github.com/silexlabs/Silex/issues/608)
 
 #### Description
 
@@ -80,7 +109,7 @@ For further information, you can find these short dashboard-related videos under
 <hr></hr>
 
 ### <h3 id="elements">Elements</h3>
-> this section needs more details (help needed)
+> this section needs more details - [help needed](https://github.com/silexlabs/Silex/issues/608)
 
 Think of Silex elements as building blocks. You use them to create your website content.
 
@@ -98,9 +127,6 @@ Double click on an element to edit its content.
 * [Sections](#sections)
 
 ![the + menu](https://cloud.githubusercontent.com/assets/6483546/22599370/0010270a-ea37-11e6-94e2-1178f6c2cebd.png)
-
-##### Specialty Elements:
-* [Components](#components)
 
 ##### <h5 id="text">Text</h5>
 
@@ -136,7 +162,7 @@ Sections are designed to be used for:
 * Websites containing pages of different heights
 * Easy rearranging of content - move sections up/down with keyboard arrow keys
 
-> help wanted: Add tutorials for the options above - ask in the [forum](https://github.com/silexlabs/Silex/issues) to learn more
+> help wanted: Write a tutorial for any of the options above - check [here](https://github.com/silexlabs/Silex/issues/608) to learn more.
 
 *Tip*: You can force the width of the foreground containers for all sections of the website: 
  * Open **Settings**
@@ -144,36 +170,10 @@ Sections are designed to be used for:
 
 ![screenshot from 2017-03-01 13-42-24](https://cloud.githubusercontent.com/assets/6483546/23460333/2eee5486-fe85-11e6-88bd-8e61904f1d72.png)
 
-##### <h5 id="components">Components</h5>
-
-Components are like elements in that they can be added to the stage and manipulated like the base elements, e.g. the text box.
-
-A component is based on an element, but it adds special functionality. It has additional parameters which depend on the component, e.g. a list of images for a slideshow.
-
-So the components can be added the same way ("+" menu) and they also have [properties](#properties). But they also have parameters, which can be changed with the params panel. Double click on a component to display the params panel.
-
-Here are the available components
-* [[Live map component]]
-* [[Contact form component]]
-* [[Share bar component]]
-* [[Slideshow component]]
-* [[Skill bar component]]
-
-##### Technical overview of Silex components 
-
-In Silex, components are made of two files:
-* a template file (.ejs) which contains HTML code (it may include Javascript and CSS)
-* a yaml file (.yml) which holds all the info about the component, the description of its parameters, etc
-
-See the [component files in Silex source code](https://github.com/silexlabs/Silex/tree/develop/src/components).
-
-Silex uses [Prodotype](https://github.com/lexoyo/Prodotype) to compile the components and to create the UI which allows you to edit their parameters.
-
-<hr></hr>
 
 ### <h3 id="main-menu">Main Menu</h3>
 
-> this section needs to be updated with the latest version of Silex (help needed)
+> this section needs to be updated with the latest version of Silex - [help needed](https://github.com/silexlabs/Silex/issues/608)
 
 ![Silex menu](screenshots/menu.png)
 
@@ -253,7 +253,7 @@ When you select an element, you can set on which pages it is visible from [prope
 
 ### <h3 id="properties">Properties</h3>
 
-> this section needs to be updated with the latest version of Silex (help needed)
+> this section needs to be updated with the latest version of Silex - [help needed](https://github.com/silexlabs/Silex/issues/608)
 
 #### Description
 
@@ -273,7 +273,7 @@ This is where you can edit the properties of the elements selected on the [stage
 
 ### <h3 id="settings">Settings</h3>
 
-> this section needs to be updated with the latest version of Silex (help needed)
+> this section needs to be updated with the latest version of Silex - [help needed](https://github.com/silexlabs/Silex/issues/608)
 
 The settings button
 
@@ -316,5 +316,5 @@ Double click on a text, HTML box or image to open an editor and change it.
 
 #### Description
 
-> This section is written, but needs to be copied over. [View the issue here](https://github.com/silexlabs/Silex/issues/605). (help needed)
+> This section is written but needs to be copied over. [View the issue here](https://github.com/silexlabs/Silex/issues/605). (help needed)
 
