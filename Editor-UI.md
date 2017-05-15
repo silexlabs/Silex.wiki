@@ -13,7 +13,7 @@ Explore the editor by clicking the links to see more detailed information about 
 [Pages](#pages)  
 [Properties](#properties)  
 [Settings](#settings)  
-[Stage](#stage) 
+[Stage](#stage)   
 [Widgets](#widgets) 
 
 ## Editing Techniques
