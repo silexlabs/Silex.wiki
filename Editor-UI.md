@@ -13,7 +13,8 @@ Explore the editor by clicking the links to see more detailed information about 
 [Pages](#pages)  
 [Properties](#properties)  
 [Settings](#settings)  
-[Stage](#stage)  
+[Stage](#stage) 
+[Widgets](#widgets) 
 
 ## Editing Techniques
 
@@ -310,4 +311,10 @@ Press shift (↑) and drag elements around to keep them aligned.
 Double click on a text, HTML box or image to open an editor and change it.
 
 ![Silex UI](screenshots/stage.png)
+
+### <h3 id="widgets">Widgets</h3>
+
+#### Description
+
+> This section is written, but needs to be copied over. [View the issue here](https://github.com/silexlabs/Silex/issues/605). (help needed)
 
