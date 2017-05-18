@@ -4,11 +4,11 @@ This article needs screen shots. Login and click "edit" to contribute. Ask [here
 
 ## About Silex
 
-Silex is a WYSIWYG drag and drop static website builder created with the express purpose to allow anyone, regardless of skill level, to create their own webpages. Simple menus allow users to assemble design elements built in basic units called "blocks" which include: text, image, container, html and section. 
+Silex is a WYSIWYG drag and drop static website builder created with the express purpose to allow anyone, regardless of skill level, to create their own webpages. Simple menus allow users to assemble design elements built in basic units called "blocks" which include: text, image, container, html and section. Making for a user-friendly, efficient design experience.
 
 The Silex Website Builder also allows users to complete all their design work online and save the final product in cloud storage. Users never have to manage files at home, and work will always be backed up online.   
 
-This guide will provide a quick review of the basic functions of the Silex Web Builder. **See [[this help section for more in-depth information about the Silex UI|editor-ui]].**
+This guide will provide a quick review of the basic functions of the Silex Web Builder. **[[See this help section for more in-depth information about the Silex UI|editor-ui]].**
 
 ## Dashboard
 
@@ -20,14 +20,14 @@ When the Silex Editor is opened the first page a new designer will see is the da
 The user can select one of four blank layouts. The layouts allow users to build pages that can be formatted to fit specific types of devices: 
 * Blank - does not setup specific page formatting
 * Desktop - desktop computers 
-* Narrow - tablets
-* Responsive - mobile phones
+* Narrow - tablets, smaller laptops, and other mobile computing devices
+* Responsive - allows for flexible resizable websites that will work well with any device. 
 
 ### Community Templates
-Community templates are generic webpages that have been designed using Silex and made available to the public under the creative commons license. Templates give users a starting point to work from so that they don't have to assemble their own fonts, page layout concepts, and design elements. Users can simply swap out text and pictures or move around pre-made design elements to fit their custom design requirements.
+Community templates are generic webpages that have been designed using Silex, and made available to the public under the creative commons license. Templates give users a starting point to work from so that they don't have to assemble their own fonts, page layout concepts, and design elements. Users can simply swap out text and pictures, or move around pre-made design elements to fit their custom design requirements.
 
 ## Creating Elements
-To begin, click the add elements button. A menu will pop up that gives several options: 
+To add a design element click the add elements button. A menu will pop up that gives several options: 
 
 * Add Text
 * Add Image
@@ -37,30 +37,30 @@ To begin, click the add elements button. A menu will pop up that gives several o
   
 ![Elements Menu](https://cloud.githubusercontent.com/assets/6483546/22599370/0010270a-ea37-11e6-94e2-1178f6c2cebd.png)
 
-There is no limit to the number of element blocks users can creating, and the positioning and sizing options are quite flexible.
+There is no limit to the number of element blocks users can create, and the positioning and sizing options are quite flexible.
 
 ### Element Block Position and Size
-Text, image, container and html blocks can be resized, and re-positioned using the following basic edit functions:
-* Users can left click and drag to move boxes around the edit window.
-* The height and width of a block can be changed by left clicking and dragging the sides to the appropriate height and width.
+Text, image, container, and html blocks can be resized, and re-positioned using the following basic edit functions:
+* Users can left-click and drag to move boxes around the edit window.
+* The height and width of a block can be changed by left-clicking and dragging the sides to the appropriate height and width.
 * Block height and width can also be proportionally changed by clicking and dragging a corner point of a block to make it larger or smaller. 
 
 ## Add Text
- To include text in a web page click the _Add Text_ option. The following options are available:
+ To include text in a webpage click the _Add Text_ option. The following options are available:
 *  A re-sizable box will appear on the page that allows you to change block size and position.
 *  To edit text, you can click on the pencil icon at the top of the screen or double click the text box you would like to edit. 
-*  Now you can start typing. Once you're done you can simply close the box and their text block will be updated.  
+*  Now you can start typing. Once you're done you can simply close the box, and the text block will be updated.  
 
 A standard menu bar runs along the top of the text editing window, which allows users to change text attributes using standard word processor formatting options such as: size, font, list type, alignment, text color, etc. 
 
 ## Graphics
-Text is only one part of the equation when we're designing a webpage. To really grab the average internet user's attention you need graphics, which takes a little more effort than text. Text is embedded in your HTML page right along with the code, but images cannot be saved in the HTML document. To solve this problem you will need to setup and manage storage space for your graphical page elements.
+Text is only one part of the equation when we're designing a webpage. To really grab the average internet user's attention you need graphics, which takes a little more effort than text. Text is embedded in your HTML page right along with the code, but images cannot be saved in the HTML document. To solve this problem you will need to set up and manage storage space for your graphical page elements.
 ### Storage
 
-The Silex Editor allows users to choose from several different cloud storage services and local storage tools to manage projects. The simplest service to use in the beginning will be Dropbox.
+The Silex Editor allows users to choose from several different cloud storage services and tools to manage projects. The simplest service to use in the beginning will be Dropbox.
 
 ### Dropbox
-First you will need to sign up for a Dropbox account at [dropbox.com](www.dropbox.com). After your account is setup you have access to 2 gigabytes of cloud storage directly from your browser. The browser window links your computer to the Dropbox account, allowing you to upload and download files in larger folders and archives that would otherwise be difficult to transfer. 
+First you will need to sign up for a Dropbox account at [dropbox.com](www.dropbox.com). After your account is set up you have access to 2 gigabytes of cloud storage directly from your browser. The browser window links your computer to the Dropbox account, allowing you to upload and download files in larger folders and archives that would otherwise be difficult to transfer. 
 
 Now that your account is set up the first thing you should do is create a folder for your website graphics.   
 * Click on the folder option to create a new folder, and name it graphics. 
@@ -90,13 +90,13 @@ You've created a lovely page promoting your exciting new service to the communit
 5. In the blue bar at the bottom of the window you can type in the name of your html file and click save.
 
 You now have a brand new web site! 
-At this point you have all the files needed to build a website saved in your Dropbox account. In order to actually publish your website, you will need to setup server space, upload your files, and assign an official domain name. This process is covered in more detail [here](https://github.com/silexlabs/Silex/issues/238).
+At this point you have all the files needed to build a website saved in your Dropbox account. In order to actually publish your website, you will need to set up server space, upload your files, and assign an official domain name. This process is covered in more detail [here](https://github.com/silexlabs/Silex/issues/238).
 
 ## Further Learning Opportunities
 
 The tools available in Silex allow you to build a basic static page using layers, text, graphics, and color at the click of a mouse button. This is great, because it removes a lot of the boring coding work that used be involved in creating websites.
 
-When you're ready, html blocks and the CSS section of the Silex Editor allow you to do advanced design work, and take your web development skills to the next level. You can learn to add interactive logic using javascript, flashy effects and animation to any element on your page using HTML5 and CSS3, or simply link your site to media and websites that you want to share with your audience. The only limit is your imagination! 
+When you're ready, html blocks and the CSS section of the Silex Webpage Builder allow you to do advanced design work, and take your web development skills to the next level. You can learn to add interactive logic using javascript, flashy effects and animation to any element on your page using HTML5 and CSS3, or simply link your site to media and websites that you want to share with your audience. The only limit is your imagination! 
 
 
        
