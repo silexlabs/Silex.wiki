@@ -44,16 +44,15 @@ The ftp protocol allows developers working online to manage file transfers betwe
 
 Silex allows users to transfer webpages developed in the cloud directly to their web-host accounts, bypassing any local storage requirements.   
 **Logging In**  
-To begin the ftp transfer process you need to acquire your ftp account login information which includes the following:  
-* host  
-* username  
-* password  
-* port  
+To begin the ftp transfer process you need to acquire your ftp account login information which includes the following:   
+ 
+* host - In order to make a connection with your server you will need to get the hostname used to make an ftp connection to your server account. You can acquire this by logging in to your account. host name example- files.000webhost.com.  
+    
+* username - Use the username given for ftp access to your server account.  
 
-1. In order to make a connection with your server you will need to get the hostname used to make an ftp connection to your server account. You can acquire this by logging in to your account. host name example- files.000webhost.com.  
-2. Use the username given for ftp access to your server account.
-3. For ftp access users generally use the same password they would use to access their server account.
-4. Port 21 is the standard for ftp server access, unless otherwise noted by your webhost.  
+* password - For ftp access users generally use the same password they would use to access their server account.  
+  
+* port - Port 21 is the standard for ftp server access, unless otherwise noted by your webhosting service provider.    
 
 Using the ftp option in the Silex is quite simple. To save to your website files:  
 1. Select the file menu.  
