@@ -40,18 +40,27 @@ See  [[publish on Dropbox and then host your website online]]
 
 ## ftp
 **Overview**   
-The ftp protocol allows developers working online to manage file transfers between home computers and servers that are used to store data and develop websites and apps. Wed developers in the pasted used ftp clients to connect with servers to manage files.   
+The ftp protocol allows developers working online to manage file transfers between home computers and web hosting accounts, often provided by third party companies. Websites are stored in server space maintained by webhosting companies. Wed developers frequently use ftp clients to connect with web-host servers to manage files.  
+
+Silex allows users to transfer webpages developed in the cloud directly to their web-host accounts, bypassing any local storage requirements.   
 **Logging In**  
-To begin the process you need to log in to your server account. You will need the following information:
-* host
-* username
-* password
-* port
+To begin the ftp transfer process you need to acquire your ftp account login information which includes the following:  
+* host  
+* username  
+* password  
+* port  
 
 1. In order to make a connection with your server you will need to get the hostname used to make an ftp connection to your server account. You can acquire this by logging in to your account. host name example- files.000webhost.com.  
 2. Use the username given for ftp access to your server account.
 3. For ftp access users generally use the same password they would use to access their server account.
 4. Port 21 is the standard for ftp server access, unless otherwise noted by your webhost.  
+
+Using the ftp option in the Silex is quite simple. To save to your website files:  
+1. Select the file menu.  
+2.  Select save website.
+3. Click on the ftp icon.
+4. Fill in the appropriate fields with host, username, password, and port number (most likely 21). 
+5. Click the login button.  
 
 Once you are logged in a list of file folders are displayed in a list. You can click folders to open them. Drag and drop files to put them on the server in the same files are managed in Dropbox.
 
