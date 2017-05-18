@@ -4,11 +4,11 @@ This article needs screen shots. Login and click "edit" to contribute. Ask [here
 
 ## About Silex
 
-Silex is a basic web builder that anyone can use to create webpages.
+Silex is a WYSIWYG drag and drop static website builder created with the express purpose to allow anyone, regardless of skill level, to create their own webpages. Simple menus allow users to assemble design elements built in basic units called "blocks" which include: text, image, container, html and section. 
 
-Pages are built in blocks: text blocks, photos, or image blocks, html blocks, container blocks, all reside in the Add Elements tab. 
+The Silex Website Builder also allows users to complete all their design work online and save the final product in cloud storage. Users never have to manage files at home, and work will always be backed up online.   
 
-**See [[this help section with details about Silex UI|editor-ui]].**
+This guide will provide a quick review of the basic functions of the Silex Web Builder. **See [[this help section for more in-depth information about the Silex UI|editor-ui]].**
 
 ## Dashboard
 
