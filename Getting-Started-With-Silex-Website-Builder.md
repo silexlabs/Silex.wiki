@@ -34,6 +34,7 @@ To begin, click the add elements button. A menu will pop up that gives several o
 * Add Container
 * Add HTML
 * Add Section  
+  
 ![Elements Menu](https://cloud.githubusercontent.com/assets/6483546/22599370/0010270a-ea37-11e6-94e2-1178f6c2cebd.png)
 
 There is no limit to the number of element blocks users can creating, and the positioning and sizing options are quite flexible.
