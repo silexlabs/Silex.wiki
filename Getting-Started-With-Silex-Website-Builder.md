@@ -12,7 +12,9 @@ Pages are built in blocks: text blocks, photos, or image blocks, html blocks, co
 
 ## Dashboard
 
-When the Silex Editor is opened the first page a new designer will see is the dashboard. The dashboard gives two options for building a new webpage. 
+When the Silex Editor is opened the first page a new designer will see is the dashboard. The dashboard gives two options for building a new webpage.  
+
+![Dashboard](https://cloud.githubusercontent.com/assets/715377/20286622/f58e04e0-aac7-11e6-8afd-1136d0771513.png) 
 
 ### Blank Layouts
 The user can select one of four blank layouts. The layouts allow users to build pages that can be formatted to fit specific types of devices: 
@@ -32,6 +34,7 @@ To begin, click the add elements button. A menu will pop up that gives several o
 * Add Container
 * Add HTML
 * Add Section  
+![Elements Menu](https://cloud.githubusercontent.com/assets/6483546/22599370/0010270a-ea37-11e6-94e2-1178f6c2cebd.png)
 
 There is no limit to the number of element blocks users can creating, and the positioning and sizing options are quite flexible.
 
