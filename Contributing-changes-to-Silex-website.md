@@ -1,6 +1,6 @@
 Silex uses online "drives" (or cloud services) for [data storage](data-storage).
 
-Contributing to someone else's website is easy with Silex+Github. Here are the steps you need to take to contribute to the [Silex website](http://www.silex.me/) project.
+Contributing to someone else's website is easy with Silex+Github. Here are the steps you need to follow to contribute to the [Silex website](http://www.silex.me/) project.
 
 ## Fork
 
@@ -20,11 +20,11 @@ Go to silex editor, in the `File` menu click on `open`. It will open a dialog li
 
 Click on Github, which will open a new window (a popup which is Github's property) where you can allow Silex to access your data on Github. Click "accept". You can check [Silex source code](https://github.com/silexlabs/Silex/) and verify (or have someone verify for you) that Silex does not keep your data on the server nor spy you in any way.
 
-Now that your have granted access, you should see your version of Silex website's folder, `www.silex.me` in the list like this:
+Now that you've been granted access, you should see your version of Silex website's folder, `www.silex.me` in the list like this:
 
 ![fork of www.silex.me in the file explorer of silex](https://cloud.githubusercontent.com/assets/715377/18255306/98e261ba-73a8-11e6-9a45-1d70734d31b3.png)
 
-Click on `www.silex.me` and then click on `gh-pages` and then click on `editable.html` to open **your version of the website**, which should look like this:
+Click on `www.silex.me,`then click on `gh-pages,` and click on `editable.html` to open **your version of the website**, which should look like this:
 
 ![editing www.silex.me with silex](https://cloud.githubusercontent.com/assets/715377/18255346/20d2ae4a-73a9-11e6-8039-5c27bb1c2518.png)
 
@@ -44,12 +44,12 @@ Go back to the GitHub [Silex Project Page](https://github.com/silexlabs/www.sile
 
 ![screenshot from 2016-09-05 20-51-51](https://cloud.githubusercontent.com/assets/715377/18255499/9b043084-73aa-11e6-9be8-e3a422486082.png)
 
-Then click the text "compare across forks" and select your fork and the `gh-pages` branch, **on the right** and Silex Labs original fork on the left like this:
+Click the text "compare across forks" and select your fork and the `gh-pages` branch, **on the right** and Silex Labs original fork on the left like this:
 
 ![screenshot from 2016-09-05 20-53-56](https://cloud.githubusercontent.com/assets/715377/18255545/e4606392-73aa-11e6-8b99-965b5524b5ba.png)
 
 Write a message explaining what you changed, and scroll down to click on the "Create Pull Request" button.
 
-You are done, you will receive a notification by email when Silex Labs has accepted your changes, which will be live automatically when they have.
+You are done, you will receive a notification by email when Silex Labs has accepted your changes. Your website updates will go live automatically after Silex Labs approves your design updates.
 
-If Silex Labs leave you comments and you have to change something before they accept the changes, simple save your website in Silex, re-publish it, and you are done - no need to create a pull request again.
+If Silex Labs leave comments for you requesting changes to your site update, simply make the requested changes, save your website in Silex, and re-publish it. You are done - no need to create a pull request again.
