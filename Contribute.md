@@ -37,13 +37,13 @@ We have more and more people using the online version of Silex. You can [host](h
 
 ## Contribute Code and Designs
 
-This is a great chance to give back to the open source community, develop skills, and to gain credibility as a Silex pro, which is great for building client relationships and beefing up your portfolio. After several contributions, you will be added to the Silex [contributors](https://github.com/silexlabs/Silex/blob/master/docs/contributors.md) page.
+This is a great chance to give back to the open source community, develop skills, and gain credibility as a Silex pro, which is great for building client relationships and beefing up your portfolio. After several contributions, you will be added to the Silex [contributors](https://github.com/silexlabs/Silex/blob/master/docs/contributors.md) page.
 
 **Build a [template](https://github.com/silexlabs/Silex/issues?labels=template&state=open)** - Show off your creative skills or just release an unsold work with a creative commons license. Let us know so we can help you distribute and advertise it.
 
 **Create a [widget](https://github.com/silexlabs/Silex/issues?labels=widget&state=open)** - Show off your programming skills by building a widget and releasing it as open source. Tell us about it so we can help get the word out.
 
-**Write Code** - We are open to contributions to the Silex code. If you would like to join the dev team, pick from:
+**Write Code** - We are open to contributions to the Silex code base. If you would like to join the dev team, pick from:
 * [help wanted issue](https://github.com/silexlabs/Silex/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) 
 * [Feature Request](https://github.com/silexlabs/Silex/labels/feature)
 * [bug](https://github.com/silexlabs/Silex/labels/bug)
