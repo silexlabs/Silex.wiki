@@ -28,7 +28,7 @@ Never!
 
 ### Why is Silex so crude compared to other web page/site building tools? ﻿
 
-Silex is developed by its users. We are a team of volunteers, giving our time and energy freely, so it has fewer features than commercial web development tools. In addition to its price (FREE), and its customizability, Silex allows you to roll up your sleeves, and start to learn web design standards and understand code.
+Silex is developed by its users. We are a team of volunteers, giving our time and energy freely, so the Silex Website Builder has fewer features than commercial web development tools. In addition to its price (FREE), and its customizability, Silex allows you to roll up your sleeves, and start to learn web design standards and understand code.
 
 ### I'm new to GitHub, but I want to contribute. How can I get up to speed? 
 
