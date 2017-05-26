@@ -130,27 +130,29 @@ Double click on an element to edit its content.
 
 ##### <h5 id="text">Text</h5>
 
-This is what you need to add text to your website. Double click to open it in the text editor. 
+When you create a text element a re-sizable and movable text box will appear in the middle of the stage. Double click the text box to open it in the text editor. 
 
 ##### <h5 id="images">Images</h5>
 
-When you want to add an image to your website you can move it and resize it freely, but you will need to start with an image element. In the contrary, when you need an image to cover a zone and keep the proportions you can use a container element and set its background image.
+Images can be added to a page in two ways:
 
-Double click on an image to select a new image with the file explorer.
+* A re-sizeable, movable image element can be added to the stage.
+* To use an image to cover a website section that will not change proportions you can create a container element and set a background image.  
+
+To set an image you have to be able to access the image file from cloud storage. The saved image can be used by double clicking on it in the file explorer window.
 
 ##### <h5 id="containers">Containers</h5>
-
-When you want to group elements, or when you need to have a border around an element which is larger than the element itself, put it in a container. To move elements inside a container, add the container, select the elements and drag and drop them in the container.
+To group elements, or setup a border around an element, put it in a container. To move elements inside a container, add the container, select the elements and drag and drop them in the container, sending the container to the back layer.
 
 ##### <h5 id="html">HTML</h5>
 
-When you want to add HTML code to your website, or an embed code which comes from Youtube or open street or twitter map or any service, then you will need an HTML element.
+When you want to add HTML code to your website, embed code for a Youtube video, embed an open-street or twitter map then you will need an HTML element.
 
 Double click on the HTML element to edit its content in the HTML editor.
 
 ##### <h5 id="sections">Sections</h5>
 
-Sections have a background and a foreground, which are both containers in which you can drop elements and which you can style as you like. The background container is 100% width and behind the foreground. The foreground container is centered within the background container. You can change its width just as you would with any other container. 
+Sections have a background and a foreground, which are both containers in which you can drop elements and style as you like. The background container uses a 100% browser width and is set to the background. The foreground container is centered within the background container. You can change its width just as you would with any other container. 
 
 ![screenshot from 2017-03-01 13-43-37](https://cloud.githubusercontent.com/assets/6483546/23460325/2303f9aa-fe85-11e6-956e-df257d5d3462.png)
 
