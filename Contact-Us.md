@@ -1,4 +1,5 @@
-Be in touch! We're always happy to hear your questions and comments. 
+Get in touch!  
+We're always happy to hear your questions and comments. 
 
 #### Email
 contact[at]silexlabs[dot]org
