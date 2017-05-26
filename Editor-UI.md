@@ -31,11 +31,11 @@ In mobile editor, use the keyboard arrow keys to move elements up/down in their 
 
 ### <h3 id="components">Components</h3>
 
-Components are like elements in that they can be added to the stage and manipulated like the base elements, e.g. the text box.
+Components are like elements in that they can be added to the stage, and manipulated like base elements, e.g. the text box.
 
-A component is based on an element, but it adds special functionality. It has additional parameters which depend on the component, e.g. a list of images for a slideshow.
+A component is based on an element, but it adds special functionality. Components have additional parameters which depend on the component type, e.g. a list of images for a slideshow.
 
-So the components can be added the same way ("+" menu) and they also have [properties](#properties). But they also have parameters, which can be changed with the params panel. Double click on a component to display the params panel.
+Components can be added the same way ("+" menu). They have [properties](#properties) and parameters, which can be changed with the params panel. Double click on a component to display the params panel.
 
 > [Help wanted](): add these pages into this page
 Here are the available components:
@@ -53,7 +53,7 @@ In Silex, components are made of two files:
 
 See the [component files in Silex source code](https://github.com/silexlabs/Silex/tree/develop/src/components).
 
-Silex uses [Prodotype](https://github.com/lexoyo/Prodotype) to compile the components and to create the UI which allows you to edit their parameters.
+Silex uses [Prodotype](https://github.com/lexoyo/Prodotype) to compile the components and create the UI which allows you to edit their parameters.
 
 <hr></hr>
 
@@ -69,7 +69,7 @@ This is a list of icons, which changes depending on what you select on the [stag
 <hr></hr>
 
 ### <h3 id="dashboard">Dashboard</h3>
-The dashboard is this panel which is opened when Silex starts.
+The dashboard opens when Silex starts.
 
 ![Silex dialog: create a new website](https://cloud.githubusercontent.com/assets/715377/20286622/f58e04e0-aac7-11e6-8afd-1136d0771513.png)
 
@@ -134,7 +134,7 @@ This is what you need to add text to your website. Double click to open it in th
 
 ##### <h5 id="images">Images</h5>
 
-When you want to add an image and move it and resize it freely you need an image element. In the contrary, when you need an image to cover a zone and keep the proportions you can use a container element and set its background image.
+When you want to add an image to your website you can move it and resize it freely, but you will need to start with an image element. In the contrary, when you need an image to cover a zone and keep the proportions you can use a container element and set its background image.
 
 Double click on an image to select a new image with the file explorer.
 
