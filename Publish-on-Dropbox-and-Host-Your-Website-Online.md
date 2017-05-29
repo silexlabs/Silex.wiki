@@ -1,8 +1,10 @@
 [Dropbox](https://www.dropbox.com/home) is one of the [cloud data storage services supported by Silex](https://github.com/silexlabs/Silex/wiki/data-storage)
 
+Please note that there are other options like github pages, [see this section for other hosting options](https://github.com/silexlabs/Silex/wiki/Publishing-and-Releasing-Your-Website)
+
 Here is how to publish your website to Dropbox and then make it available online:
 
-* Publish your website as described [here](https://github.com/silexlabs/Silex/wiki/Publishing-and-Releasing-Your-Website), choosing a publication folder in your Dropbox
+* [Publish your website as described here](https://github.com/silexlabs/Silex/wiki/Publishing-and-Releasing-Your-Website), choosing a publication folder in your Dropbox
 * go to dropbox.com and download (see the screen shot bellow) the folder in which Silex has published your website (it should contain `index.html`, `assets/`, `js/`, `css/`
 
 ![download from dropbox](https://cloud.githubusercontent.com/assets/715377/18431377/eee59e22-78dc-11e6-900c-fe2c40d0dfbe.png)
