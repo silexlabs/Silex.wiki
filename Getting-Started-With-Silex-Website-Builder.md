@@ -66,7 +66,7 @@ Now that your account is set up the first thing you should do is create a folder
 * Click on the folder option to create a new folder, and name it graphics. 
 * You can click on the folder and drag your images into the browser to save them in your Dropbox account.
 
-### Accessing Images From Sylex
+### Accessing Images From Silex
 Now that you have images saved in your graphics folder in the Dropbox cloud you can go back to Silex to add graphic blocks to your webpage.  
 1. Click on the add elements button and select _Add Image_ from the menu. A new window will open up asking you to select the icon that represents the file storage service you are using.  
  
