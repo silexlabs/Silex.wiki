@@ -198,10 +198,10 @@ Here is the menu content:
     
   * **Elements**  
     * [Text](#text)
-    * [Image](#image)
-    * [Container](#container)
-    * [Html](#html)
-    * [Section](#section)  
+    * [Image](#images)
+    * [Container](#containers)
+    * [TML](#HTML)
+    * [Section](#sections)  
   
   * **Utils**  
     * Contact Form  
