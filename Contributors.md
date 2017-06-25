@@ -24,6 +24,10 @@ Jennifer Parker
 * [Technical writer and engineer with an eye for design](https://www.linkedin.com/mynetwork/invite-accepted/jennifer-parker/)
 * [github](https://github.com/jennparker)
 
+David Platt
+* [Technical Writer/Editor](david1platt.wix.com/davidplattcreative)
+* [Java, web design, game development dabbler](https://github.com/David1platt)
+
 Camille Gérard-Hirne
 * [website](http://www.camille-gh.com/about/)
 * [Freelance Web Designer](http://fr.linkedin.com/in/camillegerardhirne/en)
