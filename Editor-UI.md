@@ -230,20 +230,20 @@ Here is the menu content:
 
 * File
 
-  * Dashboard
-  * Save website
-  * Save website as
+  * [Dashboard](#dashboard)
+  * Save website - save current work on a webpage
+  * Save website as - creates a new html file
   * Publish (see [Publishing and Releasing Your Website](https://github.com/silexlabs/Silex/wiki/Publishing-and-Releasing-Your-Website))
-  * File explorer
+  * File explorer - opens the interface for the cloud storage service being used to store files. All webpage assets can be managed from this window.
 
 * Add elements  
     
   * **Elements**  
-    * Text
-    * Image
-    * Container
-    * Html
-    * Section  
+    * [Text](#text)
+    * [Image](#images)
+    * [Container](#containers)
+    * [HTML](#html)
+    * [Section](#sections)  
   
   * **Utils**  
     * Contact Form  
@@ -252,9 +252,9 @@ Here is the menu content:
     * Skill Bars
     * Slide Show  
 * Code Menu  
-  * Mobile editor - enter the mobile editor mode, to change how your site will look like on mobile phones
-  * javascript editor
-  * CSS editor 
+  *  Html Head Editor - allows you to add HTML, CSS, or javascript into the head of your html file
+  * javascript editor - allows you to add javascript to your html file
+  * CSS editor - allows you to link CSS styling to your html markup
 * Pages - create a new page
 * Undo - crtl + Z  
 * Redo - ↑ + ctrl + Z  
