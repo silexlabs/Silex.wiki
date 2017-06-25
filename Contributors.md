@@ -25,7 +25,7 @@ Jennifer Parker
 * [github](https://github.com/jennparker)
 
 David Platt
-* [Technical Writer/Editor](david1platt.wix.com/davidplattcreative)
+* [Technical Writer/Editor](http://david1platt.wixsite.com/davidplattcreative)
 * [Java, web design, game development dabbler](https://github.com/David1platt)
 
 Camille Gérard-Hirne
