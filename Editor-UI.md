@@ -173,16 +173,17 @@ Sections are designed to be used for:
 ![screenshot from 2017-03-01 13-42-24](https://cloud.githubusercontent.com/assets/6483546/23460333/2eee5486-fe85-11e6-88bd-8e61904f1d72.png)
 
 
+***
+
 ### <h3 id="main-menu">Main Menu</h3>
 
 > this section needs to be updated with the latest version of Silex - [help needed](https://github.com/silexlabs/Silex/issues/608)
 
-![Silex menu](screenshots/menu.png)
+> This section needs a new main menu image
 
 #### Description
 
-Here is where you find all the things I can do for you. Please note that the keyboard shortcuts are written beside the menu items.
-
+The main menu gives you access to all of the major elements and tools included with the Silex Website Editor.
 Here is the menu content:
 
 * File
@@ -194,22 +195,20 @@ Here is the menu content:
   * File explorer
 
 * Add elements  
-**elements**    
-  * Text
-  * Image
-  * Container
-  * Html
-  * Section
-**utils**  
-  * Contact Form  
-  * Live Map
-  * Share Buttons
-  * Skill Bars
-  * Slide Show
-  * edit with pixlr and edit with express - this is available when you have selected an image, to edit it in [Pixlr tools](https://pixlr.com/)
-  * Bring to Front/Back/Forward/Backward - this is how you change elements z-order or the element order in the mobile editor
-  * Rename Page
-  * Delete Page
+    
+  * **Elements**  
+    * Text
+    * Image
+    * Container
+    * Html
+    * Section  
+  
+  * **Utils**  
+    * Contact Form  
+    * Live Map
+    * Share Buttons
+    * Skill Bars
+    * Slide Show  
 * Code Menu  
   * Mobile editor - enter the mobile editor mode, to change how your site will look like on mobile phones
   * javascript editor
