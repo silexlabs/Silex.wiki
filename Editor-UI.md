@@ -187,47 +187,47 @@ Here is the menu content:
 
 * File
 
-  * New File
-  * Open File...
-  * Save File
-  * Save As...
+  * Dashboard
+  * Save website
+  * Save website as
   * Publish (see [Publishing and Releasing Your Website](https://github.com/silexlabs/Silex/wiki/Publishing-and-Releasing-Your-Website))
-  * Settings...
+  * File explorer
 
-* Edit
-
-  * Copy
-  * Paste
-  * Undo
-  * Redo
-  * Delete Selection
-  * Edit Selection - change text, pictures or HTML content depending on the current selection on the [stage](#stage)
+* Add elements  
+**elements**    
+  * Text
+  * Image
+  * Container
+  * Html
+  * Section
+**utils**  
+  * Contact Form  
+  * Live Map
+  * Share Buttons
+  * Skill Bars
+  * Slide Show
   * edit with pixlr and edit with express - this is available when you have selected an image, to edit it in [Pixlr tools](https://pixlr.com/)
   * Bring to Front/Back/Forward/Backward - this is how you change elements z-order or the element order in the mobile editor
   * Rename Page
   * Delete Page
-
-* View
-
-  * Preview - preview your website in your browser as the end user will see it
-  * Preview in Responsize - preview your website in a range of simulated devices to examine performance at differing sizes
-  * Apollo mode - switch advanced mode on/off, which will show/hide advanced [properties](#properties)
+* Code Menu  
   * Mobile editor - enter the mobile editor mode, to change how your site will look like on mobile phones
-  * HTML <head> editor - edit the head section of the HTML page into which your website resides
-  * JS and CSS editors - lets you edit the script and styles of your website
-  * Open file browser - manage your files and assets
-
-* Insert
-
-  * Text box - with rich text editor, also double click on a text box to edit it
-  * Image... - double click to change the image
-  * Container - an element similar to a group, into which you can drop other elements
-  * HTML box - an element containing only HTML, again double click to edit
-  * New page - insert a new page into your website's [pages](#pages)
-
-* Help
-
-  * multiple useful links
+  * javascript editor
+  * CSS editor 
+* Pages - create a new page
+* Undo - crtl + Z  
+* Redo - up arrow + ctrl + Z  
+* Preview - preview your website in your browser as the end user will see it
+* Preview in Responsize - preview your website in a range of simulated devices to examine performance at differing 
+* Mobile editor - enter mobile editor mode to change how your site will look on mobile phones
+* Desktop editor - enter desktop editor mode to change how your site will look on desktop computers
+* Settings
+* Help - links connect you to the following information:
+  * Github documentation wiki
+  * Silex Labs website
+  * user forum
+  * widget and template downloads
+  * newsletter and more!
 
 <hr></hr>
 
