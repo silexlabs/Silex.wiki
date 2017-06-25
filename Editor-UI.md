@@ -66,6 +66,48 @@ This is a list of icons, which changes depending on what you select on the [stag
 
 ![Silex UI](screenshots/context-menu.png)
 
+* File
+
+  * Dashboard
+  * Save website
+  * Save website as
+  * Publish (see [Publishing and Releasing Your Website](https://github.com/silexlabs/Silex/wiki/Publishing-and-Releasing-Your-Website))
+  * File explorer
+
+* Add elements  
+    
+  * **Elements**  
+    * Text
+    * Image
+    * Container
+    * Html
+    * Section  
+  
+  * **Utils**  
+    * Contact Form  
+    * Live Map
+    * Share Buttons
+    * Skill Bars
+    * Slide Show  
+* Code Menu  
+  * Mobile editor - enter the mobile editor mode, to change how your site will look like on mobile phones
+  * javascript editor
+  * CSS editor 
+* Pages - create a new page
+* Undo - crtl + Z  
+* Redo - ↑ + ctrl + Z  
+* Preview - preview your website in your browser as the end user will see it
+* Preview in Responsize - preview your website in a range of simulated devices to examine performance at differing 
+* Mobile editor - enter mobile editor mode to change how your site will look on mobile phones
+* Desktop editor - enter desktop editor mode to change how your site will look on desktop computers
+* Settings
+* Help - links connect you to the following information:
+  * Github documentation wiki
+  * Silex Labs website
+  * user forum
+  * widget and template downloads
+  * newsletter and more!
+
 <hr></hr>
 
 ### <h3 id="dashboard">Dashboard</h3>
@@ -188,20 +230,20 @@ Here is the menu content:
 
 * File
 
-  * [Dashboard](#dashboard) 
-  * Save website - save current work on a webpage
-  * Save website as - creates a new html file
+  * Dashboard
+  * Save website
+  * Save website as
   * Publish (see [Publishing and Releasing Your Website](https://github.com/silexlabs/Silex/wiki/Publishing-and-Releasing-Your-Website))
-  * File explorer - opens the interface for the cloud storage service being used to store files. All webpage assets can be managed from this window. 
+  * File explorer
 
 * Add elements  
     
   * **Elements**  
-    * [Text](#text)
-    * [Image](#images)
-    * [Container](#containers)
-    * [HTML](#html)
-    * [Section](#sections)  
+    * Text
+    * Image
+    * Container
+    * Html
+    * Section  
   
   * **Utils**  
     * Contact Form  
@@ -210,12 +252,12 @@ Here is the menu content:
     * Skill Bars
     * Slide Show  
 * Code Menu  
-  * Html Head Editor - allows you to add HTML, CSS, or javascript into the head of your html file
-  * javascript editor - allows you to add javascript to your html file
-  * CSS editor - allows you to link CSS styling to your html markup
+  * Mobile editor - enter the mobile editor mode, to change how your site will look like on mobile phones
+  * javascript editor
+  * CSS editor 
 * Pages - create a new page
 * Undo - crtl + Z  
-* Redo - up arrow + ctrl + Z  
+* Redo - ↑ + ctrl + Z  
 * Preview - preview your website in your browser as the end user will see it
 * Preview in Responsize - preview your website in a range of simulated devices to examine performance at differing 
 * Mobile editor - enter mobile editor mode to change how your site will look on mobile phones
