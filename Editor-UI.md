@@ -183,7 +183,7 @@ Sections are designed to be used for:
 
 #### Description
 
-The main menu gives you access to all of the major elements and tools included with the Silex Website Editor.
+The main menu gives you access to all of the major elements and tools included with the Silex Website Editor.  
 Here is the menu content:
 
 * File
