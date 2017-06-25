@@ -1,7 +1,5 @@
 This component is based on the great [OpenLayer project](https://openlayers.org/) by [OpenStreetMap](http://www.openstreetmap.org/)
 
-> help wanted: this page needs to be documented
-
 ### Creating a Live Map component can be split into two parts:
 1. Create a custom map using the [Open Street Map website](https://www.openstreetmap.org). 
 2. Import the map you have created using the live map component settings.
