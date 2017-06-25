@@ -31,7 +31,6 @@ _Open Street Map Example_
 1. Copy the URL from the Open Street Map page.   
 2. Paste the URL into the Silex Editor URL field.
 
-The OSM map will appear in the component block on the Silex page that is being edited. The size of the block can be resized like any other component, and the map will maintain its scale. When the page is previewed or published users can zoom in and out to change the map scale, and drag to other locations on the OSM map. This allows users to get oriented with the larger area your location is in.  
+![Live map component](https://cloud.githubusercontent.com/assets/715377/25810359/27962086-3410-11e7-8750-7d609a95ea52.png)  
 
-     
-![Live map component](https://cloud.githubusercontent.com/assets/715377/25810359/27962086-3410-11e7-8750-7d609a95ea52.png)
+The OSM map will appear in the component block on the Silex page that is being edited. The size of the block can be resized like any other component, and the map will maintain its scale. When the page is previewed or published users can zoom in and out to change the map scale, and drag to other locations on the OSM map. This allows users to get oriented with the larger area your location is in.  
