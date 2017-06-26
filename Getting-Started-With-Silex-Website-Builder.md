@@ -4,9 +4,9 @@ This article needs screen shots. Login and click "edit" to contribute. Ask [here
 
 ## About Silex
 
-Silex is a WYSIWYG drag and drop static website builder created with the express purpose to allow anyone, regardless of skill level, to create their own webpages. Simple menus allow users to assemble design elements built in basic units called "blocks" which include: text, image, container, html and section. Making for a user-friendly, efficient design experience.
+Silex is a WYSIWYG drag and drop static website builder created with the express purpose to allow anyone, regardless of skill level, to create their own webpages. Simple menus allow users to assemble design elements built in basic units called "blocks" which include: text, image, container, html and section which make for a user-friendly, efficient design experience.
 
-The Silex Website Builder also allows users to complete all their design work online and save the final product in cloud storage. Users never have to manage files at home, and work will always be backed up online.   
+The Silex Website Builder also allows users to complete all their design work online and save the final product in cloud storage. You own all the data(unlike Wordpress or Squarespace)! Users never have to manage files at home, and work will always be backed up online.   
 
 This guide will provide a quick review of the basic functions of the Silex Web Builder. **[[See this help section for more in-depth information about the Silex UI|editor-ui]].**
 
@@ -54,7 +54,7 @@ Text, image, container, and html blocks can be resized, and re-positioned using 
 A standard menu bar runs along the top of the text editing window, which allows users to change text attributes using standard word processor formatting options such as: size, font, list type, alignment, text color, etc. 
 
 ## Graphics
-Text is only one part of the equation when we're designing a webpage. To really grab the average internet user's attention you need graphics, which takes a little more effort than text. Text is embedded in your HTML page right along with the code, but images cannot be saved in the HTML document. To solve this problem you will need to set up and manage storage space for your graphical page elements.
+Text is only one part of the equation when we're designing a webpage. To really grab the average internet user's attention you need graphics. The process of adding images is a little more complex than working with text. Text is embedded in your HTML page right along with the code, but images cannot be saved in the HTML document. To solve this problem you will need to set up and manage storage space for your graphical page elements.
 ### Storage
 
 The Silex Editor allows users to choose from several different cloud storage services and tools to manage projects. The simplest service to use in the beginning will be Dropbox.
@@ -96,7 +96,7 @@ At this point you have all the files needed to build a website saved in your Dro
 
 The tools available in Silex allow you to build a basic static page using layers, text, graphics, and color at the click of a mouse button. This is great, because it removes a lot of the boring coding work that used be involved in creating websites.
 
-When you're ready, html blocks and the CSS section of the Silex Webpage Builder allow you to do advanced design work, and take your web development skills to the next level. You can learn to add interactive logic using javascript, flashy effects and animation to any element on your page using HTML5 and CSS3, or simply link your site to media and websites that you want to share with your audience. The only limit is your imagination! 
+When you're ready, html blocks and the CSS section of the Silex Webpage Builder allow you to do advanced design work, and take your web development skills to the next level. You can learn to add interactive logic using javascript, flashy effects and animation using HTML5 and CSS3, or simply link your site to media and websites that you want to share with your audience. The only limit is your imagination! 
 
 
        
