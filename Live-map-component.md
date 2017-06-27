@@ -1,10 +1,12 @@
 This component is based on the great [OpenLayer project](https://openlayers.org/) by [OpenStreetMap](http://www.openstreetmap.org/)
 
 ### Creating a Live Map component can be split into two parts:
-1. Create a custom map using the [Open Street Map website](https://www.openstreetmap.org). 
-2. Import the map you have created using the live map component settings.
 
-### Open Street Map Usage Summary
+1. Create a map on the [Open Street Map website](https://www.openstreetmap.org). 
+2. Import the map in Silex with the live map component
+
+### Create a map
+
 Open Street Map is an open-source mapping tool useful in creating maps of any scale that provide useful geographical data in many different contexts. In most cases Silex users will be creating street maps that help their website users find the location of a business or event. 
 
 Setting up a map for the Silex Live Map Component is quite simple.
@@ -25,9 +27,11 @@ Full Open Street Map documentation is available [here](http://wiki.openstreetmap
 _Open Street Map Example_
 
 
-### Importing the OSM map into your Live map component
-1. Copy the URL from the Open Street Map page.   
-2. Paste the URL into the Silex Editor URL field.
+### Import the map in Silex with the live map component
+
+1. Add a "live map" component to the stage ("+" menu)
+2. Copy the URL from the Open Street Map page.   
+3. Paste the URL into the Silex Editor URL field.
 
 ![Live map component](https://cloud.githubusercontent.com/assets/715377/25810359/27962086-3410-11e7-8750-7d609a95ea52.png)  
 
