@@ -178,8 +178,6 @@ Sections are designed to be used for:
 
 ### <h3 id="main-menu">Main Menu</h3>
 
-> this section needs to be updated with the latest version of Silex - [help needed](https://github.com/silexlabs/Silex/issues/608)
-
 > This section needs a new main menu image
 
 #### Description
@@ -204,12 +202,12 @@ Here is the menu content:
     * [HTML](#html)
     * [Section](#sections)  
   
-  * **Utils**  
-    * Contact Form  
-    * Live Map
-    * Share Buttons
-    * Skill Bars
-    * Slide Show  
+  * **Components**  
+    * [Contact Form](https://github.com/silexlabs/Silex/wiki/Contact-form-component)  
+    * [Live Map](https://github.com/silexlabs/Silex/wiki/Live-map-component)
+    * [Share Buttons](https://github.com/silexlabs/Silex/wiki/Share-bar-component)
+    * [Skill Bars](https://github.com/silexlabs/Silex/wiki/Skill-bar-component)
+    * [Slide Show](https://github.com/silexlabs/Silex/wiki/Slideshow-component)  
 * Code Menu  
   *  Html Head Editor - allows you to add HTML, CSS, or javascript into the head of your html file
   * javascript editor - allows you to add javascript to your html file
