@@ -63,9 +63,13 @@ Silex uses [Prodotype](https://github.com/lexoyo/Prodotype) to compile the compo
 
 #### Description
 
-This is a list of icons, which changes depending on what you select on the [stage](#stage). Each icon is a shortcut to an element of the [main menu](#main-menu).
+The context menu allows designers to access frequently used editing functions without having to navigate the main menu bar. The context menu provides the following functions:
+* **quick page navigation** - allows designers to select a page from a multi-page website
+* **text editing window** - opens a text editing window with standard text formatting options 
+* **copy and paste**
+* **layer change** - moves elements up and down from the bottom of a set of page layers to the top or vice-versa
 
-![Silex UI](screenshots/context-menu.png)
+![Silex UI](https://user-images.githubusercontent.com/10900318/27765859-de6e27d6-5e72-11e7-9fe6-def5b4c922f7.png)
 
 <hr></hr>
 
