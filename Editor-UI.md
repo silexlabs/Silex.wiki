@@ -23,7 +23,7 @@ Explore the editor by clicking the links to see more detailed information about 
 
 You can edit, add, remove, resize elements with the mouse, [properties](#properties) or the [context menu](#context-menu).
 
-In mobile editor, use the keyboard arrow keys to move elements up/down in their container. Style elements - resize, change background color or image, and this will not change the desktop version. If you change the structure of the website - add or remove elements or move elements to another container, this will affect the desktop version.
+In the mobile editor, use the keyboard arrow keys to move elements up/down in their container. Style elements - resize, change background color or image, and this will not change the desktop version. If you change the structure of the website - add or remove elements or move elements to another container, this will affect the desktop version.
 
 <hr></hr>
 
@@ -59,7 +59,6 @@ Silex uses [Prodotype](https://github.com/lexoyo/Prodotype) to compile the compo
 <hr></hr>
 
 ### <h3 id="context-menu">Context Menu</h3>
-> this section needs to be updated with the latest version of Silex - [help needed](https://github.com/silexlabs/Silex/issues/608)
 
 #### Description
 
@@ -88,7 +87,6 @@ The dashboard provides the following options:
 #### Blank Layouts
 Below the html file history is a set of four basic web page sectional layouts that can be used to start designing a new website from scratch.
 
-* _**Blank**_ layout allows users to set up a complete layout from scratch with no predefined headers or footers.
 * **_Desktop_** layout allows users to set up a layout predefined to properly fit larger desktop computer screens including a predefined header and footer section for the page.
 * **_Narrow_** layout allows users to set up a layout predefined to work with smaller mobile devices, such as tablets.
 * **_Responsive_** layout allows users to set up a layout predefined to initially fit mobile phones, but a responsive page can easily be resized to fit other device screens without formatting issues coming up.
