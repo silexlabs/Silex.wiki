@@ -24,7 +24,7 @@ Explore the editor by clicking the links to see more detailed information about 
 You can edit, add, remove, resize elements with the mouse, [properties](#properties) or the [context menu](#context-menu).
 
 In the mobile editor, use the keyboard arrow keys to move elements up/down in their container. Style elements - resize, change background color or image, and this will not change the desktop version. If you change the structure of the website - add or remove elements or move elements to another container, this will affect the desktop version.  
-[Back to Top](#UI-Components)
+[Back to Top](#ui-components)
 <hr></hr>
 
 ## UI Component Details
@@ -174,7 +174,7 @@ Sections are designed to be used for:
  * Under **Website Width**, enter the desired width value
 
 ![screenshot from 2017-03-01 13-42-24](https://cloud.githubusercontent.com/assets/6483546/23460333/2eee5486-fe85-11e6-88bd-8e61904f1d72.png)  
-[Back to Top](#UI-Components)
+[Back to Top](#ui-components)
 ***
 
 ### <h3 id="main-menu">Main Menu</h3>
@@ -227,7 +227,7 @@ Here is the menu content:
   * user forum
   * widget and template downloads
   * newsletter and more!  
-[Back to Top](#UI-Components)
+[Back to Top](#ui-components)
 <hr></hr>
 
 ### <h3 id="pages">Pages</h3>
@@ -249,7 +249,7 @@ You can add, rename, delete, reorder pages with the buttons at the bottom:
 ![manage pages](https://cloud.githubusercontent.com/assets/715377/21454556/d369cb4a-c919-11e6-909a-1ac5dcecb055.png)
 
 When you select an element, you can set on which pages it is visible from [properties](#properties). You can also "link" it to a specific page with the "link to" dropdown list from [properties](#properties), so that it opens the selected page when you click on the element.    
-[Back to Top](#UI-Components) 
+[Back to Top](#ui-components) 
 <hr></hr>
 
 ### <h3 id="properties">Properties</h3>
@@ -278,7 +278,7 @@ This is where you can edit the properties of the elements selected on the [stage
   * the corners of the element border can be rounded by adjusting the radius value, and selecting which corner the radius will apply to  
 
 * **Styles** - edit CSS linked to the element you are working with  
-[Back to Top](#UI-Components)
+[Back to Top](#ui-components)
 <hr></hr>
 
 ### <h3 id="settings">Settings</h3>
@@ -304,7 +304,7 @@ This panel lets you change the settings of your website, such as
 * publish settings (see [Silex publication process](https://github.com/silexlabs/Silex/issues/238))
 
 Please read the help texts which are provided on top of each setting.  
-[Back to Top](#UI-Components)
+[Back to Top](#ui-components)
 <hr></hr>
 
 
@@ -321,7 +321,7 @@ Press shift (↑) and drag elements around to keep them aligned.
 Double click on a text, HTML box or image to open an editor and change it.
 
 ![Silex UI](screenshots/stage.png)  
-[Back to Top](#UI-Components)
+[Back to Top](#ui-components)
 ### <h3 id="widgets">Widgets</h3>
 
 #### Description
