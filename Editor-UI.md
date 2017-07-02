@@ -2,7 +2,7 @@
 
 The Silex editor is where you build and edit your website. Here we'll go through the various components that make up the editor UI.  
 
-## <h2 id="UI-Components>UI Components</h2>
+<h2 id="UI-Components>UI Components</h2>
 
 Explore the editor by clicking the links to see more detailed information about specific parts of the UI:
 
