@@ -57,7 +57,7 @@ See the [component files in Silex source code](https://github.com/silexlabs/Sile
 Silex uses [Prodotype](https://github.com/lexoyo/Prodotype) to compile the components and create the UI which allows you to edit their parameters.
 
 <hr></hr>
-
+[back to top](https://github.com/silexlabs/Silex/wiki/Editor-UI/_edit#ui-components)
 ### <h3 id="context-menu">Context Menu</h3>
 
 #### Description
@@ -68,8 +68,8 @@ The context menu allows designers to access frequently used editing functions wi
 * **copy and paste**
 * **layer change** - moves elements up and down from the bottom of a set of page layers to the top or vice-versa
 
-![Silex UI](https://user-images.githubusercontent.com/10900318/27765859-de6e27d6-5e72-11e7-9fe6-def5b4c922f7.png)
-
+![Silex UI](https://user-images.githubusercontent.com/10900318/27765859-de6e27d6-5e72-11e7-9fe6-def5b4c922f7.png)  
+[Back to Top](https://github.com/silexlabs/Silex/wiki/Editor-UI/_edit#ui-components)
 <hr></hr>
 
 ### <h3 id="dashboard">Dashboard</h3>
@@ -107,8 +107,8 @@ Once a blank layout or community template is selected, the primary Silex editing
 For further information, you can find these short dashboard-related videos under [Tutorials and Guides](https://github.com/silexlabs/Silex/wiki/Tutorials-and-Guides):   
 * [Opening a Website from Cloud Storage via the Dashboard](https://github.com/silexlabs/Silex/wiki/Opening-Website-from-Cloud-Storage-via-Dashboard)   
 * [Starting a Website from a Blank Layout](https://github.com/silexlabs/Silex/wiki/Starting-a-Website-From-a-Blank-Layout)   
-* [Using the Dashboard to Edit a Template](https://github.com/silexlabs/Silex/wiki/Using-the-Dashboard-to-Edit-a-Template) 
-
+* [Using the Dashboard to Edit a Template](https://github.com/silexlabs/Silex/wiki/Using-the-Dashboard-to-Edit-a-Template)   
+[Back to Top](https://github.com/silexlabs/Silex/wiki/Editor-UI/_edit#ui-components)
 <hr></hr>
 
 ### <h3 id="elements">Elements</h3>
@@ -173,9 +173,8 @@ Sections are designed to be used for:
  * Open **Settings**
  * Under **Website Width**, enter the desired width value
 
-![screenshot from 2017-03-01 13-42-24](https://cloud.githubusercontent.com/assets/6483546/23460333/2eee5486-fe85-11e6-88bd-8e61904f1d72.png)
-
-
+![screenshot from 2017-03-01 13-42-24](https://cloud.githubusercontent.com/assets/6483546/23460333/2eee5486-fe85-11e6-88bd-8e61904f1d72.png)  
+[Back to Top](https://github.com/silexlabs/Silex/wiki/Editor-UI/_edit#ui-components)  
 ***
 
 ### <h3 id="main-menu">Main Menu</h3>
@@ -227,8 +226,8 @@ Here is the menu content:
   * Silex Labs website
   * user forum
   * widget and template downloads
-  * newsletter and more!
-
+  * newsletter and more!  
+[Back to Top](https://github.com/silexlabs/Silex/wiki/Editor-UI/_edit#ui-components)
 <hr></hr>
 
 ### <h3 id="pages">Pages</h3>
@@ -249,28 +248,37 @@ You can add, rename, delete, reorder pages with the buttons at the bottom:
 
 ![manage pages](https://cloud.githubusercontent.com/assets/715377/21454556/d369cb4a-c919-11e6-909a-1ac5dcecb055.png)
 
-When you select an element, you can set on which pages it is visible from [properties](#properties). You can also "link" it to a specific page with the "link to" dropdown list from [properties](#properties), so that it opens the selected page when you click on the element.
-
+When you select an element, you can set on which pages it is visible from [properties](#properties). You can also "link" it to a specific page with the "link to" dropdown list from [properties](#properties), so that it opens the selected page when you click on the element.    
+[Back to Top](https://github.com/silexlabs/Silex/wiki/Editor-UI/_edit#ui-components)
 <hr></hr>
 
 ### <h3 id="properties">Properties</h3>
-
-> this section needs to be updated with the latest version of Silex - [help needed](https://github.com/silexlabs/Silex/issues/608)
 
 #### Description
 
 This is where you can edit the properties of the elements selected on the [stage](#stage):
 
-* advanced mode on/off - displays advanced properties when on
-* position and size
-* visible on - you can choose the pages where the selected elements are visible, uncheck all for "always visible" 
-* link - link the selected elements to a specific page so that it opens the page when you click on the element(s)
-* background color
-* background image - this is another way of adding images to your site, with more control on how it is scaled
-* border - add a border to the selected elements
+* **Position and size** - adjust X and Y values to change position on the stage, and adjust height and width to change element size   
 
-![Silex UI](screenshots/properties.png)
+* **SEO** - search engine optimization adding tool tips and alt id's to images   
 
+* **Visible on** - you can choose the pages where the selected elements are visible, uncheck all for "always visible"  
+
+* **Link** - link the selected elements to a specific page so that it opens the page when you click on the element(s)  
+
+* **Opacity** - sets the transparency of the selected element as a percentage: 0 is invisible and 100 is solid  
+
+* **Background color** - uncheck transparent and click the box to the left to select a color from the palette   
+  
+* **Background image** - select an image from cloud storage to set an element background, you can update several background positioning and display options   
+
+* **Border** - add a border to selected elements, you can adjust the following properties:
+  * the thickness of the border stroke
+  * application of a border on the top, bottom, left or right
+  * the corners of the element border can be rounded by adjusting the radius value, and selecting which corner the radius will apply to  
+
+* **Styles** - edit CSS linked to the element you are working with  
+[Back to Top](https://github.com/silexlabs/Silex/wiki/Editor-UI/_edit#ui-components)
 <hr></hr>
 
 ### <h3 id="settings">Settings</h3>
@@ -295,8 +303,8 @@ This panel lets you change the settings of your website, such as
 * social networks info
 * publish settings (see [Silex publication process](https://github.com/silexlabs/Silex/issues/238))
 
-Please read the help texts which are provided on top of each setting.
-
+Please read the help texts which are provided on top of each setting.  
+[Back to Top](https://github.com/silexlabs/Silex/wiki/Editor-UI/_edit#ui-components)
 <hr></hr>
 
 
@@ -312,8 +320,8 @@ Press shift (↑) and drag elements around to keep them aligned.
 
 Double click on a text, HTML box or image to open an editor and change it.
 
-![Silex UI](screenshots/stage.png)
-
+![Silex UI](screenshots/stage.png)  
+[Back to Top](https://github.com/silexlabs/Silex/wiki/Editor-UI/_edit#ui-components)
 ### <h3 id="widgets">Widgets</h3>
 
 #### Description
