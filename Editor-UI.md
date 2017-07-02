@@ -55,7 +55,7 @@ In Silex, components are made of two files:
 See the [component files in Silex source code](https://github.com/silexlabs/Silex/tree/develop/src/components).
 
 Silex uses [Prodotype](https://github.com/lexoyo/Prodotype) to compile the components and create the UI which allows you to edit their parameters.  
-[Back to Top](#UI-Components)  
+[Back to Top](#ui-components)  
 <hr></hr>
 
 ### <h3 id="context-menu">Context Menu</h3>
@@ -69,7 +69,7 @@ The context menu allows designers to access frequently used editing functions wi
 * **layer change** - moves elements up and down from the bottom of a set of page layers to the top or vice-versa
 
 ![Silex UI](https://user-images.githubusercontent.com/10900318/27765859-de6e27d6-5e72-11e7-9fe6-def5b4c922f7.png)  
-[Back to Top](#UI-Components)  
+[Back to Top](#ui-components)  
 <hr></hr>
 
 ### <h3 id="dashboard">Dashboard</h3>
@@ -108,7 +108,7 @@ For further information, you can find these short dashboard-related videos under
 * [Opening a Website from Cloud Storage via the Dashboard](https://github.com/silexlabs/Silex/wiki/Opening-Website-from-Cloud-Storage-via-Dashboard)   
 * [Starting a Website from a Blank Layout](https://github.com/silexlabs/Silex/wiki/Starting-a-Website-From-a-Blank-Layout)   
 * [Using the Dashboard to Edit a Template](https://github.com/silexlabs/Silex/wiki/Using-the-Dashboard-to-Edit-a-Template)   
-[Back to Top](#UI-Components)  
+[Back to Top](#ui-components)  
 <hr></hr>
 
 ### <h3 id="elements">Elements</h3>
