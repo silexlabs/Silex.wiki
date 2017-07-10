@@ -301,7 +301,7 @@ This panel lets you change the settings of your website, such as
 * website width
 * SEO info
 * social networks info
-* publish settings (see [Silex publication process](https://github.com/silexlabs/Silex/issues/238))
+* publish settings (see [Publishing and Releasing Your Website](https://github.com/silexlabs/Silex/wiki/Publishing-and-Releasing-Your-Website))
 
 Please read the help texts which are provided on top of each setting.  
 [Back to Top](#ui-components)
