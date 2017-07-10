@@ -2,9 +2,9 @@ The publication is a way to prepare your website for the web so that you can mak
 
 ## Publishing your website
 
-When you click on the File menu and then Publish, Silex will generate an optimized version of your website, without the data needed to edit the file, and with several improvements for the search engines and users.
+When you click on the File menu (☁ cloud symbol) and then Publish, Silex will generate an optimized version of your website, without the data needed to edit the file, and with several improvements for the search engines and users.
 
-[[https://cloud.githubusercontent.com/assets/715377/5568331/0f0a0a78-8f58-11e4-8292-6a8d1b8b525a.png]]
+![screenshot from file menu](https://user-images.githubusercontent.com/715377/28025572-122c58c2-6594-11e7-8c88-17dbc0edb5c4.png)
 
 Silex will put the new version of your website to the location of your choice. You can set this location from the settings panel - File menu, then Settings. Click on the Browse button to choose a folder with the file browser.
 
