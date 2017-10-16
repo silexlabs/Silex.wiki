@@ -148,7 +148,7 @@ Sections are designed to be used for:
 
 ## UI Component Details
 
-### <h3 id="components">Components</h3>
+### Components
 
 Components are like elements in that they can be added to the stage, and manipulated like base elements, e.g. the text box.
 
@@ -165,7 +165,7 @@ Here are the available components:
 * [Slideshow component](#slideshow-component)
 * [[Skill bar component]]
 
-##### Technical overview of Silex components 
+#### Technical overview of Silex components 
 
 In Silex, components are made of two files:
 * a template file (.ejs) which contains HTML code (it may include Javascript and CSS)
@@ -176,7 +176,7 @@ See the [component files in Silex source code](https://github.com/silexlabs/Sile
 Silex uses [Prodotype](https://github.com/lexoyo/Prodotype) to compile the components and create the UI which allows you to edit their parameters.  
 [Back to Top](#ui-components)  
 
-#### <p id="slideshow-component">Slideshow component</p>
+#### Slideshow component
 
 This component lets you display pictures with captions. It has many parameters to play with.
 
@@ -230,7 +230,7 @@ Here is the menu content:
     * [Live Map](https://github.com/silexlabs/Silex/wiki/Live-map-component)
     * [Share Buttons](https://github.com/silexlabs/Silex/wiki/Share-bar-component)
     * [Skill Bars](https://github.com/silexlabs/Silex/wiki/Skill-bar-component)
-    * [Slide Show](https://github.com/silexlabs/Silex/wiki/Slideshow-component)  
+    * [Slideshow](#slideshow-component)
 * Code Menu  
   *  Html Head Editor - allows you to add HTML, CSS, or javascript into the head of your html file
   * javascript editor - allows you to add javascript to your html file
