@@ -163,7 +163,7 @@ Here are the available components:
 * [[Contact form component]]
 * [[Share bar component]]
 * [Slideshow component](#slideshow-component)
-* [[Skill bar component]]
+* [Skill bar component](#skill-bar-component)
 
 #### Technical overview of Silex components 
 
@@ -197,6 +197,26 @@ It is based on the great [Unslider project](http://idiot.github.io/unslider/)
 ![Slideshow component](https://cloud.githubusercontent.com/assets/715377/25810352/272fe384-3410-11e7-8864-2946bf608d3d.png)
 
 [Back to Top](#ui-components) 
+
+#### Skill bar component
+
+A "skill bar" is often used in online CV's/resumes to display your skills in different subjects: HTML. 90%. CSS. 80%. JavaScript. 65%. PHP. 60% ...
+
+> help wanted: this page needs to be documented
+
+* Preview
+
+![Skill bar component](https://cloud.githubusercontent.com/assets/715377/25810344/270bdafc-3410-11e7-8af4-3b12dd6d3918.png)
+
+* Edition
+
+![Skill bar component](https://cloud.githubusercontent.com/assets/715377/25810343/27072552-3410-11e7-9fc8-921ae969cbd3.png)
+
+* Parameters
+
+![Skill bar component](https://cloud.githubusercontent.com/assets/715377/25810353/2744d988-3410-11e7-9a7a-b83be87bfd11.png)
+
+[Back to Top](#ui-components)
 <hr></hr>
 
 ### <h3 id="main-menu">Main Menu</h3>
