@@ -1,1 +1,1 @@
-This page is now here [Slideshow component](#slideshow-component)
+This page is now here [Slideshow component](https://github.com/silexlabs/Silex/wiki/Editor-UI/_edit#slideshow-component)
