@@ -6,10 +6,10 @@ The Silex editor is where you build and edit your website. Here we'll go through
 
 Explore the editor by clicking the links to see more detailed information about specific parts of the UI:
 
-[Components](#components)  
 [Context Menu](#context-menu)  
 [Dashboard](#dashboard)  
 [Elements](#elements)  
+[Components](#components)  
 [Main Menu](#main-menu)  
 [Pages](#pages)  
 [Properties](#properties)  
@@ -25,59 +25,6 @@ You can edit, add, remove, resize elements with the mouse, [properties](#propert
 
 In the mobile editor, use the keyboard arrow keys to move elements up/down in their container. Style elements - resize, change background color or image, and this will not change the desktop version. If you change the structure of the website - add or remove elements or move elements to another container, this will affect the desktop version.  
 [Back to Top](#ui-components)
-<hr></hr>
-
-## UI Component Details
-
-### <h2 id="components">Components</h2>
-
-Components are like elements in that they can be added to the stage, and manipulated like base elements, e.g. the text box.
-
-A component is based on an element, but it adds special functionality. Components have additional parameters which depend on the component type, e.g. a list of images for a slideshow.
-
-Components can be added the same way ("+" menu). They have [properties](#properties) and parameters, which can be changed with the params panel. Double click on a component to display the params panel.
-
-> [Help wanted](): add these pages into this page
-
-Here are the available components:
-* [[Live map component]]
-* [[Contact form component]]
-* [[Share bar component]]
-* [Slideshow component](#slideshow-component)
-* [[Skill bar component]]
-
-##### Technical overview of Silex components 
-
-In Silex, components are made of two files:
-* a template file (.ejs) which contains HTML code (it may include Javascript and CSS)
-* a yaml file (.yml) which holds all the info about the component, the description of its parameters, etc
-
-See the [component files in Silex source code](https://github.com/silexlabs/Silex/tree/develop/src/components).
-
-Silex uses [Prodotype](https://github.com/lexoyo/Prodotype) to compile the components and create the UI which allows you to edit their parameters.  
-[Back to Top](#ui-components)  
-
-## <h2 id="slideshow-component">Slideshow component</h2>
-
-This component lets you display pictures with captions. It has many parameters to play with.
-
-It is based on the great [Unslider project](http://idiot.github.io/unslider/)
-
-> help wanted: this page needs to be documented
-
-* Preview
-
-![Slideshow component](https://cloud.githubusercontent.com/assets/715377/25810355/274919da-3410-11e7-89fe-b84b9e0de0a3.png)
-
-* Edition
-
-![screenshot from 2017-05-08 16-49-57](https://cloud.githubusercontent.com/assets/715377/25810728/490fed54-3411-11e7-9ab2-700c42879eff.png)
-
-* Parameters
-
-![Slideshow component](https://cloud.githubusercontent.com/assets/715377/25810352/272fe384-3410-11e7-8864-2946bf608d3d.png)
-
-[Back to Top](#ui-components) 
 <hr></hr>
 
 ### <h3 id="context-menu">Context Menu</h3>
@@ -198,6 +145,59 @@ Sections are designed to be used for:
 ![screenshot from 2017-03-01 13-42-24](https://cloud.githubusercontent.com/assets/6483546/23460333/2eee5486-fe85-11e6-88bd-8e61904f1d72.png)  
 [Back to Top](#ui-components)
 ***
+
+## UI Component Details
+
+### <h3 id="components">Components</h3>
+
+Components are like elements in that they can be added to the stage, and manipulated like base elements, e.g. the text box.
+
+A component is based on an element, but it adds special functionality. Components have additional parameters which depend on the component type, e.g. a list of images for a slideshow.
+
+Components can be added the same way ("+" menu). They have [properties](#properties) and parameters, which can be changed with the params panel. Double click on a component to display the params panel.
+
+> [Help wanted](): add these pages into this page
+
+Here are the available components:
+* [[Live map component]]
+* [[Contact form component]]
+* [[Share bar component]]
+* [Slideshow component](#slideshow-component)
+* [[Skill bar component]]
+
+##### Technical overview of Silex components 
+
+In Silex, components are made of two files:
+* a template file (.ejs) which contains HTML code (it may include Javascript and CSS)
+* a yaml file (.yml) which holds all the info about the component, the description of its parameters, etc
+
+See the [component files in Silex source code](https://github.com/silexlabs/Silex/tree/develop/src/components).
+
+Silex uses [Prodotype](https://github.com/lexoyo/Prodotype) to compile the components and create the UI which allows you to edit their parameters.  
+[Back to Top](#ui-components)  
+
+#### <p id="slideshow-component">Slideshow component</p>
+
+This component lets you display pictures with captions. It has many parameters to play with.
+
+It is based on the great [Unslider project](http://idiot.github.io/unslider/)
+
+> help wanted: this page needs to be documented
+
+* Preview
+
+![Slideshow component](https://cloud.githubusercontent.com/assets/715377/25810355/274919da-3410-11e7-89fe-b84b9e0de0a3.png)
+
+* Edition
+
+![screenshot from 2017-05-08 16-49-57](https://cloud.githubusercontent.com/assets/715377/25810728/490fed54-3411-11e7-9ab2-700c42879eff.png)
+
+* Parameters
+
+![Slideshow component](https://cloud.githubusercontent.com/assets/715377/25810352/272fe384-3410-11e7-8864-2946bf608d3d.png)
+
+[Back to Top](#ui-components) 
+<hr></hr>
 
 ### <h3 id="main-menu">Main Menu</h3>
 
