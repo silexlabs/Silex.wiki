@@ -176,16 +176,17 @@ See the [component files in Silex source code](https://github.com/silexlabs/Sile
 Silex uses [Prodotype](https://github.com/lexoyo/Prodotype) to compile the components and create the UI which allows you to edit their parameters.  
 [Back to Top](#ui-components)
 
+
 #### Live map component
 
 This component is based on the great [OpenLayer project](https://openlayers.org/) by [OpenStreetMap](http://www.openstreetmap.org/)
 
-### Creating a Live Map component can be split into two parts:
+#### Creating a Live Map component can be split into two parts:
 
 1. Create a map on the [Open Street Map website](https://www.openstreetmap.org). 
 2. Import the map in Silex with the live map component
 
-### Create a map
+#### Create a map
 
 Open Street Map is an open-source mapping tool useful in creating maps of any scale that provide useful geographical data in many different contexts. In most cases Silex users will be creating street maps that help their website users find the location of a business or event. 
 
@@ -207,7 +208,7 @@ Full Open Street Map documentation is available [here](http://wiki.openstreetmap
 _Open Street Map Example_
 
 
-### Import the map in Silex with the live map component
+#### Import the map in Silex with the live map component
 
 1. Add a "live map" component to the stage ("+" menu)
 2. Copy the URL from the Open Street Map page.   
