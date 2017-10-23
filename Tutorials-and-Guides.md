@@ -11,7 +11,7 @@ We're always working to improve our documentation. If there is a document or vid
 [Contributing Changes to the Silex Website](https://github.com/silexlabs/Silex/wiki/Contributing-changes-to-Silex-website)  
 [Data Storage Options](https://github.com/silexlabs/Silex/wiki/Data-Storage)  
 [Forking, Branching, and Making a Pull Request](https://github.com/silexlabs/Silex/blob/develop/CONTRIBUTING.md)  
-[Hosting a Silex Instance](https://github.com/silexlabs/Silex/blob/develop/readme.md)    
+[Hosting a Silex Instance](https://github.com/silexlabs/Silex/wiki/How-to-Host-An-Instance-of-Silex)    
 [Keyboard Shortcuts](https://github.com/silexlabs/Silex/wiki/Keyboard-Shortcuts)  
 
 ## Videos
