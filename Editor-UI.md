@@ -160,7 +160,7 @@ Components can be added the same way ("+" menu). They have [properties](#propert
 
 Here are the available components:
 * [[Contact form component]]
-* [Live map component](#live-map-component
+* [Live map component](#live-map-component)
 * [Share bar component](#share-bar-component)
 * [Slideshow component](#slideshow-component)
 * [Skill bar component](#skill-bar-component)
