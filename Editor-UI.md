@@ -156,8 +156,6 @@ A component is based on an element, but it adds special functionality. Component
 
 Components can be added the same way ("+" menu). They have [properties](#properties) and parameters, which can be changed with the params panel. Double click on a component to display the params panel.
 
-> [Help wanted](): add these pages into this page
-
 Here are the available components:
 * [Contact form component](#contact-form-component)
 * [Live map component](#live-map-component)
