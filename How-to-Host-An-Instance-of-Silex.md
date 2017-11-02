@@ -1,3 +1,7 @@
+This page explain how to run Silex yourself on a server or on your local computer or in a Docker container. This is useful to host a public instance of Silex or if you plan to contribute code to Silex or just to hack into Silex a bit :)
+
+Feel free to [ask any question in the issues here](https://github.com/silexlabs/Silex/issues/)
+
 ## Host an instance of Silex
 
 If you plan to host Silex for your clients, your users or the community, this section is for you.
