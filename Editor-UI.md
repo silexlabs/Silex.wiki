@@ -455,3 +455,10 @@ Double click on a text, HTML box or image to open an editor and change it.
 
 > This section is written but needs to be copied over. [View the issue here](https://github.com/silexlabs/Silex/issues/605). (help needed)
 
+[Side menu widget for Silex #659] (https://github.com/silexlabs/Silex/issues/659)
+A dropdown (hamburger) menu is a great way to add a discreet and sober navigation menu to your site.
+
+[Multi-columns section #603] (https://github.com/silexlabs/Silex/issues/603)
+This is like a section element with multiple containers embedded.
+
+[Back to Top](#ui-components)
