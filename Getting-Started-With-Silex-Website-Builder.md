@@ -4,15 +4,15 @@ This article needs screen shots. Login and click "edit" to contribute. Ask [here
 
 ## About Silex
 
-Silex is a WYSIWYG drag and drop static website builder created with the express purpose to allow anyone, regardless of skill level, to create their own webpages. Simple menus allow users to assemble design elements built in basic units called "blocks" which include: text, image, container, html and section which make for a user-friendly, efficient design experience.
+Silex is a WYSIWYG drag and drop static website builder created with the express purpose to allow anyone, regardless of skill level, to create their own webpages. Simple menus allow users to assemble design elements to built-in basic units called "blocks" which include: text, image, container, html, and section, which make for a user-friendly, efficient design experience.
 
-The Silex Website Builder also allows users to complete all their design work online and save the final product in cloud storage. You own all the data(unlike Wordpress or Squarespace)! Users never have to manage files at home, and work will always be backed up online.   
+The Silex Website Builder also allows users to complete all their design work online and save the final product in cloud storage. You own all the data (unlike Wordpress or Squarespace)! Users never have to manage files at home, and the work is always backed up online.   
 
-This guide will provide a quick review of the basic functions of the Silex Web Builder. **[[See this help section for more in-depth information about the Silex UI|editor-ui]].**
+This guide provides a quick review of the basic functions of the Silex Web Builder. **[[See this help section for more in-depth information about the Silex UI|editor-ui]].**
 
 ## Dashboard
 
-When the Silex Editor is opened the first page a new designer will see is the dashboard. The dashboard gives two options for building a new webpage.  
+Once the Silex Editor is opened it first displays the **Dashboard** page. The dashboard provides two options for building a new webpage.  
 
 ![Dashboard](https://cloud.githubusercontent.com/assets/715377/20286622/f58e04e0-aac7-11e6-8afd-1136d0771513.png) 
 
@@ -21,13 +21,13 @@ The user can select one of four blank layouts. The layouts allow users to build 
 * Blank - does not setup specific page formatting
 * Desktop - desktop computers 
 * Narrow - tablets, smaller laptops, and other mobile computing devices
-* Responsive - allows for flexible resizable websites that will work well with any device. 
+* Responsive - allows for flexible resizable websites that will work well with any device 
 
 ### Community Templates
 Community templates are generic webpages that have been designed using Silex, and made available to the public under the creative commons license. Templates give users a starting point to work from so that they don't have to assemble their own fonts, page layout concepts, and design elements. Users can simply swap out text and pictures, or move around pre-made design elements to fit their custom design requirements.
 
 ## Creating Elements
-To add a design element click the add elements button. A menu will pop up that gives several options: 
+To add a design element click the add elements button. A pop-up menu with several options is displayed: 
 
 * Add Text
 * Add Image
@@ -47,7 +47,7 @@ Text, image, container, and html blocks can be resized, and re-positioned using 
 
 ## Add Text
  To include text in a webpage click the _Add Text_ option. The following options are available:
-*  A re-sizable box will appear on the page that allows you to change block size and position.
+*  A re-sizable box will appear on the page that allows you to change the block size and position.
 *  To edit text, you can click on the pencil icon at the top of the screen or double click the text box you would like to edit. 
 *  Now you can start typing. Once you're done you can simply close the box, and the text block will be updated.  
 
@@ -69,11 +69,9 @@ Now that your account is set up the first thing you should do is create a folder
 ### Accessing Images From Silex
 Now that you have images saved in your graphics folder in the Dropbox cloud you can go back to Silex to add graphic blocks to your webpage.  
 1. Click on the add elements button and select _Add Image_ from the menu. A new window will open up asking you to select the icon that represents the file storage service you are using.  
- 
 2. Click on the Dropbox icon and you will be asked if you want to authorize Cloud Explorer to access your Dropbox account.  
 3. Click the _continue_ link and then click the _allow_ button on the Dropbox page that opens. You will be brought back to Silex. A _Browse Your Cloud Drives_ window will show a list of the files and folders currently saved on Dropbox.  
 4. Open the graphics folder and click on the file you want to import into your Silex project.  
-     
 5. You will be brought back to the main Silex editing window with the image in the middle of the screen.  
 
 You can move and resize the image using the standard block editing mouse options. Opacity and borders can be edited in the menu on the right side of the screen. 
@@ -97,8 +95,3 @@ At this point you have all the files needed to build a website saved in your Dro
 The tools available in Silex allow you to build a basic static page using layers, text, graphics, and color at the click of a mouse button. This is great, because it removes a lot of the boring coding work that used be involved in creating websites.
 
 When you're ready, html blocks and the CSS section of the Silex Webpage Builder allow you to do advanced design work, and take your web development skills to the next level. You can learn to add interactive logic using javascript, flashy effects and animation using HTML5 and CSS3, or simply link your site to media and websites that you want to share with your audience. The only limit is your imagination! 
-
-
-       
-
-
