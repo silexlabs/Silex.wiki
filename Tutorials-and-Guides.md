@@ -5,7 +5,7 @@ We're always working to improve our documentation. If there is a document or vid
 [Publish and Release Your Website](https://github.com/silexlabs/Silex/wiki/Publishing-and-Releasing-Your-Website)  
 [Publish on Dropbox and Host Your Website Online](https://github.com/silexlabs/Silex/wiki/Publish-on-Dropbox-and-Host-Your-Website-Online)  
 [Silex and HTML](https://github.com/silexlabs/Silex/issues/199)   
-[Silex and JavaScript](https://github.com/silexlabs/Silex/issues/200)   
+[Silex and JavaScript](https://github.com/silexlabs/Silex/wiki/Silex-and-Javascript)
 [Silex CSS Editor](https://github.com/silexlabs/Silex/issues/184)
 [Tip of the Day](https://github.com/silexlabs/Silex/wiki/Tip-of-the-Day)
 [Contributing Changes to the Silex Website](https://github.com/silexlabs/Silex/wiki/Contributing-changes-to-Silex-website)  
