@@ -1,18 +1,18 @@
 We're always working to improve our documentation. If there is a document or video that you would find particularly helpful, [let us know](https://github.com/silexlabs/Silex/wiki/contact-us). If you are interested in contributing content, please visit our [contribute](https://github.com/silexlabs/Silex/wiki/Contribute) page to see how you can help.
 
 ## Documents
-[Getting Started with Silex Website Builder](https://github.com/silexlabs/Silex/wiki/Getting-Started-With-Silex-Website-Builder)  
-[Publish and Release Your Website](https://github.com/silexlabs/Silex/wiki/Publishing-and-Releasing-Your-Website)  
-[Publish on Dropbox and Host Your Website Online](https://github.com/silexlabs/Silex/wiki/Publish-on-Dropbox-and-Host-Your-Website-Online)  
-[Silex and HTML](https://github.com/silexlabs/Silex/issues/199)   
-[Silex and JavaScript](https://github.com/silexlabs/Silex/wiki/Silex-and-Javascript)
-[Silex CSS Editor](https://github.com/silexlabs/Silex/issues/184)
-[Tip of the Day](https://github.com/silexlabs/Silex/wiki/Tip-of-the-Day)
-[Contributing Changes to the Silex Website](https://github.com/silexlabs/Silex/wiki/Contributing-changes-to-Silex-website)  
-[Data Storage Options](https://github.com/silexlabs/Silex/wiki/Data-Storage)  
-[Forking, Branching, and Making a Pull Request](https://github.com/silexlabs/Silex/blob/develop/CONTRIBUTING.md)  
-[Hosting a Silex Instance](https://github.com/silexlabs/Silex/wiki/How-to-Host-An-Instance-of-Silex)    
-[Keyboard Shortcuts](https://github.com/silexlabs/Silex/wiki/Keyboard-Shortcuts)  
+* [Getting Started with Silex Website Builder](https://github.com/silexlabs/Silex/wiki/Getting-Started-With-Silex-Website-Builder)
+* [Publish and Release Your Website](https://github.com/silexlabs/Silex/wiki/Publishing-and-Releasing-Your-Website)
+* [Publish on Dropbox and Host Your Website Online](https://github.com/silexlabs/Silex/wiki/Publish-on-Dropbox-and-Host-Your-Website-Online)  
+* [Silex and HTML](https://github.com/silexlabs/Silex/wiki/Silex-and-HTML)   
+* [Silex and JavaScript](https://github.com/silexlabs/Silex/wiki/Silex-and-Javascript)
+* [Silex CSS Editor](https://github.com/silexlabs/Silex/issues/184)
+* [Tip of the Day](https://github.com/silexlabs/Silex/wiki/Tip-of-the-Day)
+* [Contributing Changes to the Silex Website](https://github.com/silexlabs/Silex/wiki/Contributing-changes-to-Silex-website)  
+* [Data Storage Options](https://github.com/silexlabs/Silex/wiki/Data-Storage)  
+* [Forking, Branching, and Making a Pull Request](https://github.com/silexlabs/Silex/blob/develop/CONTRIBUTING.md)  
+* [Hosting a Silex Instance](https://github.com/silexlabs/Silex/wiki/How-to-Host-An-Instance-of-Silex)    
+* [Keyboard Shortcuts](https://github.com/silexlabs/Silex/wiki/Keyboard-Shortcuts)  
 
 ## Videos
 
