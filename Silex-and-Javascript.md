@@ -7,7 +7,7 @@ Javascript is a language made to add interactivity to your websites. Here are so
 - [the (always the best) introduction by wikipedia](https://en.wikipedia.org/wiki/JavaScript)
 - [a list of several interesting tutorials to get started](http://javascripted.me/top-interactive-javascript-tutorials.html)
 
-It is the complementary to the HTML and CSS languages, which are also available in Silex. See the topics [HTML in Silex](https://github.com/silexlabs/Silex/issues/199), and [CSS in Silex](https://github.com/silexlabs/Silex/issues/184).
+It is the complementary to the HTML and CSS languages, which are also available in Silex. See the topics [HTML in Silex](https://github.com/silexlabs/Silex/wiki/Silex-and-HTML), and [CSS in Silex](https://github.com/silexlabs/Silex/wiki/Silex-CSS-editor).
 ## JQuery is included
 
 In all Silex websites, the [JQuery javascript library](https://en.wikipedia.org/wiki/JQuery) is included. So you can use it in the Javascript editor like this
