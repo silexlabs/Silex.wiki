@@ -44,9 +44,11 @@ This is a great chance to give back to the open source community, develop skills
 **Create a [widget](https://github.com/silexlabs/Silex/issues?labels=widget&state=open)** - Show off your programming skills by building a widget and releasing it as open source. Tell us about it so we can help get the word out.
 
 **Write Code** - We are open to contributions to the Silex code base. If you would like to join the dev team, pick from:
+* [Good first issues](https://github.com/silexlabs/Silex/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
 * [help wanted issue](https://github.com/silexlabs/Silex/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) 
 * [Feature Request](https://github.com/silexlabs/Silex/labels/feature)
 * [bug](https://github.com/silexlabs/Silex/labels/bug)
+* related projects "good first issues": [Unifile](https://github.com/silexlabs/unifile/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22), [Cloud Explorer](https://github.com/silexlabs/CloudExplorer2/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22), [Prodotype](https://github.com/silexlabs/Prodotype/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22), [www.silex.me](https://github.com/silexlabs/www.silex.me/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
 
 Ask questions, we're happy to help. When you are ready, you will [fork](https://github.com/silexlabs/Silex/) the Silex source code. Follow the [readme](https://github.com/silexlabs/Silex/blob/develop/readme.md) instructions to run Silex on your computer, make your changes, and then make a [pull](https://help.github.com/articles/using-pull-requests) request. Please respect the comments and style of the rest of the code. Here is our [Code of Conduct](Silex-Code-of-Conduct)
 
