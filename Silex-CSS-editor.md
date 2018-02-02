@@ -2,6 +2,8 @@
 
 ## What for?
 
+The CSS editor in [Silex free website builder](http://www.silex.me/) is useful when you want to add CSS rules to your website:
+
 [This page is an issue here](https://github.com/silexlabs/Silex/issues/184)
 
 We need help to move this page from its old issue to here, [read this if you want to help: Move Docs to Wiki](https://github.com/silexlabs/Silex/issues/607)
