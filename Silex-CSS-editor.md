@@ -12,6 +12,7 @@ It is the complementary to the HTML and Javascript languages, which are also ava
 
 ## How to?
 
+Open the editor with the view menu, `CSS style editor` item.
 
 [This page is an issue here](https://github.com/silexlabs/Silex/issues/184)
 
