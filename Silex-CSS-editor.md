@@ -8,7 +8,7 @@ The CSS editor in [Silex free website builder](http://www.silex.me/) is useful w
 - give several elements the same style
 - use advanced styles not available in Silex with a click of the mouse
 
-
+It is the complementary to the HTML and Javascript languages, which are also available in Silex. See [Silex and HTML](https://github.com/silexlabs/Silex/wiki/Silex-and-HTML) and [Silex and Javascript](https://github.com/silexlabs/Silex/wiki/Silex-and-Javascript) pages.
 
 
 [This page is an issue here](https://github.com/silexlabs/Silex/issues/184)
