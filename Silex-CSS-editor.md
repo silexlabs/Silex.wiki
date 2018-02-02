@@ -4,7 +4,7 @@
 
 The CSS editor in [Silex free website builder](http://www.silex.me/) is useful when you want to add CSS rules to your website:
 
--to add interactivity, i.e. change the style of an element on mouse over, when a link has been visited already, when a given page is opened, etc...
+- to add interactivity, i.e. change the style of an element on mouse over, when a link has been visited already, when a given page is opened, etc...
 
 
 
