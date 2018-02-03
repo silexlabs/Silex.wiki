@@ -29,8 +29,57 @@ div{
 ```
 
 You also can target specific elements with the CSS classes which are applied by Silex:
+
 * elements
   * `background`= the main container which is by default in a new website
+  * `editable-style`= the elements which you have added in your website (images, texts, containers, html boxes)
+  * `container-element` = containers
+  * `text-element`= text fields
+  * `image-element`= images
+  * `html-element`= HTML boxes
+* pages
+  * `paged-element`= elements which are visible only in some pages, not everywhere in the website
+  * `paged-element-hidden`= elements which are hidden in the current page
+  * `paged-element-visible`= elements which are visible in the current page
+  * `page-link-active` = links which open the current page when clicked
+  * `page-[page name]`= elements wich are visible on the page `[page name]`
+* editor vs website
+  * `silex-selected`= selected elements - in the editor only, not in the produced website
+  * `silex-runtime`= applied to the body only outside Silex editor (when the site is live)
+* text styles 
+  * `title`
+  * `heading1`
+  * `heading2`
+  * `heading3`
+  * `normal`
+
+This is an example of what can be added in the CSS editor to change the font of all titles in your website
+
+```css
+.title,
+.heading1,
+.heading2,
+.heading3 {
+    font-family: "calibri", Garamond, 'Comic Sans';
+}
+```
+
+To discuss these classes and know more about how to use them, see [https://github.com/silexlabs/Silex/issues/129](https://github.com/silexlabs/Silex/issues/129 "this") discussion about styles in Silex.
+
+## Custom CSS classes  ##
+The CSS rules may select an element, e.g. this changes the background color of the elements with class name `my-css-class`:
+
+```CSS
+.my-css-class{
+    background-color: blue;
+}
+```
+
+To apply this style to an element, you will want to add the class name `my-css-class` to it. To do so, enter Silex advanced "Apollo" mode with **Tools** > **Apollo mode**.
+
+Then select an element. In the properties you will see a text filed named "CSS classes" (the single line text input). Add a class name there, for example my-css-class.
+
+
 
 [This page is an issue here](https://github.com/silexlabs/Silex/issues/184)
 
