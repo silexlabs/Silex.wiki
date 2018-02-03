@@ -30,7 +30,7 @@ div{
 
 You also can target specific elements with the CSS classes which are applied by Silex:
 * elements
-  *
+  * `background`= the main container which is by default in a new website
 
 [This page is an issue here](https://github.com/silexlabs/Silex/issues/184)
 
