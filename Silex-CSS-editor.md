@@ -24,7 +24,8 @@ When you add a CSS rule to your website in the CSS editor, it is applied to the 
 
 ```div{
     border: 1px solid black;
-}```
+}
+```
 
 [This page is an issue here](https://github.com/silexlabs/Silex/issues/184)
 
