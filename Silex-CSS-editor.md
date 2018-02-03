@@ -22,6 +22,10 @@ There you can add standard CSS rules. Feel free to get started with CSS [here](h
 
 When you add a CSS rule to your website in the CSS editor, it is applied to the whole website, not just an element - e.g. this changes the border of all the elements of your website:
 
+```div{
+    border: 1px solid black;
+}```
+
 [This page is an issue here](https://github.com/silexlabs/Silex/issues/184)
 
 We need help to move this page from its old issue to here, [read this if you want to help: Move Docs to Wiki](https://github.com/silexlabs/Silex/issues/607)
