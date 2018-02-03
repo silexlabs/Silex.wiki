@@ -22,7 +22,7 @@ There you can add standard CSS rules. Feel free to get started with CSS [here](h
 
 When you add a CSS rule to your website in the CSS editor, it is applied to the whole website, not just an element - e.g. this changes the border of all the elements of your website:
 
-```
+```CSS
 div{
     border: 1px solid black;
 }
