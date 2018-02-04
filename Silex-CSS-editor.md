@@ -79,8 +79,27 @@ To apply this style to an element, you will want to add the class name `my-css-c
 
 Then select an element. In the properties you will see a text filed named "CSS classes" (the single line text input). Add a class name there, for example my-css-class.
 
+![](https://cloud.githubusercontent.com/assets/715377/3142177/8a2d050c-e9ae-11e3-859b-c375821b3bee.png)
 
+## CSS effects ##
 
-[This page is an issue here](https://github.com/silexlabs/Silex/issues/184)
+Several useful links which discuss styles, effects and CSS techniques in Silex:
 
-We need help to move this page from its old issue to here, [read this if you want to help: Move Docs to Wiki](https://github.com/silexlabs/Silex/issues/607)
+* [How displaying pop-up text hovering over an image?](https://github.com/silexlabs/Silex/issues/117)
+* [How to use custom fonts?](https://github.com/silexlabs/Silex/issues/46)
+* [How do I get an image to change to another image when I put my mouse over it?](https://github.com/silexlabs/Silex/issues/173)
+* [Tooltips](https://github.com/silexlabs/Silex/issues/50)
+* [Using javascript getElementById](https://github.com/silexlabs/Silex/issues/169)
+* [Z order](https://github.com/silexlabs/Silex/issues/49)
+* [Customiser les links](https://github.com/silexlabs/Silex/issues/98) (in French)
+* [CSS - exemple](https://github.com/silexlabs/Silex/issues/92) (in French)
+* [Astuce > Full-Width 100%](https://github.com/silexlabs/Silex/issues/121) (in French)
+* [Animation couleur sur un bouton](https://github.com/silexlabs/Silex/issues/138) (in French)
+
+Widgets to apply effects in your website:
+
+* [Animations](https://github.com/silexlabs/Silex/issues/87)
+* [Reflection effects on images](https://github.com/silexlabs/Silex/issues/61)
+* [Markdown widget](https://github.com/silexlabs/Silex/issues/125)
+* [Notice style for containers](https://github.com/silexlabs/Silex/issues/139)
+* [Usage de hover.css dans Silex](https://github.com/silexlabs/Silex/issues/92) (in French)
