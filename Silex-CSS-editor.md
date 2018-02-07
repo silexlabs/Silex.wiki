@@ -31,12 +31,19 @@ div{
 You also can target specific elements with the CSS classes which are applied by Silex:
 
 * elements
-  * `background`= the main container which is by default in a new website
-  * `editable-style`= the elements which you have added in your website (images, texts, containers, html boxes)
+  * `editable-style`= all the elements (images, texts, containers, html boxes)
+  * `section-element`= sections
   * `container-element` = containers
   * `text-element`= text fields
   * `image-element`= images
   * `html-element`= HTML boxes
+* components
+  * `silex-component` = all the components
+  * `silex-component-skill-bars` = skill bar components
+  * `silex-component-form` = form components
+  * `silex-component-map` = map components
+  * `silex-component-share` = share bar components
+  * `silex-component-slideshow` = slideshows
 * pages
   * `paged-element`= elements which are visible only in some pages, not everywhere in the website
   * `paged-element-hidden`= elements which are hidden in the current page
