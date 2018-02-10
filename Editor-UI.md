@@ -457,7 +457,141 @@ Double click on a text, HTML box or image to open an editor and change it.
 
 [Side menu widget for Silex #659](https://github.com/silexlabs/Silex/issues/659)
 
-A dropdown (hamburger) menu is a great way to add a discreet and sober navigation menu to your site.
+# Side Menu Widget for Silex
+
+## About This Widget
+A dropdown menu or hamburger menu is a great way to add a discreet and sober navigation menu to your site. Here is an example of a side menu:
+
+![](https://user-images.githubusercontent.com/715377/32691300-c92a2cb6-c705-11e7-8b28-acf5ca113e5e.gif)
+
+## Add it to your site
+1. Create an html box, and put it in the background of your site, on the side, in the sections background for example.
+2. Double click on the HTML box and paste the code below into the editor.
+3. Save and preview your site to check that it worked.
+
+```HTML
+<style>
+/* Navigation Menu - Background */
+
+.navigation {
+    /* critical sizing and position styles */
+    height: 100%;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: -250px;
+    z-index: 10;
+    /* non-critical appearance styles */
+    list-style: none;
+    background: #111;
+    margin: 0;
+}
+/* Navigation Menu - List items */
+
+.nav-item {
+    /* non-critical appearance styles */
+    width: 200px;
+    border-top: 1px solid #111;
+    border-bottom: 1px solid #000;
+}
+
+.nav-item a {
+    /* non-critical appearance styles */
+    display: block;
+    padding: 1em;
+    color: white;
+    font-size: 1.2em;
+    text-decoration: none;
+}
+
+.nav-item a:hover,
+.nav-item a.page-link-active {
+    color: #2b4b98;
+}
+/* Nav Trigger */
+
+.nav-trigger {
+    /* critical styles - hide the checkbox input */
+    position: absolute;
+    clip: rect(0, 0, 0, 0);
+}
+
+label[for="nav-trigger"] {
+    position: absolute;
+    left: 15px;
+    top: 15px;
+    z-index: 2;
+    height: 30px;
+    width: 30px;
+    cursor: pointer;
+}
+label[for="nav-trigger"]:before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 5px;
+    background: white;
+    box-shadow: 
+    0 10px 0 0 white,
+    0 20px 0 0 white;
+}                    
+.silex-runtime label[for="nav-trigger"] {
+    /* only at runtime, needed as the nav is fixed*/
+    position: fixed;
+}
+/* Make the Magic Happen */
+
+.nav-trigger+label,
+.navigation {
+    transition: left 0.2s;
+}
+
+.nav-trigger:checked+label {
+    left: 275px;
+}
+
+.nav-trigger:checked~.navigation {
+    left: 0;
+}
+
+body {
+    /* Without this, the body has excess horizontal scroll when the menu is open */
+    overflow-x: hidden;
+}
+/* Additional non-critical styles */
+</style>
+<script>
+// when Silex says a page changed, close the menu
+$('body').on('pageChanged', function (event, pageName) {
+    $('#nav-trigger').prop('checked', false);
+});
+</script>
+<input id="nav-trigger" class="nav-trigger" type="checkbox">
+<label for="nav-trigger"></label>
+<ul class="navigation">
+<li class="nav-item"><a href="#!page-home" class="page-link-active">Home</a></li>
+<li class="nav-item"><a href="#!page-details" class="">Some details</a></li>
+<li class="nav-item"><a href="#!page-details2" class="">Sum expectantes</a></li>
+<li class="nav-item"><a href="#!page-contact" class="">Contact</a></li>
+</ul>
+
+```
+
+## Customization
+
+Now double click on the HTML box again to edit the HTML code. In the code below, replace the all **href** values with links to corresponding pages. Replace all titles between `<a href>` and `</a>` tags with corresponding page names. For example, for "My Home Page", the line should look like this:
+
+```HTML
+
+<li class="nav-item"><a href="#!page-my-home-page">My Home Page</a></li>
+
+```
+
+## Support
+>Help wanted.
+
+If you like this widget, give us feedback. You can contribute by improving the widget or transforming it into a component that appears in the **+** menu to the right. Let us know if you are able to do this.
+
 
 [Multi-columns section #603](https://github.com/silexlabs/Silex/issues/603)
 
