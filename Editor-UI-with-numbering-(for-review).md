@@ -1,0 +1,607 @@
+## Description
+
+The Silex editor is where you build and edit your website. Here we'll go through the various components that make up the editor UI.  
+
+## <h2 id="table-of-contents">Table of Contents</h2>
+
+[1 Editing Techniques](#editing-techniques)  
+[2 Context Menu](#context-menu)  
+[3 Dashboard](#dashboard)  
+[4 Elements](#elements)  
+[5 Components](#components)  
+[5.1.1 Technical overview of Silex components](#technical-overview)  
+[5.2 Contact Form](#contact-form)  
+[5.3 Live Map](#live-map)  
+[5.4 Share Bar](#share-bar)  
+[5.5 Slideshow](#slideshow)  
+[5.6 Skill Bar](#skillbar)  
+[6 Main Menu](#main-menu)  
+[7 Pages](#pages)  
+[8 Properties](#properties)  
+[9 Settings](#settings)  
+[10 Stage](#stage)   
+[11 Widgets](#widgets)  
+[11.1 Slide Menu](#slide-menu) 
+
+
+## <h2 id="editing-techniques">1 Editing Techniques</h2>
+
+> Update this section  
+
+You can edit, add, remove, resize elements with the mouse, [properties](#properties) or the [context menu](#context-menu).
+
+In the mobile editor, use the keyboard arrow keys to move elements up/down in their container. Style elements - resize, change background color or image, and this will not change the desktop version. If you change the structure of the website - add or remove elements or move elements to another container, this will affect the desktop version.  
+[Back to Top](#table-of-contents)
+<hr></hr>
+
+
+## <h2 id="context-menu">2 Context Menu</h3>
+
+The context menu allows designers to access frequently used editing functions without having to navigate the main menu bar. The context menu provides the following functions:
+* **quick page navigation** - allows designers to select a page from a multi-page website
+* **text editing window** - opens a text editing window with standard text formatting options 
+* **copy and paste**
+* **layer change** - moves elements up and down from the bottom of a set of page layers to the top or vice-versa.
+
+![Silex UI](https://user-images.githubusercontent.com/10900318/27765859-de6e27d6-5e72-11e7-9fe6-def5b4c922f7.png)  
+[Back to Top](#table-of-contents)  
+<hr></hr>
+
+
+
+## <h2 id="dashboard">3 Dashboard</h3>
+The dashboard opens when Silex starts.
+
+![Silex dialog: create a new website](https://cloud.githubusercontent.com/assets/715377/20286622/f58e04e0-aac7-11e6-8afd-1136d0771513.png)
+
+The dashboard provides the following options:
+
+#### File History
+* Select an html file from the recent html file history listing to open for further editing (files are pulled from cloud storage).   
+
+#### Import
+* The import button allows users to open Silex projects from the storage service they are using: GitHub, Dropbox, WebDav or ftp services are currently available. 
+
+#### Blank Layouts
+Below the html file history is a set of four basic web page sectional layouts that can be used to start designing a new website from scratch.
+
+* **_Desktop_** layout allows users to set up a layout predefined to properly fit larger desktop computer screens including a predefined header and footer section for the page.
+* **_Narrow_** layout allows users to set up a layout predefined to work with smaller mobile devices, such as tablets.
+* **_Responsive_** layout allows users to set up a layout predefined to initially fit mobile phones, but a responsive page can easily be resized to fit other device screens without formatting issues coming up.
+
+#### Community Templates
+Users can also start building a website based on pre-made templates provided for Silex users under the creative commons license.
+
+A set of thumbnails is listed that gives users a quick preview of the templates available for use. 
+Under each thumbnail the template name is listed on the left and users can click on three other options to the right to get more information about the template they are interested in
+* **_Preview_** opens the template demo website in a new browser tab so users can review the sections of each template in detail.
+* **_Detail_** opens up the readme.md file associated with the template on GitHub so users can get background info for each template.
+* **_Select_** opens a chosen template the Silex editing window. 
+
+Once a blank layout or community template is selected, the primary Silex editing window (below) will open and users can begin designing and exploring the full functionality of Silex. 
+
+![Blank Silex Editor](https://cloud.githubusercontent.com/assets/22356441/25876498/70f96f7c-34d2-11e7-8ffb-7901b45e0c59.png)
+
+For further information, you can find these short dashboard-related videos under [Tutorials and Guides](https://github.com/silexlabs/Silex/wiki/Tutorials-and-Guides):   
+* [Opening a Website from Cloud Storage via the Dashboard](https://github.com/silexlabs/Silex/wiki/Opening-Website-from-Cloud-Storage-via-Dashboard)   
+* [Starting a Website from a Blank Layout](https://github.com/silexlabs/Silex/wiki/Starting-a-Website-From-a-Blank-Layout)   
+* [Using the Dashboard to Edit a Template](https://github.com/silexlabs/Silex/wiki/Using-the-Dashboard-to-Edit-a-Template)   
+[Back to Top](#table-of-contents)  
+<hr></hr>
+
+## <h2 id="elements">4 Elements</h2>
+> this section needs more details - [help needed](https://github.com/silexlabs/Silex/issues/608)
+
+Think of Silex elements as building blocks. You use them to create your website content. You can add an element by simply pressing the "+" from the left vertical menu bar in the [editor](https://editor.silex.me/). Double click on an element to edit its content.
+
+### 4.1 Element Types
+
+Basic elements:  
+* [Text](#text)   
+* [Images](#images)  
+* [Containers](#containers)  
+* [HTML](#html)  
+* [Sections](#sections)
+
+![the + menu](https://cloud.githubusercontent.com/assets/6483546/22599370/0010270a-ea37-11e6-94e2-1178f6c2cebd.png)
+
+### <h3 id="text">4.1.1. Text</h3>
+
+When you create a text element a re-sizable and movable text box will appear in the middle of the stage. Double click the text box to open it in the text editor. 
+
+### <h3 id="images">4.1.2 Images</h3>
+
+Images can be added to a page in two ways:
+
+* A re-sizeable, movable image element can be added to the stage.
+* To use an image to cover a website section that will not change proportions you can create a container element and set a background image.  
+
+To set an image you have to be able to access the image file from cloud storage. The saved image can be used by double clicking on it in the file explorer window.
+
+### <h3 id="containers">4.1.3 Containers</h3>
+To group elements, or setup a border around an element, put it in a container. To move elements inside a container, add the container, select the elements and drag and drop them in the container, sending the container to the back layer.
+
+### <h3 id="html">4.1.4 HTML</h3>
+
+When you want to add HTML code to your website, embed code for a Youtube video, embed an open-street or twitter map then you will need an HTML element.
+
+Double click on the HTML element to edit its content in the HTML editor.
+
+### <h3 id="sections">4.1.5 Sections</h3>
+
+Sections have a background and a foreground, which are both containers in which you can drop elements and style as you like. The background container uses a 100% browser width and is set to the background. The foreground container is centered within the background container. You can change its width just as you would with any other container. 
+
+![screenshot from 2017-03-01 13-43-37](https://cloud.githubusercontent.com/assets/6483546/23460325/2303f9aa-fe85-11e6-956e-df257d5d3462.png)
+
+Sections are designed to be used for:
+
+* Header/footer patterns
+* Stripes layouts - here are some great [examples](http://www.land-of-web.com/inspiration/web-design/eye-catching-website-designs-based-on-horizontal-stripe-layout.html)
+* [Hero images](https://en.wikipedia.org/wiki/Hero_image)
+* Websites containing pages of different heights
+* Easy rearranging of content - move sections up/down with keyboard arrow keys
+
+> help wanted: Write a tutorial for any of the options above - check [here](https://github.com/silexlabs/Silex/issues/608) to learn more.
+
+*Tip*: You can force the width of the foreground containers for all sections of the website: 
+ * Open **Settings**
+ * Under **Website Width**, enter the desired width value
+
+![screenshot from 2017-03-01 13-42-24](https://cloud.githubusercontent.com/assets/6483546/23460333/2eee5486-fe85-11e6-88bd-8e61904f1d72.png)  
+[Back to Top](#table-of-contents)
+***
+
+## <h2 id="components">5 UI Components</h2>
+
+Components are like elements in that they can be added to the stage, and manipulated like base elements, e.g. the text box.
+
+A component is based on an element, but it adds special functionality. Components have additional parameters which depend on the component type, e.g. a list of images for a slideshow.
+
+Components can be added the same way ("+" menu). They have [properties](#properties) and parameters, which can be changed with the params panel. Double click on a component to display the params panel.
+
+Here are the available components:
+* [Contact Form](#contact-form)
+* [Live Map](#live-map)
+* [Share Bar](#share-bar)
+* [Slideshow](#slideshow)
+* [Skill Bar](#skill-bar)
+
+
+
+### <h3 id="technical-overview">5.1.1 Technical overview of Silex components</h3> 
+
+In Silex, components are made of two files:
+* a template file (.ejs) which contains HTML code (it may include Javascript and CSS)
+* a yaml file (.yml) which holds all the info about the component, the description of its parameters, etc
+
+See the [component files in Silex source code](https://github.com/silexlabs/Silex/tree/develop/src/components).
+
+Silex uses [Prodotype](https://github.com/lexoyo/Prodotype) to compile the components and create the UI which allows you to edit their parameters.  
+[Back to Top](#table-of-contents)
+
+
+
+### <h3 id="contact-form">5.2 Contact Form</h3>
+
+This is a form which let your visitors get in touch with you.
+
+By default it is configured to use the [Formspree (not open source) service](https://formspree.io/) to make it easy for you to test it. This will forward the incoming messages to your email for free. But you are encouraged to host your own backend to handle the submitted data.
+
+> help wanted: this page needs to be documented
+
+* Preview
+
+![Contact form component](https://cloud.githubusercontent.com/assets/715377/25810348/2721bc00-3410-11e7-9633-32083ddfcf8f.png)
+
+* Edition
+
+![Contact form component](https://cloud.githubusercontent.com/assets/715377/25810349/2727a1ce-3410-11e7-978a-f69fdd6eaafc.png)
+
+* Parameters
+
+![Contact form component](https://cloud.githubusercontent.com/assets/715377/25810350/272883f0-3410-11e7-989f-0070bae2befd.png)
+
+[Back to Top](#table-of-contents) 
+
+
+### <h3 id="live-map">5.3 Live Map</h3>
+
+This component is based on the great [OpenLayer project](https://openlayers.org/) by [OpenStreetMap](http://www.openstreetmap.org/).
+
+Creating a Live Map component can be split into two parts:
+
+1. Create a map on the [Open Street Map website](https://www.openstreetmap.org). 
+2. Import the map in Silex with the live map component
+
+#### Create a map
+
+Open Street Map is an open-source mapping tool useful in creating maps of any scale that provide useful geographical data in many different contexts. In most cases Silex users will be creating street maps that help their website users find the location of a business or event. 
+
+Setting up a map for the Silex Live Map Component is quite simple.
+1. Click and drag the map to the proper region.
+2. Press the plus button at the top of the right menu to zoom in.   
+* You can drag the screen left and right to properly center it on your location.  
+
+3. Once the map is set at the correct scale right click on your location on the map, and select the Centre Map Here option.    
+* Once the map is setup, you can change the geographic data available by selecting different types of map layers.   
+* The coordinates of your map are included in the URL. You don't have to save the map to import it into your Silex page.  
+* When you are happy with your map copy the Open Street Map URL.  
+
+Full Open Street Map documentation is available [here](http://wiki.openstreetmap.org/wiki/Main_Page). OSM licensing requires developers to credit OSM for all maps used in other websites.   
+
+
+
+![Live map component](https://cloud.githubusercontent.com/assets/715377/25810351/272f1e68-3410-11e7-80f2-2a2356529d9c.png)  
+_Open Street Map Example_
+
+
+#### Import the map in Silex with the live map component
+
+1. Add a "live map" component to the stage ("+" menu)
+2. Copy the URL from the Open Street Map page.   
+3. Paste the URL into the Silex Editor URL field.
+
+![Live map component](https://cloud.githubusercontent.com/assets/715377/25810359/27962086-3410-11e7-8750-7d609a95ea52.png)  
+
+The OSM map will appear in the component block on the Silex page that is being edited. The size of the block can be resized like any other component, and the map will maintain its scale. When the page is previewed or published users can zoom in and out to change the map scale, and drag to other locations on the OSM map. This allows users to get oriented with the larger area your location is in.
+
+[Back to Top](#table-of-contents) 
+
+
+### <h3 id="share-bar">5.4 Share Bar</h3>
+
+This component is based on the awesome project [Simple Sharing Buttons Generator](https://simplesharingbuttons.com/#info)
+
+> help wanted: this page needs to be documented
+
+* Preview
+
+![Share bar component](https://cloud.githubusercontent.com/assets/715377/25810345/270c289a-3410-11e7-9145-c6bdc120dd54.png)
+
+* Edition
+
+![Share bar component](https://cloud.githubusercontent.com/assets/715377/25810347/271275ce-3410-11e7-81c0-7a4f0275c756.png)
+
+* Parameters
+
+![Share bar component](https://cloud.githubusercontent.com/assets/715377/25810346/2711e42e-3410-11e7-8ddf-f9e470da6fea.png)
+
+[Back to Top](#table-of-contents) 
+
+### <h3 id="slideshow">5.5 Slideshow</h3>
+
+This component lets you display pictures with captions. It has many parameters to play with.
+
+It is based on the great [Unslider project](http://idiot.github.io/unslider/)
+
+> help wanted: this page needs to be documented
+
+* Preview
+
+![Slideshow component](https://cloud.githubusercontent.com/assets/715377/25810355/274919da-3410-11e7-89fe-b84b9e0de0a3.png)
+
+* Edition
+
+![screenshot from 2017-05-08 16-49-57](https://cloud.githubusercontent.com/assets/715377/25810728/490fed54-3411-11e7-9ab2-700c42879eff.png)
+
+* Parameters
+
+![Slideshow component](https://cloud.githubusercontent.com/assets/715377/25810352/272fe384-3410-11e7-8864-2946bf608d3d.png)
+
+[Back to Top](#table-of-contents) 
+
+### <h3 id="skill-bar">5.6 Skill Bar</h3>
+
+A skill bar is often used in online CV's/resumes to display your skills in different subjects: HTML. 90%. CSS. 80%. JavaScript. 65%. PHP. 60% ...
+
+> help wanted: this page needs to be documented
+
+* Preview
+
+![Skill bar component](https://cloud.githubusercontent.com/assets/715377/25810344/270bdafc-3410-11e7-8af4-3b12dd6d3918.png)
+
+* Edition
+
+![Skill bar component](https://cloud.githubusercontent.com/assets/715377/25810343/27072552-3410-11e7-9fc8-921ae969cbd3.png)
+
+* Parameters
+
+![Skill bar component](https://cloud.githubusercontent.com/assets/715377/25810353/2744d988-3410-11e7-9a7a-b83be87bfd11.png)
+
+[Back to Top](#table-of-contents)
+<hr></hr>
+
+## <h2 id="main-menu">6 Main Menu</h2>
+
+> This section needs a new main menu image
+
+
+The main menu gives you access to all of the major elements and tools included with the Silex Website Editor. Here is the menu content:
+
+* File
+
+  * [Dashboard](#dashboard)
+  * Save website - save current work on a webpage
+  * Save website as - creates a new html file
+  * Publish (see [Publishing and Releasing Your Website](https://github.com/silexlabs/Silex/wiki/Publishing-and-Releasing-Your-Website))
+  * File explorer - opens the interface for the cloud storage service used to store files. All webpage assets can be managed from this window.
+
+* Add elements  
+    
+  * **Elements**  
+    * [Text](#text)
+    * [Image](#images)
+    * [Container](#containers)
+    * [HTML](#html)
+    * [Section](#sections)  
+  
+  * **Components**  
+    * [Contact Form](https://github.com/silexlabs/Silex/wiki/Contact-form-component)  
+    * [Live Map](https://github.com/silexlabs/Silex/wiki/Live-map-component)
+    * [Share Buttons](https://github.com/silexlabs/Silex/wiki/Share-bar-component)
+    * [Skill Bars](https://github.com/silexlabs/Silex/wiki/Skill-bar-component)
+    * [Slideshow](#slideshow-component)
+* Code Menu  
+  *  Html Head Editor - allows you to add HTML, CSS, or javascript into the head of your html file
+  * javascript editor - allows you to add javascript to your html file
+  * CSS editor - allows you to link CSS styling to your html markup
+* Pages - create a new page
+* Undo - crtl + Z  
+* Redo - ↑ + ctrl + Z  
+* Preview - preview your website in your browser as the end user will see it
+* Preview in Responsize - preview your website in a range of simulated devices to examine performance at differing 
+* Mobile editor - enter mobile editor mode to change how your site will look on mobile phones
+* Desktop editor - enter desktop editor mode to change how your site will look on desktop computers
+* Settings
+* Help - links connect you to the following information:
+  * Github documentation wiki
+  * Silex Labs website
+  * user forum
+  * widget and template downloads
+  * newsletter and more!  
+[Back to Top](#table-of-contents)
+<hr></hr>
+
+## <h2 id="pages">7 Pages</h2>
+
+![Page panel opened](https://cloud.githubusercontent.com/assets/715377/21454592/047f018c-c91a-11e6-92ca-d36f25896003.png)
+
+#### Description
+
+List of the pages in the opened website. 
+
+#### Usage
+
+You can open this page panel from the side menu:
+
+![open page panel](https://cloud.githubusercontent.com/assets/715377/21454519/855babda-c919-11e6-8a72-4ae8d4e0474a.png)
+
+You can add, rename, delete, reorder pages with the buttons at the bottom:
+
+![manage pages](https://cloud.githubusercontent.com/assets/715377/21454556/d369cb4a-c919-11e6-909a-1ac5dcecb055.png)
+
+When you select an element, you can set on which pages it is visible from [properties](#properties). You can also "link" it to a specific page with the "link to" dropdown list from [properties](#properties), so that it opens the selected page when you click on the element.    
+[Back to Top](#table-of-contents) 
+<hr></hr>
+
+
+## <h2 id="properties">8 Properties</h2>
+
+### Description
+
+This is where you can edit the properties of the elements selected on the [stage](#stage):
+
+* **Position and size** - adjust X and Y values to change position on the stage, and adjust height and width to change element size   
+
+* **SEO** - search engine optimization adding tool tips and alt id's to images   
+
+* **Visible on** - you can choose the pages where the selected elements are visible, uncheck all for "always visible"  
+
+* **Link** - link the selected elements to a specific page so that it opens the page when you click on the element(s)  
+
+* **Opacity** - sets the transparency of the selected element as a percentage: 0 is invisible and 100 is solid  
+
+* **Background color** - uncheck transparent and click the box to the left to select a color from the palette   
+  
+* **Background image** - select an image from cloud storage to set an element background, you can update several background positioning and display options   
+
+* **Border** - add a border to selected elements, you can adjust the following properties:
+  * the thickness of the border stroke
+  * application of a border on the top, bottom, left or right
+  * the corners of the element border can be rounded by adjusting the radius value, and selecting which corner the radius will apply to  
+
+* **Styles** - edit CSS linked to the element you are working with  
+[Back to Top](#table-of-contents)
+<hr></hr>
+
+## <h2 id="settings">9 Settings</h2>
+
+> this section needs to be updated with the latest version of Silex - [help needed](https://github.com/silexlabs/Silex/issues/608)
+
+The settings button
+
+![the settings button](https://cloud.githubusercontent.com/assets/715377/22371729/0bab0826-e499-11e6-9d1e-c1493a4e39a4.png)
+
+The settings panel 
+
+![Silex settings panel](https://cloud.githubusercontent.com/assets/715377/22371749/25de5806-e499-11e6-9f73-bd3aedae8c2d.png)
+
+#### Description
+
+This panel lets you change the settings of your website, such as
+
+* enable or disable the mobile mode
+* website width
+* SEO info
+* social networks info
+* publish settings (see [Publishing and Releasing Your Website](https://github.com/silexlabs/Silex/wiki/Publishing-and-Releasing-Your-Website))
+
+Please read the help texts which are provided on top of each setting.  
+[Back to Top](#table-of-contents)
+<hr></hr>
+
+
+## <h2 id="stage">10 Stage</h2>
+
+### Description
+
+The stage is where you see your website, and you can select, drag and drop the elements. 
+
+Press shift (↑) and click on an element to select multiple elements. 
+
+Press shift (↑) and drag elements around to keep them aligned.
+
+Double click on a text, HTML box or image to open an editor and change it.
+
+![Silex UI](screenshots/stage.png)  
+[Back to Top](#table-of-contents)
+
+
+## <h2 id="widgets">11 Widgets</h2>
+
+### Description
+
+> This section is written but needs to be copied over. [View the issue here](https://github.com/silexlabs/Silex/issues/605). (help needed)
+
+
+### <h3 id="slide-menu">11.1 Side Menu</h3>
+
+#### 11.1.1 About This Widget
+A dropdown menu or hamburger menu is a great way to add a discreet and sober navigation menu to your site. Here is an example of a side menu:
+
+![](https://user-images.githubusercontent.com/715377/32691300-c92a2cb6-c705-11e7-8b28-acf5ca113e5e.gif)
+
+#### 11.1.2 Add it to your site
+1. Create an html box, and put it in the background of your site, on the side, in the sections background for example.
+2. Double click on the HTML box and paste the code below into the editor.
+3. Save and preview your site to check that it worked.
+
+```HTML
+<style>
+/* Navigation Menu - Background */
+
+.navigation {
+    /* critical sizing and position styles */
+    height: 100%;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: -250px;
+    z-index: 10;
+    /* non-critical appearance styles */
+    list-style: none;
+    background: #111;
+    margin: 0;
+}
+/* Navigation Menu - List items */
+
+.nav-item {
+    /* non-critical appearance styles */
+    width: 200px;
+    border-top: 1px solid #111;
+    border-bottom: 1px solid #000;
+}
+
+.nav-item a {
+    /* non-critical appearance styles */
+    display: block;
+    padding: 1em;
+    color: white;
+    font-size: 1.2em;
+    text-decoration: none;
+}
+
+.nav-item a:hover,
+.nav-item a.page-link-active {
+    color: #2b4b98;
+}
+/* Nav Trigger */
+
+.nav-trigger {
+    /* critical styles - hide the checkbox input */
+    position: absolute;
+    clip: rect(0, 0, 0, 0);
+}
+
+label[for="nav-trigger"] {
+    position: absolute;
+    left: 15px;
+    top: 15px;
+    z-index: 2;
+    height: 30px;
+    width: 30px;
+    cursor: pointer;
+}
+label[for="nav-trigger"]:before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 5px;
+    background: white;
+    box-shadow: 
+    0 10px 0 0 white,
+    0 20px 0 0 white;
+}                    
+.silex-runtime label[for="nav-trigger"] {
+    /* only at runtime, needed as the nav is fixed*/
+    position: fixed;
+}
+/* Make the Magic Happen */
+
+.nav-trigger+label,
+.navigation {
+    transition: left 0.2s;
+}
+
+.nav-trigger:checked+label {
+    left: 275px;
+}
+
+.nav-trigger:checked~.navigation {
+    left: 0;
+}
+
+body {
+    /* Without this, the body has excess horizontal scroll when the menu is open */
+    overflow-x: hidden;
+}
+/* Additional non-critical styles */
+</style>
+<script>
+// when Silex says a page changed, close the menu
+$('body').on('pageChanged', function (event, pageName) {
+    $('#nav-trigger').prop('checked', false);
+});
+</script>
+<input id="nav-trigger" class="nav-trigger" type="checkbox">
+<label for="nav-trigger"></label>
+<ul class="navigation">
+<li class="nav-item"><a href="#!page-home" class="page-link-active">Home</a></li>
+<li class="nav-item"><a href="#!page-details" class="">Some details</a></li>
+<li class="nav-item"><a href="#!page-details2" class="">Sum expectantes</a></li>
+<li class="nav-item"><a href="#!page-contact" class="">Contact</a></li>
+</ul>
+
+```
+
+#### 11.1.3 Customization
+
+Now double click on the HTML box again to edit the HTML code. In the code below, replace the all **href** values with links to corresponding pages. Replace all titles between `<a href>` and `</a>` tags with corresponding page names. For example, for "My Home Page", the line should look like this:
+
+```HTML
+
+<li class="nav-item"><a href="#!page-my-home-page">My Home Page</a></li>
+
+```
+
+#### 11.1.4 Support
+>Help wanted.
+
+If you like this widget, give us feedback. You can contribute by improving the widget or transforming it into a component that appears in the **+** menu to the right. Let us know if you are able to do this.
+
+
+[Multi-columns section #603](https://github.com/silexlabs/Silex/issues/603)
+
+This is like a section element with multiple containers embedded.
+
+[Back to Top](#table-of-contents)
