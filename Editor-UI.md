@@ -600,6 +600,9 @@ Now double click on the HTML box again to edit the HTML code. In the code below,
 
 If you like this widget, give us feedback. You can contribute by improving the widget or transforming it into a component that appears in the **+** menu to the right. Let us know if you are able to do this.
 
+[Back to Top](#table-of-contents)
+
+
 ### <h3 id="multi-column-section">11.2 Multi-Column Section</h3>
 
 
