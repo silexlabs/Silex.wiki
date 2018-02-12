@@ -21,7 +21,8 @@ The Silex editor is where you build and edit your website. Here we'll go through
 [9 Settings](#settings)  
 [10 Stage](#stage)   
 [11 Widgets](#widgets)  
-[11.1 Side Menu](#side-menu-widget-for-silex) 
+[11.1 Side Menu](#side-menu-widget-for-silex)  
+[12.2 Multi-Column Section](#multi-column-section)
 
 
 ## <h2 id="editing-techniques">1 Editing Techniques</h2>
@@ -599,9 +600,83 @@ Now double click on the HTML box again to edit the HTML code. In the code below,
 
 If you like this widget, give us feedback. You can contribute by improving the widget or transforming it into a component that appears in the **+** menu to the right. Let us know if you are able to do this.
 
+### <h3 id="multi-column-section">11.2 Multi-Column Section</h3>
 
-[Multi-columns section #603](https://github.com/silexlabs/Silex/issues/603)
 
-This is like a section element with multiple containers embedded.
+#### 11.2.1 Description
+This widget is like a section element with multiple container embedded:
+![](https://cloud.githubusercontent.com/assets/715377/26037385/f0c3169a-38f1-11e7-90a9-838e709d0749.png)
 
+Each container takes as much space as it can. The elements in the containers will be centered.
+
+#### 11.2.2 Setup
+Open the CSS editor and add this code anywhere
+```CSS  
+/* ********************* */
+/* Column section widget */
+/* ********************* */
+@media (min-width:481px) {
+div.column-section {
+    display: flex;
+    position: relative;
+    width: 100%;
+    top: auto;
+    left: auto;
+}
+
+div.column-section>.editable-style {
+    flex: 1 1 auto;
+    position: relative;
+    top: auto;
+    left: auto;
+    width: auto;
+    min-height: auto;
+    margin: 15px;
+    transition: margin .2s ease;
+}
+
+div.editable-style.drop-zone-candidate>.editable-style {
+    margin-bottom: 55px;
+}
+
+.silex-runtime div.column-section>.editable-style {
+    margin: 0;
+}
+
+div.column-section>.editable-style>.editable-style {
+    position: relative;
+    top: auto;
+    left: auto;
+    margin: auto;
+}
+}
+
+/* ********************* */
+
+```  
+This should look like this
+![](https://cloud.githubusercontent.com/assets/715377/26037456/04c6785c-38f3-11e7-9b97-d28041bfb0e6.png)
+
+#### 11.2.3 Create a multi columns section
+
+Add a container to the stage as explained [here](https://github.com/silexlabs/Silex/wiki/Editor-UI#4-elements-1) move the container to the body element (move it somewhere where there is no section, like at the bottom of your site), set its class name to `column-section` like this:  
+
+![](https://cloud.githubusercontent.com/assets/715377/26037427/9ffd7614-38f2-11e7-8bc2-8849a5bf7a5b.png)  
+
+#### 11.2.4 Add columns
+
+Create other containers and drop them into your section not into each other, aim for the border of your section, this should look like this:  
+
+![](https://cloud.githubusercontent.com/assets/715377/26037466/46975486-38f3-11e7-90c9-dd79814c9903.png)
+
+#### 11.2.5 Add content
+
+Then add text or images into the containers like this:  
+
+![](https://cloud.githubusercontent.com/assets/715377/26037355/863aecb2-38f1-11e7-87c7-d6f851dc630f.png)
+
+#### 11.2.6 Move your section around
+Use the up/down arrows just like you do to move sections:	
+
+![](https://cloud.githubusercontent.com/assets/715377/26079516/5438cd42-39c3-11e7-88b0-4ef998b5e6fc.png)
 [Back to Top](#table-of-contents)
