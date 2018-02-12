@@ -21,7 +21,7 @@ The Silex editor is where you build and edit your website. Here we'll go through
 [9 Settings](#settings)  
 [10 Stage](#stage)   
 [11 Widgets](#widgets)  
-[11.1 Slide Menu](#slide-menu) 
+[11.1 Slide Menu](#slide-menu-widget-for-silex) 
 
 
 ## <h2 id="editing-techniques">1 Editing Techniques</h2>
@@ -464,7 +464,7 @@ Double click on a text, HTML box or image to open an editor and change it.
 > This section is written but needs to be copied over. [View the issue here](https://github.com/silexlabs/Silex/issues/605). (help needed)
 
 
-### <h3 id="slide-menu">11.1 Side Menu</h3>
+### <h3 id="side-menu-widget-for-silex">11.1 Side Menu</h3>
 
 #### 11.1.1 About This Widget
 A dropdown menu or hamburger menu is a great way to add a discreet and sober navigation menu to your site. Here is an example of a side menu:
