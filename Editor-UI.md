@@ -21,7 +21,7 @@ The Silex editor is where you build and edit your website. Here we'll go through
 [9 Settings](#settings)  
 [10 Stage](#stage)   
 [11 Widgets](#widgets)  
-[11.1 Slide Menu](#slide-menu-widget-for-silex) 
+[11.1 Side Menu](#side-menu-widget-for-silex) 
 
 
 ## <h2 id="editing-techniques">1 Editing Techniques</h2>
