@@ -2,7 +2,7 @@
 
 Free and open source software is not a product. It's a shared commons of code developed collaboratively by the people who choose to participate. We choose to do so for many reasons: free minds need free tools (free as in free speech), we like to be part of a community, caring is sharing, learning is important, software should be free and accessible to anyone, open source is cool, ... 
 
-Here are some ways for you to help out and maybe even become an official Silex [contributor](https://github.com/silexlabs/Silex/blob/master/docs/contributors.md). For people wanting to invest a significant amount of time, there are also open positions on the team.
+Here are some ways for you to help out and become a member of our informal volunteer group.
 
 ## Stay Informed
 * [Subscribe](http://eepurl.com/IuNSD) to our newsletter to be notified of important news (less than one per month)
@@ -17,6 +17,18 @@ Here are some ways for you to help out and maybe even become an official Silex [
   * [Share](https://plus.google.com/share?url=http://www.silex.me/) us on Google+ 
   * **Share Silex with the ones you love** - If you tell someone about Silex and they release a website, we'll send you a free t-shirt!
   * **Get the word out** - If you're talking about Silex in public, let us know and we will send you stickers!
+
+## Become a beta tester
+
+Here is [Silex preprod server, where the next version being developed lives](https://preprod.silex.me).
+
+We always need more testers, so that the next version will not break people websites. The key skill of a tester is not only to find bugs, it’s to report reproducible problems. Please [ask questions and report bugs here on github](https://github.com/silexlabs/Silex/issues/new).
+
+A good bug report contains
+* Context: every useful info, e.g. where you are testing, your environment, on which website... 
+* Detailed description of the bug
+* Steps to Reproduce
+* Expected and Actual Result
 
 ## Share knowledge
 
