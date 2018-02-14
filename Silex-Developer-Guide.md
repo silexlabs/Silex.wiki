@@ -4,6 +4,8 @@
 
 ## Create components
 
+## Contribute code
+
 ## The 3 APIs of Silex
 ## 1- Front end API
 ## 2- Editor's API 
