@@ -1,5 +1,7 @@
 # Contribute to Silex
 
+Free and open source software is not a product. It's a shared commons of code developed collaboratively by the people who choose to participate. We choose to do so for many reasons: free minds need free tools (free as in free speech), we like to be part of a community, caring is sharing, learning is important, software should be free and accessible to anyone, open source is cool, ... 
+
 Here are some ways for you to help out and maybe even become an official Silex [contributor](https://github.com/silexlabs/Silex/blob/master/docs/contributors.md). For people wanting to invest a significant amount of time, there are also open positions on the team.
 
 ## Stay Informed
@@ -15,7 +17,6 @@ Here are some ways for you to help out and maybe even become an official Silex [
   * [Share](https://plus.google.com/share?url=http://www.silex.me/) us on Google+ 
   * **Share Silex with the ones you love** - If you tell someone about Silex and they release a website, we'll send you a free t-shirt!
   * **Get the word out** - If you're talking about Silex in public, let us know and we will send you stickers!
-
 
 ## Share knowledge
 
