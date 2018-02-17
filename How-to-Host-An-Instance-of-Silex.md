@@ -100,6 +100,13 @@ Start Silex:
 * Open your favorite browser on http://localhost:6805/ and ENJOY !!!
 * also take a look at the "available commands" section bellow
 
+### Silex desktop version
+
+It works offline and [can be downloaded from the releases here](https://github.com/silexlabs/Silex/releases) or you can build it with `npm run build` and then start with `npm run start:electron` (requirement: install Silex locally as explained before)
+
+![Silex desktop version](https://user-images.githubusercontent.com/715377/36344714-bf264de2-141e-11e8-8c87-f698e96d91c9.png)
+
+
 ### Available commands
 
 If you develop or debug Silex, these npm scripts can be used with npm (they are defined in the file [package.json](./package.json))
@@ -109,6 +116,7 @@ If you develop or debug Silex, these npm scripts can be used with npm (they are 
 * `$ npm run build` will build the client side code (html, css, js), ready for production
 * `$ npm run build:server` this only check that the server scripts are correct
 * `$ npm run watch:client` will watch the html, js and css source folders and rebuild when a file changes
+* `$ npm run start:electron` start the electron app / Silex desktop version
 
 ### environment variables
 
@@ -141,5 +149,3 @@ If you develop or debug Silex, these npm scripts can be used with npm (they are 
 When you start Silex, it looks for the environment variables `SILEX_SSL_PRIVATE_KEY` and `SILEX_SSL_CERTIFICATE`. If they are present, it enables SSL.
 
 `SILEX_SSL_PRIVATE_KEY` is expected to be the path to a `.key` file, and `SILEX_SSL_CERTIFICATE` the path to a  `.crt`.
-
-
