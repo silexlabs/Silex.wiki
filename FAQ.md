@@ -45,3 +45,11 @@ First of all, congratulations, you made a website! Now go celebrate by reading t
 You can [open a GitHub issue](https://github.com/silexlabs/Silex/issues/) here.
 
 If you're interested in contributing your time to make Silex a more robust product, we'd love to have your [help](https://github.com/silexlabs/Silex/wiki/Contribute). 
+
+### About Silex HTML files
+
+> I saved my website with silex editor on github. I get a unique .html file. (It looks like "editable.html" files in templates.) How can I get the full website to host it?
+
+You need to [publish your website and make it available online as described here](https://github.com/silexlabs/Silex/wiki/Publishing-and-Releasing-Your-Website/)
+
+Silex HTML "editable" files contain all your pages and the elements and components
