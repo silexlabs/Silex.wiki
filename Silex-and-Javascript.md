@@ -23,6 +23,7 @@ $(function(){
 Useful links about JQuery
 - [jQuery Learning Center](http://learn.jquery.com/)
 - [jQuery API Documentation](http://api.jquery.com/)
+
 ## Runtime vs edition time
 
 Runtime is when your website is being viewed by a user, or when you preview it using the `view` menu + `preview`. It is opposed to edition time, which is when you are viewing your website in Silex, to edit it.
@@ -42,7 +43,7 @@ $(function(){
 });
 ```
 
-See the help topic [CSS in Silex](https://github.com/silexlabs/Silex/issues/184) for instructions about CSS classes.
+See the help topic [CSS in Silex](https://github.com/silexlabs/Silex/wiki/Silex-CSS-editor#custom-css-classes) for instructions about CSS classes.
 ## Custom CSS classes
 
 In your scripts, you can select precise elements and add interactivity to it. E.g. this prevents right click, only on the images you want
