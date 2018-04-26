@@ -1,4 +1,4 @@
-<p align="center"><img src="https://cloud.githubusercontent.com/assets/715377/25554650/a8d8e3ee-2cd2-11e7-89e1-92d60ca57ed9.png" alt="Silex Logo"/></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/715377/39317117-1c71742c-497b-11e8-97c7-cebbae558dc7.png" alt="Silex Logo"/></p>
 
 Welcome! This is the main documentation site for developers working with, or contributing to, the **Silex Website Builder** project. 
 
