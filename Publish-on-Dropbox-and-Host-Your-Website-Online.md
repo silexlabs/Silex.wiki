@@ -14,5 +14,5 @@ Here is how to publish your website to Dropbox and then make it available online
 
 ![screenshot from 2016-09-12 11-40-17](https://cloud.githubusercontent.com/assets/715377/18431620/135efc20-78de-11e6-8429-59ec3963cf4a.png)
 
-Your website is live and accessible online with an address given by netlify. For a real professional hosting it is recommended to by a domain name and a paid plan to a hosting company like [indie hosters]](https://indiehosters.net/page/home), [Gandi](https://www.gandi.net/) or netlify.
+Your website is live and accessible online with an address given by netlify. For a real professional hosting it is recommended to by a domain name and a paid plan to a hosting company like [indie hosters](https://indiehosters.net/page/home), [Gandi](https://www.gandi.net/) or netlify.
 
