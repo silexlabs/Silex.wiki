@@ -2,7 +2,7 @@ We're always working to improve our documentation. If there is a document or vid
 
 ## Documents
 * [Getting Started with Silex Website Builder](https://github.com/silexlabs/Silex/wiki/Getting-Started-With-Silex-Website-Builder)
-* [Publish and Release Your Website](https://github.com/silexlabs/Silex/wiki/Publishing-and-Releasing-Your-Website)
+* [Publish and Release Your Website](https://github.com/silexlabs/Silex/wiki/Publishing-and-Releasing-Your-Website) (inlcuding [hosting on github pages here](https://github.com/silexlabs/Silex/wiki/Publishing-and-Releasing-Your-Website#publish-to-github-pages))
 * [Publish on Dropbox and Host Your Website Online](https://github.com/silexlabs/Silex/wiki/Publish-on-Dropbox-and-Host-Your-Website-Online)  
 * [Silex and HTML](https://github.com/silexlabs/Silex/wiki/Silex-and-HTML)   
 * [Silex and JavaScript](https://github.com/silexlabs/Silex/wiki/Silex-and-Javascript)
