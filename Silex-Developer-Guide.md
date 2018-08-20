@@ -5,6 +5,12 @@ Pieces of info are
 * In the readme
 * https://github.com/silexlabs/Silex/wiki/Contribute
 
+## Working with git
+
+You can work on your clone's develop branch otherwise name your branch with a feature name.
+
+During your development, you may need to rebase your work on the latest version of Silex develop branch. To do so you can git stash your changes or commit the work in progress, and then use `git pull --rebase upstream master` to get the latest changes of Silex repo. The rerun `npm install`
+
 ## Build locally
 
 After cloning the repo, run `npm install`, which load dependencies and trigger `npm run build`.
@@ -21,7 +27,7 @@ Components files are compiled with the command npm run build:prodotype
 
 If you add components - thank you! Please make a pull request and after it is merged update the documentation wiki.
 
-## Contribute code
+## Contribute code to the core
 
 Let's discuss it beforehand in an issue please, we will definitely help you.
 
