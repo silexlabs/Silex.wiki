@@ -1,5 +1,10 @@
 [DRAFT] Work in progress
 
+Pieces of info are
+
+* In the readme
+* https://github.com/silexlabs/Silex/wiki/Contribute
+
 ## Build locally
 
 After cloning the repo, run `npm install`, which load dependencies and trigger `npm run build`.
