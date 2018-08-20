@@ -9,7 +9,7 @@ Pieces of info are
 
 You can work on your clone's develop branch otherwise name your branch with a feature name.
 
-During your development, you may need to rebase your work on the latest version of Silex develop branch. To do so you can git stash your changes or commit the work in progress, and then use `git pull --rebase upstream master` to get the latest changes of Silex repo. The rerun `npm install`
+During your development, you may need to rebase your work on the latest version of Silex develop branch. To do so you can git stash your changes or commit the work in progress, and then use `git pull --rebase upstream develop` to get the latest changes of Silex repo. The rerun `npm install`
 
 ## Build locally
 
