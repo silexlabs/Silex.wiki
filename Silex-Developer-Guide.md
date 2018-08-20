@@ -40,5 +40,13 @@ Responsize is another project used by Silex and maintained by us. It is hosted o
 ## Submit your code
 
 ### Issue to discuss the feature and implementation
+### Tests
+
+You need to manually test the behavior of your feature and its effect on the user's website
+
+* In the editor
+* Outside the editor in preview
+* In the final published website
+
 ### Pull request
 ### Documentation
