@@ -12,9 +12,11 @@ You will need a nodejs server, which you can setup yourself or host at [Gandi](h
 
 Download the zip file on github or clone this repository, and then follow the same steps as the developers when they install silex locally on linux - starting at npm install. See instructions bellow.
 
-For the lazy ones, there is the [Heroku One-Click Deploy](https://heroku.com/deploy): 
+For the lazy ones, there is the [Heroku One-Click Deploy](https://heroku.com/deploy?template=https://github.com/silexlabs/Silex/tree/master): 
 
 [![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy?template=https://github.com/silexlabs/Silex/tree/master)
+
+This will simply bring you to this form and host Silex for free on your heroku account:
 
 ![screenshot from 2018-09-05 12-44-39](https://user-images.githubusercontent.com/715377/45088540-90fb2400-b109-11e8-9f6e-7af5316e546d.png)
 
