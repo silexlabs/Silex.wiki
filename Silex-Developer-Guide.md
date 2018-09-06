@@ -48,6 +48,8 @@ Responsize is another project used by Silex and maintained by us. It is hosted o
 ### 2- Editor's API 
 ### 3- Back-end API
 
+#### Add unifile services (e.g. for hosting companies)
+
 ## Submit your code
 
 ### Issue to discuss the feature and implementation
