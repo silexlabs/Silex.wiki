@@ -15,14 +15,15 @@ The Silex editor is where you build and edit your website. Here we'll go through
 [5.4 Share Bar](#share-bar)  
 [5.5 Slideshow](#slideshow)  
 [5.6 Skill Bar](#skillbar)  
-[6 Main Menu](#main-menu)  
-[7 Pages](#pages)  
-[8 Properties](#properties)  
-[9 Settings](#settings)  
-[10 Stage](#stage)   
-[11 Widgets](#widgets)  
-[11.1 Side Menu](#side-menu-widget-for-silex)  
-[11.2 Multi-Column Section](#multi-column-section)
+[6 Text, fonts and styles](#text)
+[7 Main Menu](#main-menu)  
+[8 Pages](#pages)  
+[9 Properties](#properties)  
+[10 Settings](#settings)  
+[11 Stage](#stage)   
+[12 Widgets](#widgets)  
+[13.1 Side Menu](#side-menu-widget-for-silex)  
+[13.2 Multi-Column Section](#multi-column-section)
 
 
 ## <h2 id="editing-techniques">1 Editing Techniques</h2>
@@ -311,6 +312,47 @@ A skill bar is often used in online CV's/resumes to display your skills in diffe
 
 [Back to Top](#table-of-contents)
 <hr></hr>
+
+## <h2 id="text">6 Text, fonts and styles</h2>
+
+To edit texts in Silex, double click on a text box and start editing in place:
+
+![screenshot from text box editing in Silex](https://user-images.githubusercontent.com/715377/45305656-18d29b00-b51b-11e8-8db6-10ca9eb3716d.png)
+
+### The text format menu bar
+
+Here is where you can add semantic and style to the selected text:
+
+![Silex text format button bar](https://user-images.githubusercontent.com/715377/45305720-3a338700-b51b-11e8-9553-002e8ca017ef.png)
+
+The buttons are as follow
+
+1. "P":
+2. link button:
+3. "B":
+4. "U":
+5. "I":
+6. "H1":
+7. "H2":
+8. "H3":
+9. "UL":
+10. "OL":
+11. image button: select an image to add in the middle of the text
+
+### Image options
+
+When an image is selected in a text box, you can change the options of the image
+
+![screenshot from 2018-09-10 17-05-24](https://user-images.githubusercontent.com/715377/45305968-be860a00-b51b-11e8-9f60-ad25fec1764b.png)
+
+Here are the available options for the image in a text box:
+
+* alt: a desctiption which will be visible only to screen readers and search engines
+* floating options: 
+  * no float: text goes on a new line, not on the same line as the image
+  * float left or right: the text goas "around the image", on the left or right
+
+
 
 ## <h2 id="main-menu">6 Main Menu</h2>
 
