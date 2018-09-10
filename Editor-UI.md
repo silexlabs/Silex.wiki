@@ -15,7 +15,7 @@ The Silex editor is where you build and edit your website. Here we'll go through
 [5.4 Share Bar](#share-bar)  
 [5.5 Slideshow](#slideshow)  
 [5.6 Skill Bar](#skillbar)  
-[6 Text, fonts and styles](#text)
+[6 Text, fonts and styles](#text-editor)  
 [7 Main Menu](#main-menu)  
 [8 Pages](#pages)  
 [9 Properties](#properties)  
@@ -313,19 +313,21 @@ A skill bar is often used in online CV's/resumes to display your skills in diffe
 [Back to Top](#table-of-contents)
 <hr></hr>
 
-## <h2 id="text">6 Text, fonts and styles</h2>
+## <h2 id="text-editor">6 Text, fonts and styles</h2>
 
 To edit texts in Silex, double click on a text box and start editing in place:
 
-![screenshot from text box editing in Silex](https://user-images.githubusercontent.com/715377/45305656-18d29b00-b51b-11e8-8db6-10ca9eb3716d.png)
+![screenshot from 2018-09-10 17-11-31](https://user-images.githubusercontent.com/715377/45306288-9519ae00-b51c-11e8-9a48-addb2962aaa2.png)
 
-### The text format menu bar
+### <h3 id="text-format-bar">6.1 The text format bar</h3>
 
 Here is where you can add semantic and style to the selected text:
 
 ![Silex text format button bar](https://user-images.githubusercontent.com/715377/45305720-3a338700-b51b-11e8-9553-002e8ca017ef.png)
 
-The buttons are as follow
+The buttons are as follow 
+
+> help wanted
 
 1. "P":
 2. link button:
@@ -339,7 +341,7 @@ The buttons are as follow
 10. "OL":
 11. image button: select an image to add in the middle of the text
 
-### Image options
+### <h3 id="text-image-options">6.2 Image options</h3>
 
 When an image is selected in a text box, you can change the options of the image
 
@@ -352,6 +354,44 @@ Here are the available options for the image in a text box:
   * no float: text goes on a new line, not on the same line as the image
   * float left or right: the text goas "around the image", on the left or right
 
+### <h3 id="link-editor">6.3 Link editor</h3>
+
+When you select some text and click the link button in the [text format bar](#text-format-bar), the link editor opens for you to add a link to the selected text:
+
+![screenshot from 2018-09-10 17-15-35](https://user-images.githubusercontent.com/715377/45306501-2721b680-b51d-11e8-8930-4db216c608c2.png)
+
+#### The external link tab
+
+When you select the external link tab like this:
+![screenshot from 2018-09-10 17-17-35](https://user-images.githubusercontent.com/715377/45306636-74058d00-b51d-11e8-83cc-1267f60f071f.png)
+
+Then you can add a link with 3 main properties:
+
+> help wanted here
+
+* The URL: help wanted here
+* A target which can be
+  * _self: help wanted here
+  * _blank: help wanted here
+* The link title: help wanted here
+
+#### The "Link to a page" tab
+
+![screenshot from 2018-09-10 17-20-51](https://user-images.githubusercontent.com/715377/45306849-e7a79a00-b51d-11e8-949e-d8a11dc974d2.png)
+
+In this tab you can choose a page of your website so that the selected text will open this page
+
+#### The "advanced params" section
+
+![screenshot from 2018-09-10 17-20-35](https://user-images.githubusercontent.com/715377/45306823-d8c0e780-b51d-11e8-8630-8f8aa03294fc.png)
+
+Here you can define the following link attributes:
+
+> help wanted, extract [the definition of these attributes from mdn](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a)
+
+* rel
+* type
+* download
 
 
 ## <h2 id="main-menu">6 Main Menu</h2>
