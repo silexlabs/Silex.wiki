@@ -3,6 +3,7 @@
 Links
 * [issue #803: add custom unifile services](https://github.com/silexlabs/Silex/issues/803)
 * [issue #691: Publish to a hosting directly](https://github.com/silexlabs/Silex/issues/691)
+* [add custom unifile services #803](https://github.com/silexlabs/Silex/issues/803)
 * [PR #11: hosting providers](https://github.com/lexoyo/Silex/pull/11)
 * [PR #802: add custom unifile services](https://github.com/silexlabs/Silex/pull/802)
 
