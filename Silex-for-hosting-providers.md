@@ -3,7 +3,7 @@
 Links
 * [issue #803: add custom unifile services](https://github.com/silexlabs/Silex/issues/803)
 * [issue #691: Publish to a hosting directly](https://github.com/silexlabs/Silex/issues/691)
-* [add custom unifile services #803](https://github.com/silexlabs/Silex/issues/803)
+* [issue #803: add custom unifile services #803](https://github.com/silexlabs/Silex/issues/803)
 * [PR #11: hosting providers](https://github.com/lexoyo/Silex/pull/11)
 * [PR #802: add custom unifile services](https://github.com/silexlabs/Silex/pull/802)
 
@@ -19,3 +19,25 @@ We have considered wrapping the fs service to write to a mounted drive on the si
 ## Silex config
 
 the idea is to have a separate repository, with Silex as a npm dependency
+
+package.json
+```
+...
+  "dependencies": {
+    "silex": "github:silexlabs/Silex#master",
+    "myunifileconnector": "github:you/yourunifileconnector#master"
+  }
+...
+```
+
+index.js file:
+
+```
+const SilexServer = require('./silex');
+const config = require('silex/EnvVarsConfig');
+const silex = new SilexServer(config);
+// add unifile connectors
+silex.ceRouter.addService(...)
+// add custom routes
+silex.app.get(...)
+```
