@@ -1,0 +1,15 @@
+> This page is a work in progress
+
+Links
+* [issue #803: add custom unifile services](https://github.com/silexlabs/Silex/issues/803)
+* [issue #691: Publish to a hosting directly](https://github.com/silexlabs/Silex/issues/691)
+* [PR #11: hosting providers](https://github.com/lexoyo/Silex/pull/11)
+* [PR #802: add custom unifile services](https://github.com/silexlabs/Silex/pull/802)
+
+As @godzone talked about it, hosting companies need to have their users save their websites to their purchased space at the hosting company. 
+
+The idea we have is to create a service dedicated to each company, which wraps a unifile service and changes the read/write operation's root folder depending on the user. One thing to consider is that a user can have the right to write to several different accounts.
+
+We have considered wrapping the fs service to write to a mounted drive on the silex server, and @JbIPS is working on a secured service which writes with the user access rigths. SFTP seems the easier to wrap without security issue, but the hosting company needs to provide to Silex the user's FTP accounts and credentials
+
+Maybe the first thing to do is to write down what we are doing here 
