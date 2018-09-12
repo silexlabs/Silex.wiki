@@ -6,6 +6,7 @@ Links
 * [milestone #4: Silex for hosting companies](https://github.com/silexlabs/Silex/milestone/4)
 * [PR #11: hosting providers](https://github.com/lexoyo/Silex/pull/11)
 * [PR #802: add custom unifile services](https://github.com/silexlabs/Silex/pull/802)
+* [Example of a custom Silex integration](https://github.com/lexoyo/silex-for-hosting-company)
 
 
 As @godzone talked about it, hosting companies need to have their users save their websites to their purchased space at the hosting company. 
