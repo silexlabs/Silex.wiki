@@ -16,7 +16,7 @@ For the lazy ones, there is the [Heroku One-Click Deploy](https://heroku.com/dep
 
 [![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy?template=https://github.com/silexlabs/Silex/tree/master)
 
-This will simply bring you to this form and host Silex for free on your heroku account - you can set the env var `ENABLE_FS` to `true` and proceed.
+This will simply bring you to this form and host Silex for free on your heroku account - you can set the env var `ENABLE_FTP` to `true` and proceed.
 
 ![screenshot from 2018-09-05 12-44-39](https://user-images.githubusercontent.com/715377/45088540-90fb2400-b109-11e8-9f6e-7af5316e546d.png)
 
