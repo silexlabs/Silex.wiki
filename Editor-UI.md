@@ -393,6 +393,14 @@ Here you can define the following link attributes:
 * type
 * download
 
+#### Style manager
+
+The style manager is a tab on the right panel which makes it easy to change text styles accross your whole site or just for one text box. First edit text and format it with the text format bar (see description above) then you can change its style here:
+
+![screenshot from 2018-09-20 11-47-25](https://user-images.githubusercontent.com/715377/45810497-fbe05980-bcca-11e8-9b62-d1ad69cf9aac.png)
+
+> help wanted to write some doc here
+
 
 ## <h2 id="main-menu">6 Main Menu</h2>
 
