@@ -706,46 +706,47 @@ Each container takes as much space as it can. The elements in the containers wil
 Open the CSS editor and add this code anywhere
 ```CSS  
 /* ********************* */
+
+
 /* Column section widget */
+
+
 /* ********************* */
+
 @media (min-width:481px) {
-div.column-section {
-    display: flex;
-    position: relative;
-    width: 100%;
-    top: auto;
-    left: auto;
+    div.column-section {
+        display: flex;
+        position: relative;
+        top: auto;
+        left: auto;
+    }
+    div.column-section>.editable-style {
+        flex: 1 1 auto;
+        position: relative;
+        top: auto;
+        left: auto;
+        width: auto;
+        height: auto;
+        min-height: 20px;
+        margin: 15px;
+        transition: margin .2s ease;
+    }
+    div.editable-style.drop-zone-candidate>.editable-style {
+        margin-bottom: 55px;
+    }
+    .silex-runtime div.column-section>.editable-style {
+        margin: 0;
+    }
+    div.column-section>.editable-style>.editable-style {
+        position: relative;
+        top: auto;
+        left: auto;
+        margin: auto;
+    }
 }
 
-div.column-section>.editable-style {
-    flex: 1 1 auto;
-    position: relative;
-    top: auto;
-    left: auto;
-    width: auto;
-    min-height: auto;
-    margin: 15px;
-    transition: margin .2s ease;
-}
-
-div.editable-style.drop-zone-candidate>.editable-style {
-    margin-bottom: 55px;
-}
-
-.silex-runtime div.column-section>.editable-style {
-    margin: 0;
-}
-
-div.column-section>.editable-style>.editable-style {
-    position: relative;
-    top: auto;
-    left: auto;
-    margin: auto;
-}
-}
 
 /* ********************* */
-
 ```  
 This should look like this
 ![](https://cloud.githubusercontent.com/assets/715377/26037456/04c6785c-38f3-11e7-9b97-d28041bfb0e6.png)
