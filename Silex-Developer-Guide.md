@@ -7,6 +7,10 @@ Pieces of info are
 
 ## Working with git
 
+[Silex source code repository](https://github.com/silexlabs/Silex/) is organized with 2 git branches:
+* master is the stable version in production, for example on [editor.silex.me](https://editor.silex.me)
+* develop is the "preprod" or next version to come, and it is live on [preprod.silex.me](https://preprod.silex.me) for anyone to test (this is a good contribution, thx in advance)
+
 You can work on your clone's develop branch otherwise name your branch with a feature name.
 
 During your development, you may need to rebase your work on the latest version of Silex develop branch. To do so you can git stash your changes or commit the work in progress, and then use `git pull --rebase upstream develop` to get the latest changes of Silex repo. The rerun `npm install`
