@@ -39,7 +39,7 @@ Dropbox uses a very intuitive interface, sharing files and collaborating is as s
 **Negative**  
 Dropbox saves user data provided when individuals sign up for the service including: usernames, emails addresses, ip addresses, phone numbers, credit card information and social network details. Dropbox shares acquired information with Amazon based on usage of Amazon S3 cloud technology. Also connecting to Dropbox through services such as Google gives them access to some of the personal info listed above, which will certainly be uses for profit.  
 
-See  [[publish on Dropbox and then host your website online]]
+See  [[Publish on Dropbox and Host Your Website Online]]
 
 ## ftp
 **Overview**   
