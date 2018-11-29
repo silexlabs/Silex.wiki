@@ -30,9 +30,13 @@ The Silex editor is where you build and edit your website. Here we'll go through
 
 > Update this section  
 
-You can edit, add, remove, resize elements with the mouse, [properties](#properties) or the [context menu](#context-menu).
+You can edit, add, remove, or re-size elements using the mouse, [properties](#properties), or the [context menu](#context-menu).
 
-In the mobile editor, use the keyboard arrow keys to move elements up/down in their container. Style elements - resize, change background color or image, and this will not change the desktop version. If you change the structure of the website - add or remove elements or move elements to another container, this will affect the desktop version.  
+In the mobile editor use the keyboard arrow keys to move elements up/down in a container. 
+   
+Resizing elements, changing background-color, and changing images in the mobile editor will not take effect in the desktop version of your webpage. 
+   
+Adding or removing elements or moving elements into different containers will take effect in the desktop version of your webpage.    
 [Back to Top](#table-of-contents)
 <hr></hr>
 
@@ -116,22 +120,27 @@ When you create a text element a re-sizable and movable text box will appear in 
 Images can be added to a page in two ways:
 
 * A re-sizeable, movable image element can be added to the stage.
-* To use an image to cover a website section that will not change proportions you can create a container element and set a background image.  
-
-To set an image you have to be able to access the image file from cloud storage. The saved image can be used by double clicking on it in the file explorer window.
+* To create a static image element that will not re-size simply create a container element and set the background to an image of your choosing.  
+  
+Images used in Selix are all stored in cloud storage. To use an image double click the image thumbnail in the file explorer window.
 
 ### <h3 id="containers">4.1.3 Containers</h3>
-To group elements, or setup a border around an element, put it in a container. To move elements inside a container, add the container, select the elements and drag and drop them in the container, sending the container to the back layer.
+Containers are used to group elements.  
+To move elements inside the container: 
+* add the container 
+* select elements and drag and drop them in the container in the order you would like them to appear
+* send the container to the back layer  
+An element border can be set when it is put in a container. 
 
 ### <h3 id="html">4.1.4 HTML</h3>
 
-When you want to add HTML code to your website, embed code for a Youtube video, embed an open-street or twitter map then you will need an HTML element.
+When you want to add HTML code to your website, embed code for a Youtube video, embed an open-street or twitter map then you will need to use an HTML element.
 
 Double click on the HTML element to edit its content in the HTML editor.
 
 ### <h3 id="sections">4.1.5 Sections</h3>
 
-Sections have a background and a foreground, which are both containers in which you can drop elements and style as you like. The background container uses a 100% browser width and is set to the background. The foreground container is centered within the background container. You can change its width just as you would with any other container. 
+Sections have a background and a foreground container. Each container allows you to drop in elements and style them using standard Silex functions. The background container uses 100% browser width and is set to the background. The foreground container is centered within the background container. You can change its width just as you would any other container. 
 
 ![screenshot from 2017-03-01 13-43-37](https://cloud.githubusercontent.com/assets/6483546/23460325/2303f9aa-fe85-11e6-956e-df257d5d3462.png)
 
@@ -155,11 +164,11 @@ Sections are designed to be used for:
 
 ## <h2 id="components">5 UI Components</h2>
 
-Components are like elements in that they can be added to the stage, and manipulated like base elements, e.g. the text box.
+Components can be added to the stage like elements. They are also manipulated like base elements, e.g. the text box.
 
 A component is based on an element, but it adds special functionality. Components have additional parameters which depend on the component type, e.g. a list of images for a slideshow.
 
-Components can be added the same way ("+" menu). They have [properties](#properties) and parameters, which can be changed with the params panel. Double click on a component to display the params panel.
+Components can be added using the "+" menu bar. They have [properties](#properties) and parameters, which can be changed in the params panel. Double click on a component to display the params panel.
 
 Here are the available components:
 * [Contact Form](#contact-form)
@@ -356,16 +365,16 @@ Here are the available options for the image in a text box:
 
 ### <h3 id="link-editor">6.3 Link editor</h3>
 
-When you select some text and click the link button in the [text format bar](#text-format-bar), the link editor opens for you to add a link to the selected text:
+When you select text and click the link button in the [text format bar](#text-format-bar), the link editor opens and your link is added to the selected text:
 
 ![screenshot from 2018-09-10 17-15-35](https://user-images.githubusercontent.com/715377/45306501-2721b680-b51d-11e8-8930-4db216c608c2.png)
 
 #### The external link tab
 
-When you select the external link tab like this:
+Select the external link tab like this:
 ![screenshot from 2018-09-10 17-17-35](https://user-images.githubusercontent.com/715377/45306636-74058d00-b51d-11e8-83cc-1267f60f071f.png)
 
-Then you can add a link with 3 main properties:
+Links are added using 3 main properties:
 
 > help wanted here
 
@@ -378,8 +387,7 @@ Then you can add a link with 3 main properties:
 #### The "Link to a page" tab
 
 ![screenshot from 2018-09-10 17-20-51](https://user-images.githubusercontent.com/715377/45306849-e7a79a00-b51d-11e8-949e-d8a11dc974d2.png)
-
-In this tab you can choose a page of your website so that the selected text will open this page
+The Link to a page tab  allows you to link to a specific page on your website using the selected text.  
 
 #### The "advanced params" section
 
@@ -395,7 +403,7 @@ Here you can define the following link attributes:
 
 #### Style manager
 
-The style manager is a tab on the right panel which makes it easy to change text styles accross your whole site or just for one text box. First edit text and format it with the text format bar (see description above) then you can change its style here:
+The style manager is located on the right of the website editor. The style manager makes it easy to make style changes to specific blocks. These style choices can be applied on every page of your website, or just on one text box. To begin edit text and format it with the text format bar (see description above). You can change text styles here:
 
 ![screenshot from 2018-09-20 11-47-25](https://user-images.githubusercontent.com/715377/45810497-fbe05980-bcca-11e8-9b62-d1ad69cf9aac.png)
 
@@ -467,11 +475,11 @@ You can open this page panel from the side menu:
 
 ![open page panel](https://cloud.githubusercontent.com/assets/715377/21454519/855babda-c919-11e6-8a72-4ae8d4e0474a.png)
 
-You can add, rename, delete, reorder pages with the buttons at the bottom:
+You can add, rename, delete, re-order pages with the buttons at the bottom:
 
 ![manage pages](https://cloud.githubusercontent.com/assets/715377/21454556/d369cb4a-c919-11e6-909a-1ac5dcecb055.png)
 
-When you select an element, you can set on which pages it is visible from [properties](#properties). You can also "link" it to a specific page with the "link to" dropdown list from [properties](#properties), so that it opens the selected page when you click on the element.    
+When you select an element, you can set which page is visible from [properties](#properties). You can also "link" the element to a specific page using the "link to" drop-down list in [properties](#properties). This allows you to use the selected element as a link.    
 [Back to Top](#table-of-contents) 
 <hr></hr>
 
@@ -482,24 +490,24 @@ When you select an element, you can set on which pages it is visible from [prope
 
 This is where you can edit the properties of the elements selected on the [stage](#stage):
 
-* **Position and size** - adjust X and Y values to change position on the stage, and adjust height and width to change element size   
+* **Position and size** - adjust X and Y values to change position on the stage. Adjust height and width to change element size   t
 
-* **SEO** - search engine optimization adding tool tips and alt id's to images   
+* **SEO** - search engine optimization tha adds tool tips and alt-ids to images   
 
-* **Visible on** - you can choose the pages where the selected elements are visible, uncheck all for "always visible"  
+* **Visible on** - you can choose the pages where selected elements are visible, uncheck all for "always visible"  
 
-* **Link** - link the selected elements to a specific page so that it opens the page when you click on the element(s)  
+* **Link** - link the selected elements to a specific page so that it opens the page when the element(s) is clicked  
 
 * **Opacity** - sets the transparency of the selected element as a percentage: 0 is invisible and 100 is solid  
 
 * **Background color** - uncheck transparent and click the box to the left to select a color from the palette   
   
-* **Background image** - select an image from cloud storage to set an element background, you can update several background positioning and display options   
+* **Background image** - select an image from cloud storage to set as an element background, you can update several background positioning and display options from here   
 
 * **Border** - add a border to selected elements, you can adjust the following properties:
   * the thickness of the border stroke
   * application of a border on the top, bottom, left or right
-  * the corners of the element border can be rounded by adjusting the radius value, and selecting which corner the radius will apply to  
+  * the corners of the element border can be rounded by adjusting the radius value, and selecting the corner(s) the radius will apply to  
 
 * **Styles** - edit CSS linked to the element you are working with  
 [Back to Top](#table-of-contents)
@@ -527,7 +535,7 @@ This panel lets you change the settings of your website, such as
 * social networks info
 * publish settings (see [Publishing and Releasing Your Website](https://github.com/silexlabs/Silex/wiki/Publishing-and-Releasing-Your-Website))
 
-Please read the help texts which are provided on top of each setting.  
+Please read the help text provided above each setting.  
 [Back to Top](#table-of-contents)
 <hr></hr>
 
@@ -558,14 +566,14 @@ Double click on a text, HTML box or image to open an editor and change it.
 ### <h3 id="side-menu-widget-for-silex">11.1 Side Menu</h3>
 
 #### 11.1.1 About This Widget
-A dropdown menu or hamburger menu is a great way to add a discreet and sober navigation menu to your site. Here is an example of a side menu:
+A drop-down menu or hamburger menu is a great way to add a discreet and clean navigation menu to your site. Here is an example of a side menu:
 
 ![](https://user-images.githubusercontent.com/715377/32691300-c92a2cb6-c705-11e7-8b28-acf5ca113e5e.gif)
 
 #### 11.1.2 Add it to your site
 1. Create an html box, and put it in the background of your site, on the side, in the sections background for example.
 2. Double click on the HTML box and paste the code below into the editor.
-3. Save and preview your site to check that it worked.
+3. Save and preview your site to confirm that it's working.
 
 ```HTML
 <style>
@@ -677,7 +685,7 @@ $('body').on('pageChanged', function (event, pageName) {
 
 #### 11.1.3 Customization
 
-Now double click on the HTML box again to edit the HTML code. In the code below, replace the all **href** values with links to corresponding pages. Replace all titles between `<a href>` and `</a>` tags with corresponding page names. For example, for "My Home Page", the line should look like this:
+Double click on the HTML box again to edit the HTML code. In the code below, replace the all **href** values with links to your corresponding pages. Replace all titles between `<a href>` and `</a>` tags with your own page names. For example, for "My Home Page", the line should look like this:
 
 ```HTML
 
@@ -697,10 +705,10 @@ If you like this widget, give us feedback. You can contribute by improving the w
 
 
 #### 11.2.1 Description
-This widget is like a section element with multiple container embedded:
+This widget is like a section element with multiple embedded containers:
 ![](https://cloud.githubusercontent.com/assets/715377/26037385/f0c3169a-38f1-11e7-90a9-838e709d0749.png)
 
-Each container takes as much space as it can. The elements in the containers will be centered.
+Each container attempts to fill the entire element space. All elements in the containers are centered.
 
 #### 11.2.2 Setup
 Open the CSS editor and add this code anywhere
@@ -748,7 +756,7 @@ Open the CSS editor and add this code anywhere
 
 /* ********************* */
 ```  
-This should look like this
+The result should look like this
 ![](https://cloud.githubusercontent.com/assets/715377/26037456/04c6785c-38f3-11e7-9b97-d28041bfb0e6.png)
 
 #### 11.2.3 Create a multi columns section
@@ -759,13 +767,13 @@ Add a container to the stage as explained [here](https://github.com/silexlabs/Si
 
 #### 11.2.4 Add columns
 
-Create other containers and drop them into your section not into each other, aim for the border of your section, this should look like this:  
+Create additional containers and drop them into your section seperately, try to line them up on the border of your section box. It should look like this:  
 
 ![](https://cloud.githubusercontent.com/assets/715377/26037466/46975486-38f3-11e7-90c9-dd79814c9903.png)
 
 #### 11.2.5 Add content
 
-Then add text or images into the containers like this:  
+Add text or images into the containers like this:  
 
 ![](https://cloud.githubusercontent.com/assets/715377/26037355/863aecb2-38f1-11e7-87c7-d6f851dc630f.png)
 
