@@ -58,7 +58,7 @@ The context menu allows designers to access frequently used editing functions wi
 ## <h2 id="dashboard">3 Dashboard</h3>
 The dashboard opens when Silex starts.
 
-![Silex dialog: create a new website](https://cloud.githubusercontent.com/assets/715377/20286622/f58e04e0-aac7-11e6-8afd-1136d0771513.png)
+![Silex dialog: create a new website](https://user-images.githubusercontent.com/715377/49300343-3d0e9a00-f4c2-11e8-8b48-f164607bbd75.png)
 
 The dashboard provides the following options:
 
@@ -68,15 +68,11 @@ The dashboard provides the following options:
 #### Import
 * The import button allows users to open Silex projects from the storage service they are using: GitHub, Dropbox, WebDav or ftp services are currently available. 
 
-#### Blank Layouts
-Below the html file history is a set of four basic web page sectional layouts that can be used to start designing a new website from scratch.
+#### Templates
 
-* **_Desktop_** layout allows users to set up a layout predefined to properly fit larger desktop computer screens including a predefined header and footer section for the page.
-* **_Narrow_** layout allows users to set up a layout predefined to work with smaller mobile devices, such as tablets.
-* **_Responsive_** layout allows users to set up a layout predefined to initially fit mobile phones, but a responsive page can easily be resized to fit other device screens without formatting issues coming up.
+Below the html file history is a set of web pages that can be used to start designing a new website from scratch or from a template.
 
-#### Community Templates
-Users can also start building a website based on pre-made templates provided for Silex users under the creative commons license.
+The pre-made templates provided for Silex users are licensed under the creative commons license.
 
 A set of thumbnails is listed that gives users a quick preview of the templates available for use. 
 Under each thumbnail the template name is listed on the left and users can click on three other options to the right to get more information about the template they are interested in
