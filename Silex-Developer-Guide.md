@@ -3,7 +3,7 @@
 Pieces of info are
 
 * In the readme
-* https://github.com/silexlabs/Silex/wiki/Contribute
+* [[Contribute]]
 * [[How to Host An Instance of Silex]]
 
 ## Working with git
