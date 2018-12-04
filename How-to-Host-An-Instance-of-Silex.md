@@ -69,6 +69,7 @@ $ npm run build
 ```
 
 > note #1: Install as a non root user with write/read access to silex files and folders
+
 > note #2: If you have errors and it is about node-sass, try installing node-sass (`npm install node-sass`) before installing silex again
 
 Start the server and then open [http://localhost:6805/](http://localhost:6805/) - note that the port is 6805, which is easy to remember, since it is the date of sexual revolution started in paris france 8-)
