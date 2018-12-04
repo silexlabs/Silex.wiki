@@ -2,6 +2,8 @@ Silex uses online "drives" (or cloud services) to store your files. This is a wa
 
 So when you want to open a website, save it, or insert an image, Silex will ask you for permission to access one of your accounts.
 
+There is a way for developers to host an instance of Silex with a "custom service" so that the users will not need to have a third party account and will simply store their files on a provided service (as it usually happens in other proprietary website builders, you just save your work there). Please [read this doc for more info](https://github.com/silexlabs/Silex/wiki/Silex-for-hosting-providers).
+
 ## Github
 
 Among the online "drives", there is a very special one, Github. Initially Github was designed for software developer collaboration on open source projects. But Silex make it easy for non-developers to use it. It has two great features for designers
