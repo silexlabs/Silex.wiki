@@ -1,5 +1,13 @@
 > This page is a work in progress
 
+> Please start with the page "[How to Host An Instance of Silex](https://github.com/silexlabs/Silex/wiki/How-to-Host-An-Instance-of-Silex)".
+
+## Context
+
+This documentation is dedicated to developers who want to provide a website builder to their users, white labeled or not. It is also about how to provide the users with a hosting, i.e. do not use Dropbox or FTP or Github, etc. but your hosting instead.
+
+This is a work in progress and will make it possible to use Silex as any other website builder (Wix or squarespace...), so that your users do not need an FTP account or a Github account. 
+
 Links
 * [issue #803: add custom unifile services](https://github.com/silexlabs/Silex/issues/803)
 * [issue #691: Publish to a hosting directly](https://github.com/silexlabs/Silex/issues/691)
