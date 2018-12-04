@@ -4,6 +4,7 @@ Pieces of info are
 
 * In the readme
 * https://github.com/silexlabs/Silex/wiki/Contribute
+* [[How to Host An Instance of Silex]]
 
 ## Working with git
 
