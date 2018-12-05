@@ -524,6 +524,7 @@ This panel lets you change the settings of your website, such as
 * SEO info
 * social networks info
 * publish settings (see [Publishing and Releasing Your Website](https://github.com/silexlabs/Silex/wiki/Publishing-and-Releasing-Your-Website))
+* embedded fonts manager
 
 Please read the help text provided above each setting.  
 [Back to Top](#table-of-contents)
