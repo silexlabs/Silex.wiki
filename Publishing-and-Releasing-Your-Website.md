@@ -17,6 +17,18 @@ note: In the file browser, click the arrow on the right of the folder name to se
 
 [[https://cloud.githubusercontent.com/assets/715377/6135270/8383cd5e-b167-11e4-8af3-47de9f718563.png]]
 
+## Hosting providers
+
+In Silex, hosting providers make it easy to push your website online from within Silex. This will be done after the website has been cleaned up and optimized in the first phase of the publication process
+
+![Choose a hosting provider](https://user-images.githubusercontent.com/715377/49521747-66ef0480-f8a6-11e8-893e-94921933e6e0.png)
+
+Here are the default hosting providers in Silex:
+
+* Choose from a folder: this lets you choose a folder where the optimized files will be pushed. This is a good option if you have a "good old hosting" and you want your website to be pushed with FTP to your hosting
+* Github Pages: this is the free hosting service provided to the community by Github. You will need a Github account to be able to push there. Learn more [about Github pages on their website](https://pages.github.com/)
+
+
 ## Make your website available online
 
 The next step for you will probably be to make it available to the public. If you want to make your site available online, you will need a hosting. With Silex you have several options:
