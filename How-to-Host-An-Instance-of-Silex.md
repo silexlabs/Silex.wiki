@@ -133,15 +133,14 @@ If you develop or debug Silex, these npm scripts can be used with npm (they are 
 ### environment variables
 
 * `SERVER_URL` base URL of your Silex instance, passed to OAuth services like github si they can come back to you with a token
-* `PORT`, optional, default: 6805, [used here in the code](dist/server/server.js#L148)
-* `SSL_PORT`, optional, default: to 443, [used here in the code]()
-* `SILEX_FORCE_HTTPS`, optional [used here in the code](dist/server/server.js#102) to force https/ssl (default is `false`)
-* `SILEX_SSL_PRIVATE_KEY`, optional (see ssl section bellow), [used here in the code](dist/server/server.js#L124)
-* `SILEX_SSL_CERTIFICATE`, optional (see ssl section bellow), [used here in the code](dist/server/server.js#L124)
+* `PORT`, optional, default: 6805, [used here in the code](https://github.com/silexlabs/Silex/blob/develop/dist/server/SilexServer.js#L95)
+* `SSL_PORT`, optional, default: to 443, [used here in the code](https://github.com/silexlabs/Silex/blob/develop/dist/server/SslRouter.js#L36)
+* `SILEX_FORCE_HTTPS`, optional [used here in the code](https://github.com/silexlabs/Silex/blob/develop/dist/server/SslRouter.js#L9) to force https/ssl (default is `false`)
+* `SILEX_SSL_PRIVATE_KEY`, optional (see ssl section bellow), [used here in this source file](https://github.com/silexlabs/Silex/blob/develop/dist/server/SslRouter.js)
+* `SILEX_SSL_CERTIFICATE`, optional (see ssl section bellow), [used here in this source file](https://github.com/silexlabs/Silex/blob/develop/dist/server/SslRouter.js)
 * `SILEX_FORCE_HTTPS_TRUST_XFP_HEADER`: optional, useful only if `SILEX_FORCE_HTTPS` is true, [see the param `trustXFPHeader` in this doc](https://www.npmjs.com/package/express-force-ssl)
-* ~`SILEX_SESSION_FOLDER`, optional, default: `$HOME/.silex/sessions`, [used here in the code](dist/server/server.js#L53)~ Now we use cookie session
-* `SILEX_SESSION_SECRET`, optional, session secret, [see the cookie-session module for more info](https://www.npmjs.com/package/cookie-session)
-* `SILEX_DEBUG`, optional, default: `false`, when `true` this will enable the service "www" (storage on the local server in `www/`) with login `admin` and pass `admin`, [used here in the code](dist/server/server.js#L78)
+* `SILEX_SESSION_SECRET`, optional, session secret, [see the cookie-session module for more info](https://www.npmjs.com/package/cookie-session) (used [in this source file](https://github.com/silexlabs/Silex/blob/ac84e17154baf5c2bd7c8225e967ce09403959a7/dist/server/SilexServer.js))
+* `SILEX_DEBUG`, optional, default: `false`, when `true` this will enable the service "www" (storage on the local server in `www/`) with login `admin` and pass `admin`
 * `GITHUB_CLIENT_ID` and `GITHUB_CLIENT_SECRET`: optional, to activate github service, you need to create a github app to get these info ([create a github app](https://github.com/settings/applications/new) to get those)
 * `DROPBOX_CLIENT_ID` and `DROPBOX_CLIENT_SECRET`: optional, this will activate Dropbox service, you need to create a Dropbox app on developers.dropbox.com
 * `ENABLE_FTP`, `ENABLE_SFTP`, `ENABLE_WEBDAV`, `ENABLE_FS`: optional, used to activate the corresponding services
