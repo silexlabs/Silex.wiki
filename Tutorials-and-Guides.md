@@ -19,7 +19,8 @@ We're always working to improve our documentation. If there is a document or vid
 ##### Playlists
 
 [Introductory Demo Series](https://www.youtube.com/playlist?list=PL1YPyEPU8dDN4shc0WhmoSOvq_qVc1uw7)  
- 
+[Getting started with Silex, all about texts](https://www.youtube.com/playlist?list=PL1YPyEPU8dDN2kjXCCFdDU5VI3NkW8ztq)
+
 ##### Videos  
 [Inserting and Embedding](https://www.youtube.com/watch?v=n-JAXH_XDhg)  
 [Inserting Simple Elements](https://www.youtube.com/watch?v=fzscKP0rqAI)  
