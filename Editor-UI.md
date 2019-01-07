@@ -186,7 +186,7 @@ Silex uses [Prodotype](https://github.com/lexoyo/Prodotype) to compile the compo
 
 This is a form which let your visitors get in touch with you.
 
-By default it is configured to use the [Formspree (not open source) service](https://formspree.io/) to make it easy for you to test it. This will forward the incoming messages to your email for free. But you are encouraged to host your own backend to handle the submitted data.
+By default it is configured to use the [Formspree (not open source) service](https://formspree.io/) to make it easy for you to test it. This will forward the incoming messages to your email for free. But you are encouraged to host your own back-end or use a FAAS service such as AWS Lambda to handle the submitted data.
 
 > help wanted: this page needs to be documented
 
@@ -200,8 +200,21 @@ By default it is configured to use the [Formspree (not open source) service](htt
 
 * Parameters
 
-![Contact form component](https://cloud.githubusercontent.com/assets/715377/25810350/272883f0-3410-11e7-989f-0070bae2befd.png)
-
+![Contact form component](https://cloud.githubusercontent.com/assets/715377/25810350/272883f0-3410-11e7-989f-0070bae2befd.png)    
+**Send To:** Enter the email address or the URL of the server you would like the contact form to sent the message entered into the form to.  
+**submitButtonLabel:** This field allows users to change the text on the contact form button.  
+**textBackgroundColor: ** Sets the color of the contact button text.   
+**buttonBackgroundColor:** Sets the color of the contact button background.   
+**buttonBorderColor:** Sets the color the contact button border.
+* Users can replace the hexcode in any of the color fields to change the color of the element.
+* Clicking on the color selection box allows users to select a color from the color wheel.  
+* There is also an eyedropper available that allows users to select a color from any image currently visible on the computer screen.  
+There are three input fields included that allow users to customize the titles and colors of each input field included with the contact form component.
+**field: ** The checkbox allows users to include or remove an input field in your contact form.  
+**Label: ** Allows users to edit the title text for each input field in the contact form.  
+**Placeholder: ** Allows users to edit the placeholder text listed by default in each user input field.  
+**onsubmit:** 
+****
 [Back to Top](#table-of-contents) 
 
 
