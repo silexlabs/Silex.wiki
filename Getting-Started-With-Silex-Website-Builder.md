@@ -14,14 +14,10 @@ This guide provides a quick review of the basic functions of the Silex Web Build
 
 Once the Silex Editor is opened it first displays the **Dashboard** page. The dashboard provides two options for building a new webpage.  
 
-![Dashboard](https://cloud.githubusercontent.com/assets/715377/20286622/f58e04e0-aac7-11e6-8afd-1136d0771513.png) 
+![Dashboard](https://user-images.githubusercontent.com/715377/49300343-3d0e9a00-f4c2-11e8-8b48-f164607bbd75.png) 
 
-### Blank Layouts
-The user can select one of four blank layouts. The layouts allow users to build pages that can be formatted to fit specific types of devices: 
-* Blank - does not setup specific page formatting
-* Desktop - desktop computers 
-* Narrow - tablets, smaller laptops, and other mobile computing devices
-* Responsive - allows for flexible resizable websites that will work well with any device 
+### Layout
+The current layout is setup to be responsive. The page and menu sizes will adapt to the device you are working with. 
 
 ### Community Templates
 Community templates are generic webpages that have been designed using Silex, and made available to the public under the creative commons license. Templates give users a starting point to work from so that they don't have to assemble their own fonts, page layout concepts, and design elements. Users can simply swap out text and pictures, or move around pre-made design elements to fit their custom design requirements.
