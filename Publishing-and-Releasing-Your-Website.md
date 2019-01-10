@@ -8,26 +8,17 @@ When you click on the File menu (☁ cloud symbol) and then Publish, Silex will 
 
 ![screenshot from file menu](https://user-images.githubusercontent.com/715377/28025572-122c58c2-6594-11e7-8c88-17dbc0edb5c4.png)
 
-Silex will put the new version of your website to the location of your choice. You can set this location from the settings panel - File menu, then Settings. Click on the Browse button to choose a folder with the file browser.
-
-[[https://cloud.githubusercontent.com/assets/715377/5568351/bb8cc178-8f58-11e4-92c4-5402eaa56592.png]]
-
-note: In the file browser, click the arrow on the right of the folder name to select this folder.
-
-
-[[https://cloud.githubusercontent.com/assets/715377/6135270/8383cd5e-b167-11e4-8af3-47de9f718563.png]]
-
 ## Hosting providers
 
-In Silex, hosting providers make it easy to push your website online from within Silex. This will be done after the website has been cleaned up and optimized in the first phase of the publication process
+When you click the "publish" button from the "file menu", Silex asks you to choose a "hosting provider". Hosting providers make it easy to push your website from within Silex to a hosting service such as Github pages. This will be done after the website has been cleaned up and optimized in the first phase of the publication process.
 
 ![Choose a hosting provider](https://user-images.githubusercontent.com/715377/49521747-66ef0480-f8a6-11e8-893e-94921933e6e0.png)
 
 Here are the default hosting providers in Silex:
 
-* Choose from a folder: this lets you choose a folder where the optimized files will be pushed. This is a good option if you have a "good old hosting" and you want your website to be pushed with FTP to your hosting
+* Choose from a folder: it opens the file picker for you to choose a folder where the optimized files will be pushed. This is a good option if you bought web hosting from a hosting company such as [Gandi](https://gandi.net) or [indie hosters](https://indie.host), and they provided you with an FTP or SFTP access to your files.
 * Github Pages: this is the free hosting service provided to the community by Github. You will need a Github account to be able to push there. Learn more [about Github pages on their website](https://pages.github.com/)
-
+* Jekyll layout: this is a publication option to publish your website as a jekyll layout, so each page will become a layout available in your Jekyll pages and posts. There is an [example Jekyll site](https://github.com/lexoyo/Jekyll-Silex) which can be used to start with this option: follow the instructions there.
 
 ## Make your website available online
 
