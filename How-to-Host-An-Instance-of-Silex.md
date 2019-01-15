@@ -132,6 +132,14 @@ If you develop or debug Silex, these npm scripts can be used with npm (they are 
 
 ### environment variables
 
+Silex config can be overriden with env vars or before passing the config to Silex
+
+* [the default config](https://github.com/silexlabs/Silex/blob/develop/dist/server/DefaultConfig.js)
+* [Example of customization with the config object](https://github.com/lexoyo/silex-for-hosting-company)
+* |All the env vars in this definition file for heroku 1 click deploy](https://github.com/silexlabs/Silex/blob/develop/app.json)
+
+Here are the env vars:
+
 * `SERVER_URL` base URL of your Silex instance, passed to OAuth services like github si they can come back to you with a token
 * `PORT`, optional, default: 6805, [used here in the code](https://github.com/silexlabs/Silex/blob/develop/dist/server/SilexServer.js#L95)
 * `SSL_PORT`, optional, default: to 443, [used here in the code](https://github.com/silexlabs/Silex/blob/develop/dist/server/SslRouter.js#L36)
@@ -145,7 +153,10 @@ If you develop or debug Silex, these npm scripts can be used with npm (they are 
 * `DROPBOX_CLIENT_ID` and `DROPBOX_CLIENT_SECRET`: optional, this will activate Dropbox service, you need to create a Dropbox app on developers.dropbox.com
 * `ENABLE_FTP`, `ENABLE_SFTP`, `ENABLE_WEBDAV`, `ENABLE_FS`: optional, used to activate the corresponding services
 * `SILEX_ELECTRON`: this is set by Silex electron app, in order to activate the `fs` service and access your file system from within Silex
-
+* `SKIP_HOSTING_SELECTION`: [Optional] Skip the hosting selection dialog. This is a publication setting. Set this value to true if you want the user to be forced to publish in the first hosting provider you enable. This is useful when you provide hosting to your users.
+* `ENABLE_HOSTING_GH_PAGES`: [Optional] Enable Github Pages hosting provider. This is a publication setting. Set this value to true if you want your users to be able to publish to <a href='https://pages.github.com/'>Github Pages</a>.
+* `ENABLE_HOSTING_UNIFILE`: [Optional] default is 'true'] Enable the user to select a folder to publish to. This is a publication setting. Set this value to false if you do not want your users to be able to manually select a folder when they try to publsh a website.
+* `ENABLE_HOSTING_JEKYLL`: [Optional] Enable Jekyll hosting provider. This is a publication setting. Set this value to true if you want the user to be able to publish their website as a template for a <a href='https://jekyllrb.com/'>Jekyll website</a>
 > Tip: for your tests on localhost, you can use these test apps
 > ```
 > $ export DROPBOX_CLIENT_ID=ckixgyo62obeo05
