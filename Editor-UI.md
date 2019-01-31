@@ -341,21 +341,19 @@ Here is where you can add semantic and style to the selected text:
 
 ![Silex text format button bar](https://user-images.githubusercontent.com/715377/45305720-3a338700-b51b-11e8-9553-002e8ca017ef.png)
 
-The buttons are as follow 
+The available options identify HTML text style tags.
 
-> help wanted
-
-1. "P":
-2. link button:
-3. "B":
-4. "U":
-5. "I":
-6. "H1":
-7. "H2":
-8. "H3":
-9. "UL":
-10. "OL":
-11. image button: select an image to add in the middle of the text
+1. "P": the the paragraph tag < p >."P" is used to style body text on a webpage.    
+2. link button: sets selected text to a hyper-text link to other html pages.   
+3. "B": the bold tag < b >. "B" is used to change the selected font style to bold.  
+4. "U": the bold tag < u >. "U" is used to create underline markup for selected text.  
+5. "I": the italics tag < i >. "I" is used to change the selected font style to italics.  
+6. "H1": the largest heading tag < h1 >. "H1" is used to set a page or section title.  
+7. "H2": the second largest heading tag < h2 >. "H2" is used to set a page or section title.    
+8. "H3": the third largest heading tag < h3 >. "H3" is used to set a page or section title.  
+9. "UL": the unordered list tag < ul >. "UL" sets up a bulleted list.  
+10. "OL": the ordered list tag < ol >. "OL" sets up a numbered list.  
+11. image button: select an image to add in the middle of the text  
 
 ### <h3 id="text-image-options">6.2 Image options</h3>
 
