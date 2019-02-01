@@ -26,7 +26,9 @@ We have considered wrapping the fs service to write to a mounted drive on the si
 
 ## Silex customization
 
-The best way to go and customize Silex is to have a separate repository, with Silex as a npm dependency
+For light cusomization such as activate/deactivate Unifile service, you can use [the env vars](https://github.com/silexlabs/Silex/wiki/How-to-Host-An-Instance-of-Silex#environment-variables). 
+
+For more advanced customization such as adding custom hosting provider, the best way to go is to have a separate repository, with Silex as a npm dependency. This is described here:
 
 package.json
 ```
