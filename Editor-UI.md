@@ -412,7 +412,33 @@ The style manager is located on the right of the website editor. The style manag
 
 ![screenshot from 2018-09-20 11-47-25](https://user-images.githubusercontent.com/715377/45810497-fbe05980-bcca-11e8-9b62-d1ad69cf9aac.png)
 
-> help wanted to write some doc here
+> help wanted to write more doc here
+
+Use cases and FAQ
+
+> In my website I want all my P to be grey, my H1 green and my H2 red
+
+Deselect everything (esc key) and edit the styles: 
+* "All Style" will be selected
+* select "P" and color => grey
+* select "H1" and color => green
+* select "H2" and color => red
+
+> In my website I want all my P, H1 and H2 to be red
+
+Deselect everything (esc key) and edit the styles: 
+* "All Style" will be selected
+* select "All" and color => red
+
+This is like a CSS rule saying `h1,h2,p {color:red;}`
+
+> I try to edit "All Style" but when I select it, Silex complains "The style 'All style' is a special style, it is already applyed to all text elements."
+
+![Silex warning "The style 'All style' is a special style"](https://user-images.githubusercontent.com/715377/52372341-8f69bb00-2a1d-11e9-964c-d9a882e70b10.png)
+
+This is because when you select a text box, then select "All Style", Silex understands that you want to apply "All Style" to the text box. What you want to do is Deselect everything (esc or click on "Body" in the bread crumbs as shown in screen shot bellow), then "All Style" will be selected in the style manager.
+
+![Silex bread crumbs](https://user-images.githubusercontent.com/715377/52372561-17e85b80-2a1e-11e9-9259-9837bc9373b1.png)
 
 
 ## <h2 id="main-menu">6 Main Menu</h2>
