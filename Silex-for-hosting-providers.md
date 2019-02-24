@@ -2,6 +2,8 @@
 
 > Please start with the page "[How to Host An Instance of Silex](https://github.com/silexlabs/Silex/wiki/How-to-Host-An-Instance-of-Silex)".
 
+> For now the more up to date info is in the readme here: https://github.com/lexoyo/silex-for-hosting-company
+
 ## Context
 
 This documentation is dedicated to developers who want to provide a website builder to their users, white labeled or not. It is also about how to provide the users with a hosting, i.e. do not use Dropbox or FTP or Github, etc. but your hosting instead.
