@@ -53,6 +53,7 @@ You also can target specific elements with the CSS classes which are applied by 
 * editor vs website
   * `silex-selected`= selected elements - in the editor only, not in the produced website
   * `silex-runtime`= applied to the body only outside Silex editor (when the site is live)
+  * `silex-editor`= applied to the body only while editing in Silex editor
 * text styles 
   * `title`
   * `heading1`
