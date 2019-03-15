@@ -60,6 +60,14 @@ You also can target specific elements with the CSS classes which are applied by 
   * `heading2`
   * `heading3`
   * `normal`
+* behavior modifiers
+  * `prevent-scale` to prevent the element from scaling, which otherwise happens outside the editor when the browser window is smaller than the website
+  * `fixed` to make an element stay in place when the user scrolls (only outside the editor in preview or published website), this is the "position: fixed" css style and the css style will not work in Silex as the website may be scaled and this breaks the css fixed elements 
+  * `prevent-resizable` to prevent the resize UI in the editor
+  * `prevent-draggable` to make the element "not draggable" in the editor
+  * `prevent-droppable` to prevent a container to receive new elements in it
+  
+
 
 This is an example of what can be added in the CSS editor to change the font of all titles in your website
 
