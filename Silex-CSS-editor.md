@@ -63,6 +63,7 @@ You also can target specific elements with the CSS classes which are applied by 
 * behavior modifiers
   * `prevent-scale` to prevent the element from scaling, which otherwise happens outside the editor when the browser window is smaller than the website
   * `fixed` to make an element stay in place when the user scrolls (only outside the editor in preview or published website), this is the "position: fixed" css style and the css style will not work in Silex as the website may be scaled and this breaks the css fixed elements 
+  * `hide-on-mobile` and `hide-on-desktop` are used to show or hide an element on desktop / mobile, this is what is used when you change the visibility in the element properties
   * `prevent-resizable` to prevent the resize UI in the editor
   * `prevent-draggable` to make the element "not draggable" in the editor
   * `prevent-droppable` to prevent a container to receive new elements in it
