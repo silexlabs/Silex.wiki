@@ -13,6 +13,7 @@ We're always working to improve our documentation. If there is a document or vid
 * [Forking, Branching, and Making a Pull Request](https://github.com/silexlabs/Silex/blob/develop/CONTRIBUTING.md)  
 * [Hosting a Silex Instance](https://github.com/silexlabs/Silex/wiki/How-to-Host-An-Instance-of-Silex)    
 * [Keyboard Shortcuts](https://github.com/silexlabs/Silex/wiki/Keyboard-Shortcuts)  
+* [[Silex as a Jekyll template editor]]
 
 ## Videos
 
