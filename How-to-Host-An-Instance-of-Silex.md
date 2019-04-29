@@ -30,12 +30,17 @@ This is for developers only, since our beloved designers can use the [online ver
 
 Developers you can clone this repository and start Silex, with nodejs. To do this you can use just nodejs or npm, see instructions bellow.
 
-### Recommended: with npm
+### Recommended: electron app with npm
 
 Prerequisite :
 * Nodejs (**important**: see the [supported nodejs version here](https://github.com/silexlabs/Silex/blob/develop/.nvmrc) or use `nvm i` to install the required version with nvm
 
-### Recommended: with Docker
+```
+$ npm install -g silex-website-builder
+$ npm run start:electron
+```
+
+### Docker
 
 Prerequisite :
 * [docker](https://www.docker.com/)
