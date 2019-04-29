@@ -8,7 +8,7 @@ Feel free to [ask any question in the issues here](https://github.com/silexlabs/
 
 If you plan to host Silex for your clients, your users or the community, this section is for you.
 
-If you feel like helping and host an instance of Silex as an alternative to the official Silex site http://editor.silex.me/ please let us know so that we can advertise it to the community.
+If you feel like helping and host an instance of Silex as an alternative to the official Silex site https://editor.silex.me/ please let us know so that we can advertise it to the community.
 
 You will need a nodejs server, which you can setup yourself or host at [Gandi](https://www.gandi.net/) or [IndieHosters](https://indiehosters.net/shop/product/silex-23) for example.
 
@@ -26,16 +26,19 @@ For Heroku as for Gandi, you need to set environments variables, see the environ
 
 ## Installation on your local computer
 
-This is for developers only, since our beloved designers can use the [online version](http://editor.silex.me/).
+This is for developers only, since our beloved designers can use the [online version](https://editor.silex.me/).
 
-Developers you can clone this repository and start Silex, with nodejs. To do this you can use just nodejs or Docker, see instructions bellow.
+Developers you can clone this repository and start Silex, with nodejs. To do this you can use just nodejs or npm, see instructions bellow.
+
+### Recommended: with npm
+
+Prerequisite :
+* Nodejs (**important**: see the [supported nodejs version here](https://github.com/silexlabs/Silex/blob/develop/.nvmrc) or use `nvm i` to install the required version with nvm
 
 ### Recommended: with Docker
 
 Prerequisite :
 * [docker](https://www.docker.com/)
-
-Clone this repo with `git clone https://github.com/silexlabs/Silex.git` and then `cd Silex`
 
 Build the docker image for Silex
 
