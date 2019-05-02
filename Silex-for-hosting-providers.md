@@ -25,7 +25,13 @@ The idea we have is to offer hosting to your Silex users and not offer the other
 
 We have considered wrapping the fs service to write to a mounted drive on the silex server, and @JbIPS is working on a secured service which writes with the user access rigths. SFTP seems the easier to integrate Silex without security issue - the host, port, encryption would be hard coded in this wrapper and the user would need to know their credentials of their ftp account.
 
-## Silex customization
+## Add custom components
+
+You can add/remove components to the "+" menu of Silex for your users to use. For example an agency may want specific integrations, forms which work with a CRM, animated components...
+
+Please check [this repo](https://github.com/lexoyo/silex-for-hosting-company) to see how to do that in a few lines of code. 
+
+## Ways to customize Silex
 
 For light cusomization such as activate/deactivate Unifile service, you can use [the env vars](https://github.com/silexlabs/Silex/wiki/How-to-Host-An-Instance-of-Silex#environment-variables). 
 
@@ -52,3 +58,4 @@ silex.ceRouter.addService(...)
 // add custom routes
 silex.app.get(...)
 ```
+### Add
