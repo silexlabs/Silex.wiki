@@ -28,7 +28,12 @@ We have considered wrapping the fs service to write to a mounted drive on the si
 
 You can add/remove components to the "+" menu of Silex for your users to use. For example an agency may want specific integrations, forms which work with a CRM, animated components...
 
-Please check [this repo](https://github.com/lexoyo/silex-for-hosting-company) to see how to do that in a few lines of code. 
+Please check [the page about Silex components here](https://github.com/silexlabs/Silex/wiki/Create-Silex-components). 
+
+## Add custom templates
+
+You can add your own templates, for your users only. Please check [the page about Silex templates here](https://github.com/silexlabs/Silex/wiki/Create-templates-for-Silex). 
+
 
 ## Ways to customize Silex
 
