@@ -34,3 +34,7 @@ Links:
 
 * [The components included in Silex](https://github.com/silexlabs/Silex/tree/develop/src/prodotype/components)
 * [Prodotype, the tool used to "compile" the components](https://github.com/silexlabs/Prodotype)
+
+This is how it looks like when you add a component:
+
+![customize silex add component](https://user-images.githubusercontent.com/715377/53307105-96386080-385a-11e9-8b81-3913a6a07d99.gif)
