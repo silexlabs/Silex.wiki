@@ -24,11 +24,16 @@ Useful links about JQuery
 - [jQuery Learning Center](http://learn.jquery.com/)
 - [jQuery API Documentation](http://api.jquery.com/)
 
-## Runtime vs edition time
+## Runtime vs in-editor vs published
 
-Runtime is when your website is being viewed by a user, or when you preview it using the `view` menu + `preview`. It is opposed to edition time, which is when you are viewing your website in Silex, to edit it.
+Runtime is when your website is being viewed by a user as a preview, before it is published. This can be done using the `view` menu + `preview` or by opening the editable page in a browser. The body will have the `silex-runtime` CSS class.
 
-The Javascript which you add to your website in the editor included in Silex, is executed at runtime only, not edition time.
+The "in-editor" website is when you are viewing your website in Silex, to edit it. The body will have the `silex-editor` CSS class.
+
+When you publish your website, Silex adds the `silex-published` CSS class to the body, and since it is visible only outside the editor, it also adds the `silex-runtime` CSS class. Read this page for [more info about the publication process](https://github.com/silexlabs/Silex/wiki/Publishing-and-Releasing-Your-Website).
+
+Note that the Javascript which you add to your website in the editor included in Silex, is executed at runtime only, not edition time.
+
 ## Useful CSS classes
 
 In your Javascript you can use CSS classes to select nodes, just like you do in the CSS editor. There are several useful CSS classes predefined in Silex, and you can add your own classes to the elements, using the `CSS classes` text field, in Apollo mode. 
