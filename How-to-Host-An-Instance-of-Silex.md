@@ -1,6 +1,6 @@
 This page explain how to run Silex yourself on a server or on your local computer or in a Docker container. This is useful to host a public instance of Silex or if you plan to contribute code to Silex or just to hack into Silex a bit :)
 
-After reading this page you can then read ["Silex for hosting providers"](https://github.com/silexlabs/Silex/wiki/Silex-for-hosting-providers), especially if your goal is to provide a website builder to your users, white labeled or not, and you want to provide the users with a hosting too, i.e. the user do not use Dropbox or FTP or Github, etc. but your hosting instead.
+After reading this page you can then read ["Silex for hosting providers"](https://github.com/silexlabs/Silex/wiki/Silex-for-hosting-providers), especially if your goal is to provide a website builder to your users, white labeled or not, and you want to provide the users with a hosting too, i.e. the user do not use Dropbox or FTP or Github, etc. but your hosting instead. If you plan to customize Silex with your own components, please refer to ["Silex Developer Guide"](https://github.com/silexlabs/Silex/wiki/Silex-Developer-Guide)
 
 Feel free to [ask any question in the issues here](https://github.com/silexlabs/Silex/issues/)
 
