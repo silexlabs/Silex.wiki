@@ -46,9 +46,18 @@ A good bug report contains
 
 ## Host an instance of Silex
 
-We have more and more people using the online version of Silex. You can [host](https://github.com/silexlabs/Silex) an instance of Silex on your own server or on node.js. If you do so, and plan to maintain your server long term, Silex Labs will help you attract business by advertising your Silex instance.
+We have more and more people using the online version of Silex. You can host an instance of Silex on your own server or on node.js. If you do so, and plan to maintain your server long term, Silex Labs organization will be happy advertise your Silex instance.
+
+Here is [[How to Host An Instance of Silex]].
 
 ## Contribute Code and Designs
+
+Related pages:
+
+* [[How to Host An Instance of Silex]]
+* [[Create templates for Silex]]
+* [[Create Silex components]]
+* [[Silex for hosting providers]]
 
 This is a great chance to give back to the open source community, develop skills, and gain credibility as a Silex pro, which is great for building client relationships and beefing up your portfolio. After several contributions, you will be added to the Silex [contributors](https://github.com/silexlabs/Silex/blob/master/docs/contributors.md) page.
 
