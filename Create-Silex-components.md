@@ -1,5 +1,7 @@
 > This document is a work in progress, we need your help, ask questions in the issues and add info here please
 
+> Please read the page [[How to Host An Instance of Silex]] before trying to create your own components
+
 ## About components
 
 Silex components are elements you can add to a website through the "+" menu. They are created with a tool called "Prodotype" which compiles them for Silex and generates the UI.
