@@ -87,3 +87,7 @@ $(function() {
   });
 });
 ```
+
+## The front end API
+
+> Please ask questions about that in the issues and add the answers you get here.
