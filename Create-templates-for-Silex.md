@@ -16,6 +16,9 @@ What makes a good creative commons template ready to add to Silex templates:
 
 ## Add templates to your own instance
 
-You can add templates on your instance only and for your users only. There is [an example of this in this repo](https://github.com/internet-de-france/silex-for-hosting-company).
+You can add templates on your instance only and for your users only. There is [an example of this in this repo](https://github.com/internet-de-france/silex-for-hosting-company), please read [the section about how templates are added](https://github.com/internet-de-france/silex-for-hosting-company/blob/master/README.md#add-custom-templates).
 
 In short, Silex is included in your project as an npm dependency. You add templates in Silex templates folder and that is all.
+
+![customize silex add template](https://user-images.githubusercontent.com/715377/53307106-96386080-385a-11e9-9c82-75b1bdd6ac1e.gif)
+
