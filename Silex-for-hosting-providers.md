@@ -1,7 +1,6 @@
-> This page is a work in progress.
-> For now the more up to date info is in the readme here: https://github.com/lexoyo/silex-for-hosting-company
+> This page is a work in progress, please contribute!
 
-> Please start with the page "[How to Host An Instance of Silex](https://github.com/silexlabs/Silex/wiki/How-to-Host-An-Instance-of-Silex)".
+> Before reading this, start with the page "[How to Host An Instance of Silex](https://github.com/silexlabs/Silex/wiki/How-to-Host-An-Instance-of-Silex)".
 
 ## Context
 
