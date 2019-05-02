@@ -68,7 +68,10 @@ You also can target specific elements with the CSS classes which are applied by 
   * `prevent-resizable` to prevent the resize UI in the editor
   * `prevent-draggable` to make the element "not draggable" in the editor
   * `prevent-droppable` to prevent a container to receive new elements in it
-  
+* context: Silex adds these CSS classes to the body depending on the context, [read this doc for mode details](https://github.com/silexlabs/Silex/wiki/Silex-and-Javascript/#Runtime-vs-in-editor-vs-published)
+  * `silex-editor`: in the editor
+  * `silex-runtime`: outside the editor (preview and published)
+  * `silex-published`: added in the published version
 
 
 This is an example of what can be added in the CSS editor to change the font of all titles in your website
