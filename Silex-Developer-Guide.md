@@ -59,12 +59,16 @@ Responsize is another project used by Silex and maintained by us. It is hosted o
 
 ## The 3 APIs of Silex
 ### 1- Front end API
+
+You can [read more about the front end API](https://github.com/silexlabs/Silex/wiki/Silex-and-Javascript) and how to add features to a website created with Silex with Javascript.
+
 ### 2- Editor's API 
+
+Please ask questions about that in [the issues](https://github.com/silexlabs/Silex/issues) and add the answers you get here.
+
 ### 3- Back-end API
 
-#### Add unifile services (e.g. for hosting companies)
-
-Please refer to [[Silex for hosting providers]]
+Usually you will want to customize Silex backend in order to add "cloud services" or "unifile services" which give your users the ability to read/write their site and assets from/to your servers. Or you may want your users to publish to your servers. Please read more about this in the page [[Silex for hosting providers]].
 
 ## Submit your code
 
