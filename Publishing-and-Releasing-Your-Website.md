@@ -1,6 +1,6 @@
 The publication is a way to prepare your website for the web so that you can make it available online with a hosting service.
 
-> this documentation is outdated, some params are missing and the screenshots should be updated, drop us a line if you feel like helping with that or if you need more up to date info
+> this page needs screenshots to be updated, drop us a line if you feel like helping with that or if you need more up to date info
 
 ## Publishing your website
 
