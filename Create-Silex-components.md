@@ -16,11 +16,67 @@ Silex components are elements you can add to a website through the "+" menu. The
 
 ## Add components to your own instance
 
-You can add components to your instance for your users. There is a page about [[How To Add Silex To Your Node.js Project]].
+### Create a project
 
-In short, Silex is included in your project as an npm dependency. You add components in Silex folder and rebuild components.
+You can add components to your instance for your users. Start by creating a new nodejs project as explained in the page [[How To Add Silex To Your Node.js Project]]. In short, Silex is included in your project as an npm dependency. 
+
+### Create a simple component 
+
+For now a simple component example. Below your will find more info about how to create components.
+
+test.ejs:
+
+```ejs
+<h1><%= title %></h1>
+<p><%= paragraph %></p>
+```
+
+test.yml:
+
+```yaml
+---
+name: Test component
+description: A simple component which displays a title and a paragraph.
+doc: https://github.com/silexlabs/Silex/wiki/Create-Silex-components
+category: Test
+faIconClass: fa-square
+props:
+- name: title
+  type: string
+- name: paragraph
+  type: string
+  description: 'This is a help text for Silex UI'
+  default: 'This is the default value'
+```
+
+### Add the components to Silex
+
+Copy your component to Silex components folder: `node_modules/silex-website-builder/src/prodotype/components/`.
+
+Rebuild components: 
+```sh
+$ cd node_modules/silex-website-builder/
+$ npm run build:components
+```
+
+This will add your component to `node_modules/silex-website-builder/dist/prodotype/components/components.json` and make it available in the "+" menu of Silex.
+
+Now run `npm start` in your project (created from [[How To Add Silex To Your Node.js Project]]) and open `http://localhost:6805/`.
+
+### Make things right
+
+Now that it works, you need to cleanup all this. You are not supposed to write in the node_modules folder. If you do, when you update Silex, you will loose all your changes.
+
+Create a folder named `components/` in your project. Put your component in this folder. Add this to your package.json:
+
+```json
+{
+  "build": "cp components/* `node_modules`/silex/src/prodotype/components/ && cd `node_modules`/silex/ && npm run build:components",
+```
 
 ## How to contribute components
+
+Install Silex sources, see [[Silex Developer Guide]]
 
 The components files live in src/prodotype/components/. Each component is made of an HTML template (.ejs file) and a description file in a markdown file (.md). 
 
