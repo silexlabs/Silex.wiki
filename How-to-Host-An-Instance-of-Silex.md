@@ -37,7 +37,7 @@ Prerequisite :
 
 ```
 $ npm install -g silex-website-builder
-$ npm run start:electron
+$ silex
 ```
 
 ### Docker
