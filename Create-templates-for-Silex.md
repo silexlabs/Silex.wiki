@@ -38,6 +38,6 @@ Create a folder `templates/` in your project (the one created from the instructi
 
 ```json
 {
-  "build:templates": "cp -r templates/* node_modules/silex-templates/",
+  "build": "cp -r templates/* node_modules/silex-templates/",
 ```
 
