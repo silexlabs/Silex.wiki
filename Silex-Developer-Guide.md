@@ -12,9 +12,15 @@ Related pages:
 
 ## Build locally
 
-After cloning the repo, run `npm install`, which load dependencies and trigger `npm run build`.
+See the page [[How to Host An Instance of Silex]] for that
 
-You may want to build the Javascript part with source map: `npm run build:js:debug`
+## Add Silex as an npm dependency to your project
+
+You will want to do that when you need to customize Silex a lot. If you want simple customizations, [simply install Silex and use the env vars](https://github.com/silexlabs/Silex/wiki/How-to-Host-An-Instance-of-Silex/_edit#environment-variables)
+
+Here is an [example of a more advanced customization (with the config object)](https://github.com/lexoyo/silex-for-hosting-company)
+
+Step by step guide: [[How To Add Silex To Your Node.js Project]]
 
 ## Create components
 
