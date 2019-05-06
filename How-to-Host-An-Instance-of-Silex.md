@@ -49,11 +49,18 @@ Developers you can clone this repository and start Silex, with nodejs. To do thi
 #### Recommended method: with npm
 
 Prerequisite :
-* Nodejs (**important**: see the [supported nodejs version here](https://github.com/silexlabs/Silex/blob/develop/.nvmrc) or use `nvm i` to install the required version with nvm
 
-```
+* Nodejs - **important**: see the [supported nodejs version here](https://github.com/silexlabs/Silex/blob/develop/.nvmrc), even if it might work with other versions, it is not tested
+
+```sh
 $ npm install -g silex-website-builder
 $ silex
+```
+
+You can provide config options with [these environment variables](#environment-variables) like this:
+
+```sh
+$ ENABLE_FTP=true ENABLE_SFTP=true SILEX_FORCE_HTTPS=false silex
 ```
 
 #### as an npm dependency in your project
