@@ -60,8 +60,13 @@ $ silex
 You can provide config options with [these environment variables](#environment-variables) like this:
 
 ```sh
-$ ENABLE_FTP=true ENABLE_SFTP=true SILEX_FORCE_HTTPS=false silex
+$ ENABLE_FTP=true ENABLE_SFTP=true silex
 ```
+
+Silex file explorer will then look like this:
+
+![Silex file explorer with only FTP and SFTP](https://user-images.githubusercontent.com/715377/57258943-893aa900-7023-11e9-94ee-ec0cb31287f4.png)
+
 
 #### as an npm dependency in your project
 
