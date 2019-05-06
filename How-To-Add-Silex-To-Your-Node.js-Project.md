@@ -54,6 +54,6 @@ Also you may want to add this to your `package.json` so that it starts when you 
 
 Now you can 
 
-* [Integrate it to your infrastructure or project](https://github.com/silexlabs/Silex/wiki/Silex-for-hosting-providers)
 * [Add custom templates](https://github.com/silexlabs/Silex/wiki/Create-templates-for-Silex) 
 * [Add custom components](https://github.com/silexlabs/Silex/wiki/Create-Silex-components).
+* [[Integrate Silex with your infrastructure]]
