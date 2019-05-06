@@ -24,6 +24,8 @@ The idea we have is to offer hosting to your Silex users and not offer the other
 
 We have considered wrapping the fs service to write to a mounted drive on the silex server, and @JbIPS is working on a secured service which writes with the user access rigths. SFTP seems the easier to integrate Silex without security issue - the host, port, encryption would be hard coded in this wrapper and the user would need to know their credentials of their ftp account.
 
+Please check the page [[Integrate Silex with your infrastructure]] for details on how to achieve that.
+
 ## Add custom components
 
 You can add/remove components to the "+" menu of Silex for your users to use. For example an agency may want specific integrations, forms which work with a CRM, animated components...
