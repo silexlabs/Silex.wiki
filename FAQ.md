@@ -1,6 +1,8 @@
 # Frequently Asked Questions
 Here are some frequently asked questions to help you along your way. Feel free to add to the FAQ here, or on social media.
 
+You might also be interested in [[Silex vocabulary]].
+
 ### Is Silex really free?
 
 We are passionate project contributors and designers who use Silex for personal and professional projects. Silex Labs uses Silex to teach web design to beginners. We work together as a community to develop our tool our way.
