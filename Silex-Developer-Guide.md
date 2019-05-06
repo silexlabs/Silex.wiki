@@ -7,7 +7,7 @@ Related pages:
 * [[How to Host An Instance of Silex]]
 * [[Create templates for Silex]]
 * [[Create Silex components]]
-* [[Silex for hosting providers]]
+* [[Integrate Silex with your infrastructure]]
 * [Silex source code repository, master and develop branches](https://github.com/silexlabs/Silex/blob/master/readme.md#about-the-git-repo)
 
 ## Build locally
@@ -29,6 +29,10 @@ Please refer to [[Create Silex components]]
 ## Create templates
 
 Please refer to [[Create templates for Silex]]
+
+## Integrate Silex with your infrastructure
+
+Please refer to [[Integrate Silex with your infrastructure]]
 
 ## Contribute code to the core
 
