@@ -18,7 +18,7 @@ See the page [[How to Host An Instance of Silex]] for that
 
 You will want to do that when you need to customize Silex a lot. If you want simple customizations, [simply install Silex and use the env vars](https://github.com/silexlabs/Silex/wiki/How-to-Host-An-Instance-of-Silex/_edit#environment-variables)
 
-Here is an [example of a more advanced customization (with the config object)](https://github.com/lexoyo/silex-for-hosting-company)
+Here is an [example of a more advanced customization (with the config object)](https://github.com/internet-de-france/silex-for-hosting-company)
 
 Step by step guide: [[How To Add Silex To Your Node.js Project]]
 
