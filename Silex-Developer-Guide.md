@@ -26,7 +26,7 @@ Please refer to [[Create templates for Silex]]
 
 ## Contribute code to the core
 
-Let's discuss it beforehand in an issue please, we will definitely help you.
+Let's discuss it beforehand in [the issues](https://github.com/silexlabs/Silex/issues) please, we will definitely help you get started.
 
 ### Other projects which need your help!
 
