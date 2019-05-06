@@ -38,7 +38,9 @@ silex.start(function() {
 $ node index.js
 ```
 
-You may want to add this to your `package.json` linke this:
+Test Silex at the address `http://localhost:6805/`.
+
+Also you may want to add this to your `package.json` so that it starts when you do `npm start`:
 
 ```json
   ...
