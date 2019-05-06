@@ -3,7 +3,7 @@
 Adding Silex to your nodejs project is useful if you plan to customize Silex. Here are the pages related to this one:
 
 * [Add custom templates](https://github.com/silexlabs/Silex/wiki/Create-templates-for-Silex) 
-* [Add custom components](https://github.com/silexlabs/Silex/wiki/Create-Silex-components).
+* [Add custom components](https://github.com/silexlabs/Silex/wiki/Create-Silex-components)
 * [[Integrate Silex with your infrastructure]]
 
 Here is [the code which is explained in this page](https://github.com/silexlabs/custom-silex)
