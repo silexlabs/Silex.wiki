@@ -1,3 +1,4 @@
+> Here is [the code which is explained in this page](https://github.com/silexlabs/custom-silex-infra)
 
 The idea behind integrating Silex with your infrastructure is to customize how files are store in Silex:
 
@@ -28,7 +29,7 @@ Related topics:
 
 Please read the following sections which explain what we mean here when talking of these terms
 
-* [services](https://github.com/silexlabs/Silex/wiki/Silex-vocabulary#cloud-services] 
+* [services](https://github.com/silexlabs/Silex/wiki/Silex-vocabulary#cloud-services)
 * [Publication](https://github.com/silexlabs/Silex/wiki/Silex-vocabulary#publication)
 * [Hosting provider](https://github.com/silexlabs/Silex/wiki/Silex-vocabulary#hosting-provider)
 
@@ -43,8 +44,6 @@ Here is why you may want to create a unifile service for your Silex instance
 * Allow the user to save/load/publish websites and assets to/from another service, such as google drive or S3 or your servers
 * Make it possible to add a custom hosting provider which publishes to your servers, see below
 
-
-Here is [the code which is explained in this section](https://github.com/silexlabs/custom-silex-infra)
 
 ### Create a project
 
@@ -193,4 +192,6 @@ Then double click on your service name:
 Login with any user login and the password "pass", and you will see your folder `/tmp/your-login-name`:
 
 ![Screenshot from 2019-05-06 18-17-26](https://user-images.githubusercontent.com/715377/57260904-411f8480-702b-11e9-806d-365ebe7ec0eb.png)
+
+## Add a custom hosting provider to Silex
 
