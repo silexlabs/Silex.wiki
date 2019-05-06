@@ -24,7 +24,11 @@ They are listed in the "+" menu, e.g. "interactive map" component
 
 ### Unifile service
 
-This term means a "storage" displayed in the file explorer, where you can save or load your websites or images, e.g. "Dropbox". Read more about [[Data Storage]].
+Also called "cloud service" in Silex, read more below.
+
+### Cloud services
+
+This term means a "storage" displayed in the file explorer, where you can save or load your websites or images, e.g. Github or FTP. Read more about [[Data Storage]].
 
 ### Hosting provider
 
