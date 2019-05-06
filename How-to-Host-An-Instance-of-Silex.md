@@ -1,8 +1,8 @@
 This page explain how to run Silex yourself, in these contexts:
 
 * on a server
-* on your local computer as a native app
-* on your local computer built from the sources
+* on your local computer as a native app (uses electron)
+* on your local computer built from the sources (multiple methods)
 * on your local computer as an npm dependency in your nodejs project
 * in a Docker container
 
