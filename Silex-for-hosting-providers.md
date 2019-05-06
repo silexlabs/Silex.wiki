@@ -41,27 +41,8 @@ You can add your own templates, for your users only. Please check [the page abou
 
 For light cusomization such as activate/deactivate Unifile service, you can use [the env vars](https://github.com/silexlabs/Silex/wiki/How-to-Host-An-Instance-of-Silex#environment-variables). 
 
-For more advanced customization such as adding custom hosting provider, the best way to go is to have a separate repository, with Silex as a npm dependency. This is described here:
+For more advanced customization see these docs
 
-package.json
-```
-...
-  "dependencies": {
-    "silex": "github:silexlabs/Silex#master",
-    "myunifileconnector": "github:you/yourunifileconnector#master"
-  }
-...
-```
-
-index.js file:
-
-```
-const SilexServer = require('./silex');
-const config = require('silex/EnvVarsConfig');
-const silex = new SilexServer(config);
-// add unifile connectors
-silex.ceRouter.addService(...)
-// add custom routes
-silex.app.get(...)
-```
-### Add
+* [[How to Host An Instance of Silex]]
+* [Add custom templates](https://github.com/silexlabs/Silex/wiki/Create-templates-for-Silex) 
+* [Add custom components](https://github.com/silexlabs/Silex/wiki/Create-Silex-components)
