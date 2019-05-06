@@ -32,5 +32,5 @@ This term means a "storage" displayed in the file explorer, where you can save o
 
 ### Hosting provider
 
-this means an "option" to publish your website, which is displayed in the list when you publish your website, e.g. "Github Pages"
+This means an "option" to publish your website, which is displayed in the list when you publish your website, e.g. "Github Pages". Read more about [[Silex for hosting providers]].
 
