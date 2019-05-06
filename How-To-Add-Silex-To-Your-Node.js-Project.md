@@ -6,6 +6,8 @@ Adding Silex to your nodejs project is useful if you plan to customize Silex:
 * [Add custom templates](https://github.com/silexlabs/Silex/wiki/Create-templates-for-Silex) 
 * [Add custom components](https://github.com/silexlabs/Silex/wiki/Create-Silex-components).
 
+Here is [the code which is explained in this page](https://github.com/silexlabs/custom-silex)
+
 ## Requirements
 
 Check the node version supported by Silex, it is in [the file `.nvmrc` here](https://github.com/silexlabs/Silex/blob/master/.nvmrc). It should support more recent nodejs version but it is not guaranteed.
