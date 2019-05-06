@@ -71,7 +71,7 @@ Create a folder named `components/` in your project. Put your component in this 
 
 ```json
 {
-  "build": "cp components/* `node_modules`/silex/src/prodotype/components/ && cd `node_modules`/silex/ && npm run build:components",
+  "build": "cp components/* node_modules/silex-website-builder/src/prodotype/components/ && cd node_modules/silex-website-builder/ && npm run build:components"
 ```
 
 ## How to contribute components
