@@ -22,15 +22,25 @@ This will simply bring you to this form and host Silex for free on your heroku a
 
 ![screenshot from 2018-09-05 12-44-39](https://user-images.githubusercontent.com/715377/45088540-90fb2400-b109-11e8-9f6e-7af5316e546d.png)
 
-For Heroku as for Gandi, you need to set environments variables, see the environment variables bellow.
+Concerning environments variables, see [the section bellow](#environment-variables).
+
+## Installation as an app on your local computer
 
 ## Installation on your local computer
+
+### Silex desktop version
+
+It works offline and [can be downloaded from the releases here](https://github.com/silexlabs/Silex/releases) or you can build it with `npm run build` and then start with `npm run start:electron` (requirement: install Silex locally as explained before)
+
+![Silex desktop version](https://user-images.githubusercontent.com/715377/36344714-bf264de2-141e-11e8-8c87-f698e96d91c9.png)
+
+#### Web version on your local computer
 
 This is for developers only, since our beloved designers can use the [online version](https://editor.silex.me/).
 
 Developers you can clone this repository and start Silex, with nodejs. To do this you can use just nodejs or npm, see instructions bellow.
 
-### Recommended: electron app with npm
+#### Recommended: with npm
 
 Prerequisite :
 * Nodejs (**important**: see the [supported nodejs version here](https://github.com/silexlabs/Silex/blob/develop/.nvmrc) or use `nvm i` to install the required version with nvm
@@ -40,7 +50,7 @@ $ npm install -g silex-website-builder
 $ silex
 ```
 
-### Docker
+#### Docker
 
 Prerequisite :
 * [docker](https://www.docker.com/)
@@ -56,7 +66,7 @@ Open http://localhost:6805/ and you are ready!
 
 The default env vars can be overriden using the `-e` option in docker run, see the section about env vars bellow
 
-### local installation on linux or macos or cloud9
+#### local installation on linux or macos or cloud9
 
 Prerequisite:
 
@@ -120,25 +130,18 @@ Start Silex:
 * Open your favorite browser on http://localhost:6805/ and ENJOY !!!
 * also take a look at the "available commands" section bellow
 
-### Silex desktop version
-
-It works offline and [can be downloaded from the releases here](https://github.com/silexlabs/Silex/releases) or you can build it with `npm run build` and then start with `npm run start:electron` (requirement: install Silex locally as explained before)
-
-![Silex desktop version](https://user-images.githubusercontent.com/715377/36344714-bf264de2-141e-11e8-8c87-f698e96d91c9.png)
-
-
-### Available commands
+## Available commands when silex is installed locally
 
 If you develop or debug Silex, these npm scripts can be used with npm (they are defined in the file [package.json](./package.json))
 
 * `$ npm start` will start the server
 * `$ npm run start:debug` will start the server in debug mode (no error catchall, enable local service to use local file system as a storage)
 * `$ npm run build` will build the client side code (html, css, js), ready for production
-* `$ npm run build:server` this only check that the server scripts are correct
-* `$ npm run watch:client` will watch the html, js and css source folders and rebuild when a file changes
+* `$ npm run build:server:debug` watch the `src/server` source folder and build the server nodejs app (from typescript source files)
+* `$ npm run build:client:debug` will watch the `src/client` source folder and build the client app (typescript)
 * `$ npm run start:electron` start the electron app / Silex desktop version
 
-### environment variables
+## environment variables
 
 Silex config can be overriden with env vars or before passing the config to Silex
 
@@ -174,7 +177,7 @@ Here are the env vars:
 > ```
 
 
-### enable https / SSL
+## enable https / SSL
 
 When you start Silex, it looks for the environment variables `SILEX_SSL_PRIVATE_KEY` and `SILEX_SSL_CERTIFICATE`. If they are present, it enables SSL.
 
