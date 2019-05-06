@@ -16,6 +16,8 @@ Silex components are elements you can add to a website through the "+" menu. The
 
 ## Add components to your own instance
 
+Here is [the code which is explained in this section](https://github.com/silexlabs/custom-silex-components)
+
 ### Create a project
 
 You can add components to your instance for your users. Start by creating a new nodejs project as explained in the page [[How To Add Silex To Your Node.js Project]]. In short, Silex is included in your project as an npm dependency. 
