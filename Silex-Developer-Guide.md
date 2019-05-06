@@ -8,16 +8,7 @@ Related pages:
 * [[Create templates for Silex]]
 * [[Create Silex components]]
 * [[Silex for hosting providers]]
-
-## Working with git
-
-[Silex source code repository](https://github.com/silexlabs/Silex/) is organized with 2 git branches:
-
-* `master` is the stable version, you can see it in action here: [editor.silex.me](https://editor.silex.me)
-
-* `develop` is the "preprod" or "staging" version, it is deployed on [preprod.silex.me](https://preprod.silex.me) for anyone to test (this is a good contribution, thx in advance, open an issue for each bug)
-
-During your development, you may need to rebase your work on the latest version of Silex develop branch. To do so you can git stash your changes or commit the work in progress, and then use `git pull --rebase upstream develop` to get the latest changes of Silex repo. The rerun `npm install`
+* [Silex source code repository, master and develop branches](https://github.com/silexlabs/Silex/blob/master/readme.md#about-the-git-repo)
 
 ## Build locally
 
