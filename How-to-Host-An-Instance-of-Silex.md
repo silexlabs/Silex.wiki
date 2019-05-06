@@ -32,23 +32,21 @@ This will simply bring you to this form and host Silex for free on your heroku a
 
 Concerning environments variables, see [the section bellow](#environment-variables).
 
-## Installation as an app on your local computer
-
 ## Installation on your local computer
 
-### Silex desktop version
+### As a native app, Silex desktop version
 
 It works offline and [can be downloaded from the releases here](https://github.com/silexlabs/Silex/releases) or you can build it with `npm run build` and then start with `npm run start:electron` (requirement: install Silex locally as explained before)
 
 ![Silex desktop version](https://user-images.githubusercontent.com/715377/36344714-bf264de2-141e-11e8-8c87-f698e96d91c9.png)
 
-#### Web version on your local computer
+### As a web app, Silex web version
 
-This is for developers only, since our beloved designers can use the [online version](https://editor.silex.me/).
+This is for developers mostly, since our beloved designers can use the [online version](https://editor.silex.me/).
 
 Developers you can clone this repository and start Silex, with nodejs. To do this you can use just nodejs or npm, see instructions bellow.
 
-#### Recommended: with npm
+#### Recommended method: with npm
 
 Prerequisite :
 * Nodejs (**important**: see the [supported nodejs version here](https://github.com/silexlabs/Silex/blob/develop/.nvmrc) or use `nvm i` to install the required version with nvm
