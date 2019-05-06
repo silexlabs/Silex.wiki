@@ -58,6 +58,7 @@ Related pages:
 * [[Create templates for Silex]]
 * [[Create Silex components]]
 * [[Silex for hosting providers]]
+* [Silex source code repository, master and develop branches](https://github.com/silexlabs/Silex/blob/master/readme.md#about-the-git-repo)
 
 This is a great chance to give back to the open source community, develop skills, and gain credibility as a Silex pro, which is great for building client relationships and beefing up your portfolio. After several contributions, you will be added to the Silex [contributors](https://github.com/silexlabs/Silex/blob/master/docs/contributors.md) page.
 
