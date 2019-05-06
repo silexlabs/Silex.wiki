@@ -12,7 +12,7 @@ After reading this page you can then read ["Silex for hosting providers"](https:
 
 Feel free to [ask any question in the issues here](https://github.com/silexlabs/Silex/issues/)
 
-## Host an instance of Silex
+## Host an instance of Silex on a web server
 
 If you plan to host Silex for your clients, your users or the community, this section is for you.
 
@@ -20,7 +20,7 @@ If you feel like helping and host an instance of Silex as an alternative to the 
 
 You will need a nodejs server, which you can setup yourself or host at [Gandi](https://www.gandi.net/) or [IndieHosters](https://indiehosters.net/shop/product/silex-23) for example.
 
-Download the zip file on github or clone this repository, and then follow the same steps as the developers when they install silex locally on linux - starting at npm install. See instructions bellow.
+You will need to follow the same steps as the developers when they install silex locally on linux. See [detailed instructions bellow](#as-a-web-app-silex-web-version).
 
 For the lazy ones, there is the [Heroku One-Click Deploy](https://heroku.com/deploy?template=https://github.com/silexlabs/Silex/tree/master): 
 
