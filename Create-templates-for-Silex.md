@@ -16,20 +16,28 @@ What makes a good creative commons template ready to add to Silex templates:
 
 ## Add templates to your own instance
 
-You can add templates on your instance only and for your users only. There is a page about [[How To Add Silex To Your Node.js Project]]. 
+You can add templates on your instance only and for your users only. For that, follow the instructions of the page [[How To Add Silex To Your Node.js Project]].
 
-In short, Silex is included in your project as an npm dependency. 
+Then you add templates in Silex templates folder and that is all. 
 
-Then you add templates in Silex templates folder and that is all. For that, look at the templates of [the official repository of templates](https://github.com/silexlabs/silex-templates). They all have 1 folder per template with these files in it: `editable.html`, `index.html`, `screenshot.png`, `README.md` and all the files which are generated when publishing the template with Silex.
+### Create the templates
 
-You may want to do that automatically, by adding to your `package.json`
+Look at the templates of [the official repository of templates](https://github.com/silexlabs/silex-templates). They all have 1 folder per template with these files in it: `editable.html`, `index.html`, `screenshot.png`, `README.md` and all the files which are generated when publishing the template with Silex.
+
+In your project (the one created from the instructions of [[How To Add Silex To Your Node.js Project]]), add the created templates to the folder `node_modules/silex-templates/`. 
+
+Start Silex as explained in the page [[How To Add Silex To Your Node.js Project]], open `http://localhost:6805/` and you should see your templates on the Dashboard.
+
+![customize silex add template](https://user-images.githubusercontent.com/715377/53307106-96386080-385a-11e9-9c82-75b1bdd6ac1e.gif)
+
+### Make things right
+
+Now that it works, you need to cleanup all this. You are not supposed to write in the `node_modules` folder. If you do, when you update Silex, you will loose all your changes.
+
+Create a folder `templates/` in your project (the one created from the instructions of [[How To Add Silex To Your Node.js Project]]). Put your templates in this folder. Add this to your `package.json`:
 
 ```json
 {
-  ...
-  "build:templates": "cp -r templates/* `node_modules`/silex-templates/",
-  ...
+  "build:templates": "cp -r templates/* node_modules/silex-templates/",
 ```
-
-![customize silex add template](https://user-images.githubusercontent.com/715377/53307106-96386080-385a-11e9-9c82-75b1bdd6ac1e.gif)
 
