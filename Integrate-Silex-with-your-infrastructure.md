@@ -92,7 +92,9 @@ class CustomService extends FsConnector {
       // store the user
       session.user = loginInfos.user;
       // create the user's directory if it does not exist already
-      return this.mkdir(session, '').catch((e) => session)
+      return this.mkdir(session, '')
+      .then(() => this.mkdir(session, 'Website'))
+      .catch((e) => session);
     }
     // logout if pass is not correct
     session.user = null;
@@ -176,7 +178,6 @@ silex.app.use('/login-form.html', (req, res) => res.sendFile(__dirname + '/login
 silex.start(function() {
   console.log('server started');
 });
-
 ```
 
 ### Test your service
@@ -193,5 +194,99 @@ Login with any user login and the password "pass", and you will see your folder 
 
 ![Screenshot from 2019-05-06 18-17-26](https://user-images.githubusercontent.com/715377/57260904-411f8480-702b-11e9-806d-365ebe7ec0eb.png)
 
+Also note that if your user is authenticated before it arrives in Silex, the file manager will detect that there is only 1 service and will open it automatically, so that your user will not even see the name of your custom service.
+
 ## Add a custom hosting provider to Silex
 
+Now that we have a custom service we can add a custom hosting provider. A hosting provider is what controls this dialog in Silex: 
+
+![Screenshot from 2019-05-06 18-27-28](https://user-images.githubusercontent.com/715377/57261240-a758d700-702c-11e9-8369-7d8fc5855164.png)
+
+Our hosting provider will publish in our user's special folder `/tmp/` + user name, and inside it, in a folder `Website`. This is arbitrary and only an example.
+
+### Create a hosting provider
+
+Create a file at the root of your project named `custom-hosting-provider.js` with this content:
+
+```js
+module.exports = function(unifile) {
+  this.unifile = unifile;
+};
+
+module.exports.prototype.getOptions = function(session) {
+  const infos = this.unifile.getInfos(session, 'custom-service');
+  return {
+    name: 'custom-hosting-provider',
+    displayName: 'Custom hosting provider based on custom-service',
+    isLoggedIn: infos.isLoggedIn,
+    username: infos.username,
+    authorizeUrl: '/ce/custom-service/authorize',
+    dashboardUrl: 'https://www.custom-provider.com/projects',
+    pleaseCreateAVhost: 'create a new project in our service.',
+    vhostsUrl: '/hosting/custom-hosting-provider/vhost', // route created by silex automatically
+    buyDomainUrl: 'https://www.custom-provider.com/domains',
+    skipVhostSelection: true,
+    skipFolderSelection: true,
+    afterPublishMessage: 'Thx for using our service.<br><br>',
+  };
+};
+
+const WEBSITE_FOLDER_NAME = 'Website';
+module.exports.prototype.getVhosts = async function(session) {
+  return [{
+    name: WEBSITE_FOLDER_NAME,
+    // domainUrl: `/hosting/custom-provider/vhost/get`,
+    skipDomainSelection: true,
+    publicationPath: {
+      //absPath: `/ce/github/get/${ WEBSITE_FOLDER_NAME }/gh-pages`,
+      name: WEBSITE_FOLDER_NAME,
+      folder: WEBSITE_FOLDER_NAME,
+      path: `${ WEBSITE_FOLDER_NAME }/`,
+      service: 'custom-service',
+      url: `/ce/custom-service/get/Website/`
+    }
+  }];
+};
+module.exports.prototype.finalizePublication = (from, to, session, onStatus) => Promise.resolve();
+module.exports.prototype.getDefaultPageFileName = () => 'index.html';
+
+```
+
+### Declare your custom hosting provider to Silex
+
+Modify your `index.js` file to look like this:
+
+```js
+'use strict';
+
+const { SilexServer, Config } = require('silex-website-builder');
+const CustomProvider = require('./custom-hosting-provider');
+
+// create a default config
+const config = new Config();
+
+// provide only our custom hosting to user when they want to publish
+config.publisherOptions.skipHostingSelection = true;
+config.publisherOptions.enableHostingUnifile = false;
+
+// disable other services, show only our custom service
+config.ceOptions.enableSftp = false;
+
+// create the Silex server
+const silex = new SilexServer(config);
+
+// add our custom service
+const CustomService = require('./custom-service');
+silex.unifile.use(new CustomService());
+
+// add our custom hosting provider
+silex.publishRouter.addHostingProvider(new CustomProvider(silex.unifile))
+
+// define a form to get the user login and password
+silex.app.use('/login-form.html', (req, res) => res.sendFile(__dirname + '/login-form.html'));
+
+// start Silex
+silex.start(function() {
+  console.log('server started');
+});
+```
