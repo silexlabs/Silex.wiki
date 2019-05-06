@@ -56,6 +56,10 @@ $ npm install -g silex-website-builder
 $ silex
 ```
 
+#### as an npm dependency in your project
+
+
+
 #### Docker
 
 Prerequisite :
@@ -151,9 +155,9 @@ If you develop or debug Silex, these npm scripts can be used with npm (they are 
 
 Silex config can be overriden with env vars or before passing the config to Silex
 
-* [the default config](https://github.com/silexlabs/Silex/blob/develop/dist/server/DefaultConfig.js)
-* [Example of customization with the config object](https://github.com/lexoyo/silex-for-hosting-company)
-* |All the env vars in this definition file for heroku 1 click deploy](https://github.com/silexlabs/Silex/blob/develop/app.json)
+* Here is [the default config](https://github.com/silexlabs/Silex/blob/develop/dist/server/DefaultConfig.js)
+* For more advanced customizations, see [[Silex Developer Guide]]
+* [All the env vars in this definition file for heroku 1 click deploy](https://github.com/silexlabs/Silex/blob/develop/app.json)
 
 Here are the env vars:
 
