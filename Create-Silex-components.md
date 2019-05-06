@@ -67,12 +67,20 @@ Now run `npm start` in your project (created from [[How To Add Silex To Your Nod
 
 Now that it works, you need to cleanup all this. You are not supposed to write in the node_modules folder. If you do, when you update Silex, you will loose all your changes.
 
-Create a folder named `components/` in your project. Put your component in this folder. Add this to your package.json:
+Create a folder named `components/` in your project. Move your component's 2 files to this folder. Add this to your package.json:
 
 ```json
 {
   "build": "cp components/* node_modules/silex-website-builder/src/prodotype/components/ && cd node_modules/silex-website-builder/ && npm run build:components"
 ```
+
+Now you can do 
+```sh
+$ npm run build
+$ npm start
+```
+
+To build and add your component(s) to your Silex instance. Just open `http://localhost:6805/` to test it/them.
 
 ## How to contribute components
 
