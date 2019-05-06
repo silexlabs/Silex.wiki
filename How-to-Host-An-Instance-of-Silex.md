@@ -58,7 +58,7 @@ $ silex
 
 #### as an npm dependency in your project
 
-See [[Silex Developer Guide]] for this subject
+See the page [[How To Add Silex To Your Node.js Project]] for this subject
 
 #### Docker
 
