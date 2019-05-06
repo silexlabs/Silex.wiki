@@ -252,6 +252,8 @@ module.exports.prototype.getDefaultPageFileName = () => 'index.html';
 
 ```
 
+> help wanted: more details about the code here. Ask questions in the issues and create content here
+
 ### Declare your custom hosting provider to Silex
 
 Modify your `index.js` file to look like this:
@@ -290,3 +292,10 @@ silex.start(function() {
   console.log('server started');
 });
 ```
+> help wanted: more details about the code here. Ask questions in the issues and create content here
+
+### Test your hosting provider
+
+Type `npm start` and open `http://localhost:6805/`, then select a template, save it and click "publish" from the ☁ menu. You will see that **Silex asks nothing to the user**, it just publishes to the user's folder.
+
+![Screenshot from 2019-05-06 18-53-51](https://user-images.githubusercontent.com/715377/57262108-521ec480-7030-11e9-9d4d-5bde68c2ab13.png)
