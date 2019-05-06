@@ -23,7 +23,7 @@ $ npm install -S silex-website-builder
 Create a file and name it `index.js` 
 
 ```nodejs
-import { SilexServer, Config } from 'silex-website-builder';
+const { SilexServer, Config } = require('silex-website-builder');
 
 const config = new Config();
 const silex = new SilexServer(config);
