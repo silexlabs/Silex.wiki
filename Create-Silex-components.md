@@ -14,6 +14,12 @@ Silex components are elements you can add to a website through the "+" menu. The
 * The UI is generated, you just need to describe the parameters
 * It is like a widget (simple HTML code you put in an HTML box) but your users can not view the code, and can edit parameters in a UI
 
+## Add components to your own instance
+
+You can add components to your instance for your users. There is a page about [[How To Add Silex To Your Node.js Project]].
+
+In short, Silex is included in your project as an npm dependency. You add components in Silex folder and rebuild components.
+
 ## How to contribute components
 
 The components files live in src/prodotype/components/. Each component is made of an HTML template (.ejs file) and a description file in a markdown file (.md). 
@@ -22,11 +28,6 @@ Components files are compiled with the command  `npm run build:prodotype`
 
 If you add components - thank you! Please make a pull request and after it is merged update the documentation wiki.
 
-## Add components to your own instance
-
-You can also add components on your instance only and for your users only. There is [an example of this in this repo](https://github.com/internet-de-france/silex-for-hosting-company).
-
-In short, Silex is included in your project as an npm dependency. You add components in Silex folder and rebuild components.
 
 ## How to create components
 
