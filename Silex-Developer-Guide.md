@@ -2,13 +2,11 @@
 
 Related pages:
 
-* [About Silex (readme)](https://github.com/silexlabs/Silex#about-silex-live-web-creation)
-* [[Contribute]]
 * [[How to Host An Instance of Silex]]
 * [[Create templates for Silex]]
 * [[Create Silex components]]
 * [[Integrate Silex with your infrastructure]]
-* [Silex source code repository, master and develop branches](https://github.com/silexlabs/Silex/blob/master/readme.md#about-the-git-repo)
+* [Silex source code explained](https://github.com/silexlabs/Silex/blob/master/readme.md#about-the-git-repo)
 
 ## Build locally
 
