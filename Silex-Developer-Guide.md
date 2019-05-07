@@ -6,7 +6,6 @@ Related pages:
 * [[Create templates for Silex]]
 * [[Create Silex components]]
 * [[Integrate Silex with your infrastructure]]
-* [Silex source code explained](https://github.com/silexlabs/Silex/blob/master/readme.md#about-the-git-repo)
 
 ## Build locally
 
