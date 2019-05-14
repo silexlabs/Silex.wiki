@@ -97,10 +97,10 @@ Prerequisite:
 * [python](https://www.python.org/downloads/) (version >= V2.7)
 * [java](https://www.java.com/en/download/index.jsp) (version >= 7)
 
-Clone this repository, and do not forget the sub modules (cloud-explorer and unifile)
+Clone this repository
 
 ```
-$ git clone --depth 10 https://github.com/silexlabs/Silex.git
+$ git clone https://github.com/silexlabs/Silex.git
 ```
 
 Install all needed modules and build the assets
@@ -134,10 +134,10 @@ And finally, take a look at the "available commands" section bellow
 
 Prerequisite:
 
-* [node.js](http://nodejs.org/) installed
+* [node.js](http://nodejs.org/) installed, see the supported versions in the file `.nvmrc`
 * Git Client installed (e.g. [windows github client](http://windows.github.com/))
 * [NPM installed](https://npmjs.org/)
-* [python](https://www.python.org/downloads/)
+* [python 2.7](https://www.python.org/downloads/)
 
 Installation of Silex:
 
@@ -150,7 +150,7 @@ Start Silex:
 
 * Launch Silex from a command prompt (Silex's Directory): `npm start`
 * Open your favorite browser on http://localhost:6805/ and ENJOY !!!
-* also take a look at the "available commands" section bellow
+* Also take a look at the "available commands" section bellow
 
 ## Available commands when silex is installed locally
 
@@ -158,10 +158,10 @@ If you develop or debug Silex, these npm scripts can be used with npm (they are 
 
 * `$ npm start` will start the server
 * `$ npm run start:debug` will start the server in debug mode (no error catchall, enable local service to use local file system as a storage)
+* `$ npm run start:electron` start the electron app / Silex desktop version
 * `$ npm run build` will build the client side code (html, css, js), ready for production
 * `$ npm run build:server:debug` watch the `src/server` source folder and build the server nodejs app (from typescript source files)
 * `$ npm run build:client:debug` will watch the `src/client` source folder and build the client app (typescript)
-* `$ npm run start:electron` start the electron app / Silex desktop version
 
 ## environment variables
 
