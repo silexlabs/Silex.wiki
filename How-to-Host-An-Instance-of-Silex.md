@@ -130,7 +130,7 @@ And finally, take a look at the "available commands" section bellow
 
 ### local installation on Windows
 
-> instructions provided by Régis RIGAUD:)
+> For windows you may need to use PowerShell instead of the default dos command line, and probably run as administrator
 
 Prerequisite:
 
@@ -138,6 +138,7 @@ Prerequisite:
 * Git Client installed (e.g. [windows github client](http://windows.github.com/))
 * [NPM installed](https://npmjs.org/)
 * [python 2.7](https://www.python.org/downloads/)
+* If you get an error such as `MSBUILD : error MSB4132: The tools version "2.0" is unrecognized.` please try to install [MS build tools](https://www.microsoft.com/en-us/download/details.aspx?id=40760) with this command: `npm install --global --production windows-build-tools`
 
 Installation of Silex:
 
