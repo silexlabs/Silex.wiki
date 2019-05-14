@@ -51,6 +51,9 @@ Developers you can clone this repository and start Silex, with nodejs. To do thi
 Prerequisite :
 
 * Nodejs - **important**: see the [supported nodejs version here](https://github.com/silexlabs/Silex/blob/develop/.nvmrc), even if it might work with other versions, it is not tested
+* Python 2.7 installed and in the path
+* With windows 10 you need to use PowerShell instead of the default dos command line, and probably run as administrator
+* With windows you need to install [MS build tools](https://www.microsoft.com/en-us/download/details.aspx?id=40760) with this command: `npm install --global --production windows-build-tools`
 
 ```sh
 $ npm install -g silex-website-builder
