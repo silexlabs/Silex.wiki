@@ -77,8 +77,16 @@ See the page [[How To Add Silex To Your Node.js Project]] for this subject
 
 #### Docker
 
+If you need to run Silex from source code on Windows, the best way to go is to use Docker. A `Dockerfile` is already in the sources so it is easy to do. If you plan to add components or templates to Silex, or customize it in any way, then the best way is to add it as a dependency, not run it from source code, see [[How To Add Silex To Your Node.js Project]].
+
 Prerequisite :
 * [docker](https://www.docker.com/)
+
+Clone the project to your local computer
+```
+$ git clone git@github.com:silexlabs/Silex.git
+$ cd Silex
+```
 
 Build the docker image for Silex
 
@@ -89,7 +97,11 @@ $ docker run -p 6805:6805 -t silex-image
 
 Open http://localhost:6805/ and you are ready!
 
-The default env vars can be overriden using the `-e` option in docker run, see the section about env vars bellow
+The default env vars can be overriden using the `-e` option in docker run, see the [section about env vars](#environment-variables)
+
+```
+$ docker run -p 6805:6805 -t silex-image -e ENABLE_FTP=true -e ENABLE_SFTP=true
+```
 
 #### local installation on linux or macos or cloud9
 
