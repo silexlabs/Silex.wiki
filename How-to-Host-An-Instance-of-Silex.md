@@ -75,6 +75,44 @@ Silex file explorer will then look like this:
 
 See the page [[How To Add Silex To Your Node.js Project]] for this subject
 
+#### with IIS as reverse proxy (Windows only)
+
+You may want to make your local Silex instance available for your clients. On your Windows machine you can achieve this by using IIS as a reverse proxy. Just make sure the following prerequisites are met:
+
+* See [Recommended method with npm](#recommended-method-with-npm)
+* IIS with [HttpPlattformHandler](https://www.iis.net/downloads/microsoft/httpplatformhandler) module is installed
+* You have admin rights
+
+What's next?
+* follow the instructions on [[How To Add Silex To Your Node.js Project]] to install Silex. Make sure you also create the _index.js_ file.
+* [Add a Website](https://docs.microsoft.com/de-de/iis/get-started/getting-started-with-iis/create-a-web-site) by using the IIS manager.
+* You may now have a _web.config_ file in your Silex root directory. If not, create one with the following content:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <system.webServer>
+        <handlers>
+            <add name="httpPlatformHandler" path="*" verb="*" modules="httpPlatformHandler" resourceType="Unspecified" requireAccess="Script" />
+        </handlers>
+        <!-- If your pathes contain spaces, you can wrap them in &quot; -->
+        <httpPlatform startupTimeLimit="10" processPath="path\to\note\node.exe" arguments="&quot;path\to\silex\index.js&quot;" stdoutLogEnabled="false">
+            <environmentVariables>
+                <!-- You may not need to add your server url here if you edit proxy settings in IIS -->
+                <environmentVariable name="SERVER_URL" value="your.domain.com" />
+                <!-- The port is choosen by the handler. Setting it to %HTTP_PLATFOTM_PORT% is required! -->
+                <environmentVariable name="PORT" value="%HTTP_PLATFORM_PORT%" />
+            </environmentVariables>           
+        </httpPlatform>	
+    </system.webServer>
+</configuration>
+```
+
+* make sure the IIS User (probably _IUSR_) has at least read rights to the Silex folder and its content.
+* You can now start your website via IIS Manager
+
+You can add additional [variables](#environment-variables) within _enviornmentVariables_.
+
 #### Docker
 
 If you need to run Silex from source code on Windows, the best way to go is to use Docker. A `Dockerfile` is already in the sources so it is easy to do. If you plan to add components or templates to Silex, or customize it in any way, then the best way is to add it as a dependency, not run it from source code, see [[How To Add Silex To Your Node.js Project]].
@@ -201,6 +239,7 @@ Here are the env vars:
 * `GITHUB_CLIENT_ID` and `GITHUB_CLIENT_SECRET`: optional, to activate github service, you need to create a github app to get these info ([create a github app](https://github.com/settings/applications/new) to get those)
 * `DROPBOX_CLIENT_ID` and `DROPBOX_CLIENT_SECRET`: optional, this will activate Dropbox service, you need to create a Dropbox app on developers.dropbox.com
 * `ENABLE_FTP`, `ENABLE_SFTP`, `ENABLE_WEBDAV`, `ENABLE_FS`: optional, used to activate the corresponding services
+* `FS_ROOT`: optional, sets the path to filesystem if `ENABLE_FS` is `true`. The default value is the home dir of the user who started the server
 * `SILEX_ELECTRON`: this is set by Silex electron app, in order to activate the `fs` service and access your file system from within Silex
 * `SKIP_HOSTING_SELECTION`: [Optional] Skip the hosting selection dialog. This is a publication setting. Set this value to true if you want the user to be forced to publish in the first hosting provider you enable. This is useful when you provide hosting to your users.
 * `ENABLE_HOSTING_GH_PAGES`: [Optional] Enable Github Pages hosting provider. This is a publication setting. Set this value to true if you want your users to be able to publish to <a href='https://pages.github.com/'>Github Pages</a>.
