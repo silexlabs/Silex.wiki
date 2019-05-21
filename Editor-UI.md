@@ -514,6 +514,27 @@ When you select an element, you can set which page is visible from [properties](
 [Back to Top](#table-of-contents) 
 <hr></hr>
 
+#### Elements visibility
+
+In Silex, all elements have a `Visible on` property. This is useful for exaple to have a footer and a header which are on all pages (sections with `Visible on` set to `all pages`) but other elements visible only on some pages, e.g. the contact form only on the contact page (component with `Visible on` set to `Contact`)
+
+![Screenshot from 2019-05-21 11-09-20](https://user-images.githubusercontent.com/715377/58112340-ec4a4500-7bb8-11e9-9656-2e867d9f4671.png)
+
+#### Links to pages
+
+All pages need to have links which lead to them so that users can visit the page. In Silex you need to create these links. 
+
+1- On any element you can define a link from the properties menu
+![Screenshot from 2019-05-21 11-11-48](https://user-images.githubusercontent.com/715377/58112482-40552980-7bb9-11e9-9826-103f191189d7.png)
+
+2- In the text editor you can add a link on the selected text
+![Screenshot from 2019-05-21 11-13-23](https://user-images.githubusercontent.com/715377/58112605-785c6c80-7bb9-11e9-87d3-9dd70350f05e.png)
+![Screenshot from 2019-05-21 11-13-01](https://user-images.githubusercontent.com/715377/58112606-78f50300-7bb9-11e9-9138-5760b230238b.png)
+
+3- If you have several page, you probably have a hamburger menu component in the mobile version. You need to add links to the menu to of all your pages
+![Screenshot from 2019-05-21 11-20-40](https://user-images.githubusercontent.com/715377/58113136-82cb3600-7bba-11e9-84a6-6dc016956d92.png)
+
+
 
 ## <h2 id="properties">8 Properties</h2>
 
