@@ -11,7 +11,7 @@ The Silex editor is where you build and edit your website. Here we'll go through
 [5 Components](#components)  
 [6 Text, fonts and styles](#text-editor)  
 [7 Main Menu](#main-menu)  
-[8 Pages](#pages)  
+[8 Pages and links](#pages)  
 [9 Properties](#properties)  
 [10 Settings](#settings)  
 [11 Stage](#stage)   
@@ -492,7 +492,7 @@ The main menu gives you access to all of the major elements and tools included w
 [Back to Top](#table-of-contents)
 <hr></hr>
 
-## <h2 id="pages">7 Pages</h2>
+## <h2 id="pages">7 Pages and links</h2>
 
 ![Page panel opened](https://cloud.githubusercontent.com/assets/715377/21454592/047f018c-c91a-11e6-92ca-d36f25896003.png)
 
