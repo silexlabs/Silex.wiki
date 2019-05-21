@@ -55,3 +55,11 @@ If you're interested in contributing your time to make Silex a more robust produ
 You need to [publish your website and make it available online as described here](https://github.com/silexlabs/Silex/wiki/Publishing-and-Releasing-Your-Website/)
 
 Silex HTML "editable" files contain all your pages and the elements and components
+
+###
+
+> When I add a new page it clones the existing one so each change I make on one page persist in the other. How can I design a new page with a different style?
+
+The idea is to use the `Visible on` property of elements to control which is on every page and which is only on 1 or some pages.
+
+There is documentation about this here: [Silex UI, "pages and links" section](https://github.com/silexlabs/Silex/wiki/Editor-UI#pages)
