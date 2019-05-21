@@ -56,7 +56,7 @@ You need to [publish your website and make it available online as described here
 
 Silex HTML "editable" files contain all your pages and the elements and components
 
-###
+### Elements visible on multiple pages
 
 > When I add a new page it clones the existing one so each change I make on one page persist in the other. How can I design a new page with a different style?
 
