@@ -69,3 +69,7 @@ There is documentation about this here: [Silex UI, "pages and links" section](ht
 > I don't like the color picker for text color and background color
 
 it is up to your operating system and browser, e.g. on firefox linux I have ![Color picker firefox linux](https://user-images.githubusercontent.com/715377/58181208-f92a6f80-7c70-11e9-94f2-fcd041fbef46.png)
+
+On windows 10 apparently it is not as good:
+
+![color picker win 10](![pasted image 0](https://user-images.githubusercontent.com/715377/58182018-786c7300-7c72-11e9-9a39-9d31a1854d45.png))
