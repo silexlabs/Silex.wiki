@@ -72,4 +72,4 @@ it is up to your operating system and browser, e.g. on firefox linux I have ![Co
 
 On windows 10 apparently it is not as good:
 
-![color picker win 10](![pasted image 0](https://user-images.githubusercontent.com/715377/58182018-786c7300-7c72-11e9-9a39-9d31a1854d45.png))
+![color picker win 10](https://user-images.githubusercontent.com/715377/58182018-786c7300-7c72-11e9-9a39-9d31a1854d45.png)
