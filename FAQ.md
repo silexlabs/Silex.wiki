@@ -63,3 +63,9 @@ Silex HTML "editable" files contain all your pages and the elements and componen
 The idea is to use the `Visible on` property of elements to control which is on every page and which is only on 1 or some pages.
 
 There is documentation about this here: [Silex UI, "pages and links" section](https://github.com/silexlabs/Silex/wiki/Editor-UI#pages)
+
+### About the color picker
+
+> I don't like the color picker for text color and background color
+
+it is up to your operating system and browser, e.g. on firefox linux I have ![Color picker firefox linux](https://user-images.githubusercontent.com/715377/58181208-f92a6f80-7c70-11e9-94f2-fcd041fbef46.png)
