@@ -781,6 +781,9 @@ Open the CSS editor and add this code anywhere
         top: auto;
         left: auto;
     }
+    div.column-section>.silex-element-content {
+        display: none;
+    }
     div.column-section>.editable-style {
         flex: 1 1 auto;
         position: relative;
