@@ -1,5 +1,7 @@
 > This document is a work in progress, we need your help, ask questions in the issues and add info here please
 
+Here you will find useful documentation and links for customizing and extending Silex. It is the reference for those who host their own instance of Silex, integrated or not in their infrastructure. Interesting for web agencies or hosting companies or people willing to provide Silex to their community.  
+
 Related pages:
 
 * [[How to Host An Instance of Silex]]
