@@ -27,6 +27,7 @@ Context menu
 * Open Dashboard: **Alt N**
 * Open website: **Ctrl O**
 * Save website: **Ctrl S**
+* Save website as: **⇧ Ctrl S**
 * Publish: **Alt P**
 * Add Text: **Alt T**
 * Add Image: **Alt I**
@@ -39,3 +40,8 @@ Context menu
 
 Pages
 * Add a page: Alt P
+
+Text editor shortcuts:
+* Edit text: **Enter**
+* Exit text edit mode: **Escape**
+* Edit link of selection: **Ctrl K**
