@@ -27,6 +27,7 @@ If you don't want to ask a question on GitHub, you can ask on [Twitter](https://
 ### Will you sell my personal information or the information of my site visitors? 
 
 Never!
+We don't have your data anyway, it is stored in your account and served by your hosting company or server. The websites created with silex do not send or receive any data from us.
 
 ### Why is Silex so crude compared to other web page/site building tools? ﻿
 
@@ -73,3 +74,5 @@ it is up to your operating system and browser, e.g. on firefox linux I have ![Co
 On windows 10 apparently it is not as good:
 
 ![color picker win 10](https://user-images.githubusercontent.com/715377/58182018-786c7300-7c72-11e9-9a39-9d31a1854d45.png)
+
+But @ceubri found a way to change it: https://github.com/silexlabs/Silex/issues/950
