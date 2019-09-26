@@ -76,3 +76,8 @@ On windows 10 apparently it is not as good:
 ![color picker win 10](https://user-images.githubusercontent.com/715377/58182018-786c7300-7c72-11e9-9a39-9d31a1854d45.png)
 
 But @ceubri found a way to change it: https://github.com/silexlabs/Silex/issues/950
+
+### Why do I get the error "Could not open this website for edition as it is a published Silex website"
+
+This is an error which ocures when you try to open a published website for edition. After [publishing a website](https://github.com/silexlabs/Silex/wiki/Publishing-and-Releasing-Your-Website/) Silex can not edit the generated files, only the original file created with Silex.
+
