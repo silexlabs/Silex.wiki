@@ -1,8 +1,12 @@
+> If you read this because you have had an error saying "You need to specify which website I am supposed to open", you will need to read the "about" section below and probably contact the administrator of the platform which lead you to Silex editor
+
 ## About the Single Site Mode
 
 The **single site mode** is a way to make Silex behave like an editor for one website only. It is the way to go if your application manages the websites and you your app to open Silex to edit just the website the user is considering to edit.
 
-This means:
+Silex will look for the parameters `path` and `service` in the URL and then open the corresponding website.
+
+This also means that Silex will:
 
 * skip the Dashboard and open a website directly
 * prevent the user from opening another site (hide the open menu and disable the shortcut)
