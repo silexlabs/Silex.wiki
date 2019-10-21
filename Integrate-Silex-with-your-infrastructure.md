@@ -14,6 +14,7 @@ This page describes how to take control over
 * Where the publication process ends up publishing, e.g. github page, your servers under the user name...
 
 There is also a way to use [Silex as an editor for one website only](Single-site-mode), which means:
+
 * skipping the Dashboard and opening a website directly
 * prevent the user from openning another site (hide the open menu and disable the shortcut)
 * prevent the user from "saving as"
