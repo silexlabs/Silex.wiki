@@ -15,8 +15,8 @@ This page describes how to take control over
 
 There is also a way to use [Silex as an editor for one website only](Single-site-mode), which means:
 
-* skipping the Dashboard and opening a website directly
-* prevent the user from openning another site (hide the open menu and disable the shortcut)
+* skip the Dashboard and open a website directly
+* prevent the user from opening another site (hide the open menu and disable the shortcut)
 * prevent the user from "saving as"
 
 If you just want to select which services and publication options are available on your Silex instance, you can do that by hosting an instance of Silex and playing with [the env vars](https://github.com/silexlabs/Silex/wiki/How-to-Host-An-Instance-of-Silex#environment-variables)
