@@ -13,10 +13,16 @@ This page describes how to take control over
 * Which cloud services are available to the user, e.g. Github, Dropbox, SFTP... or a custom service which saves to your servers or a data base
 * Where the publication process ends up publishing, e.g. github page, your servers under the user name...
 
+There is also a way to use [Silex as an editor for one website only](Single-site-mode), which means:
+* skipping the Dashboard and opening a website directly
+* prevent the user from openning another site (hide the open menu and disable the shortcut)
+* prevent the user from "saving as"
+
 If you just want to select which services and publication options are available on your Silex instance, you can do that by hosting an instance of Silex and playing with [the env vars](https://github.com/silexlabs/Silex/wiki/How-to-Host-An-Instance-of-Silex#environment-variables)
 
 Related topics:
 
+* [[Single site mode]]
 * [[Publishing and Releasing Your Website]]
 * [[How to Host An Instance of Silex]]
 * [[How To Add Silex To Your Node.js Project]]
