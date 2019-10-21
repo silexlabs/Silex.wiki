@@ -1,4 +1,4 @@
-> If you read this because you have had an error saying "You need to specify which website I am supposed to open", you will need to read the "about" section below and probably contact the administrator of the platform which lead you to Silex editor
+> If you read this because you got an error saying "You need to specify which website I am supposed to open", you will need to read the "about" section below and probably contact the administrator of the platform which lead you to Silex editor
 
 ## About the Single Site Mode
 
