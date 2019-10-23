@@ -15,7 +15,7 @@ See the page [[How to Host An Instance of Silex]] for that
 
 ## Add Silex as an npm dependency to your project
 
-You will want to do that when you need to customize Silex a lot. If you want simple customizations, [simply install Silex and use the env vars](https://github.com/silexlabs/Silex/wiki/How-to-Host-An-Instance-of-Silex/_edit#environment-variables)
+You will want to do that when you need to customize Silex a lot. If you want simple customizations, [simply install Silex and use the env vars](https://github.com/silexlabs/Silex/wiki/How-to-Host-An-Instance-of-Silex/#environment-variables)
 
 Here is an [example of a more advanced customization (with the config object)](https://github.com/internet-de-france/silex-for-hosting-company)
 
