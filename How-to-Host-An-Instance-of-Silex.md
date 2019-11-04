@@ -225,6 +225,16 @@ Silex config can be overriden with env vars or before passing the config to Sile
 * For more advanced customizations, see [[Silex Developer Guide]]
 * [All the env vars in this definition file for heroku 1 click deploy](https://github.com/silexlabs/Silex/blob/develop/app.json)
 
+> Tip: for your tests on localhost, you can use these test apps
+> ```
+> $ export DROPBOX_CLIENT_ID=ckixgyo62obeo05
+> $ export DROPBOX_CLIENT_SECRET=ptg6u5iw7gs6r6o
+> $ export GITHUB_CLIENT_ID=f124e4148bf9d633d58b
+> $ export GITHUB_CLIENT_SECRET=1a8fcb93d5d0786eb0a16d81e8c118ce03eefece
+> $ export UNSPLASH_ACCESS_KEY=4bce6009ffa07149e179d7928bbf28cd15760e5393d17b172624945f935fef58
+> $ export UNSPLASH_APP_NAME='Silex V2'
+> ```
+
 Here are the env vars:
 
 * `SERVER_URL` base URL of your Silex instance, passed to OAuth services like github si they can come back to you with a token
@@ -245,14 +255,8 @@ Here are the env vars:
 * `ENABLE_HOSTING_GH_PAGES`: [Optional] Enable Github Pages hosting provider. This is a publication setting. Set this value to true if you want your users to be able to publish to <a href='https://pages.github.com/'>Github Pages</a>.
 * `ENABLE_HOSTING_UNIFILE`: [Optional] default is 'true'] Enable the user to select a folder to publish to. This is a publication setting. Set this value to false if you do not want your users to be able to manually select a folder when they try to publsh a website.
 * `ENABLE_HOSTING_JEKYLL`: [Optional] Enable Jekyll hosting provider. This is a publication setting. Set this value to true if you want the user to be able to publish their website as a template for a <a href='https://jekyllrb.com/'>Jekyll website</a>
-> Tip: for your tests on localhost, you can use these test apps
-> ```
-> $ export DROPBOX_CLIENT_ID=ckixgyo62obeo05
-> $ export DROPBOX_CLIENT_SECRET=ptg6u5iw7gs6r6o
-> $ export GITHUB_CLIENT_ID=f124e4148bf9d633d58b
-> $ export GITHUB_CLIENT_SECRET=1a8fcb93d5d0786eb0a16d81e8c118ce03eefece
-> ```
-
+* `UNSPLASH_ACCESS_KEY` and  `UNSPLASH_APP_NAME`: [Optional] Enable the [unsplash image bank](https://unsplash.com/) 
+* `UNSPLASH_OFFLINE_TEST_PATH`: [Optional] When unsplash is activated, this is the path of a JSON file which is used in place of unsplash API for testing purpose and offline development. The JSON file needs to contain a JSON object with a `search` key which is supposed to contain what the unsplash API returns when doing a search
 
 ## enable https / SSL
 
