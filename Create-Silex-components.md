@@ -67,6 +67,8 @@ Now run `npm start` in your project (created from [[How To Add Silex To Your Nod
 
 ### Make things right
 
+> This section is outdated. It should still work like that but there is a clean way to do that with Silex API.
+
 Now that it works, you need to cleanup all this. You are not supposed to write in the node_modules folder. If you do, when you update Silex, you will loose all your changes.
 
 Create a folder named `components/` in your project. Move your component's 2 files to this folder. Add this to your package.json:
