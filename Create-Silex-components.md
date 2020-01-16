@@ -1,4 +1,4 @@
-> This document is a work in progress, we need your help, ask questions in the issues and add info here please
+> This document is a outdated, there is an easier and cleaner way to add the components to the + menu, ask questions in an issue and fix the info here please
 
 > Please read the page [[How to Host An Instance of Silex]] before trying to create your own components
 
