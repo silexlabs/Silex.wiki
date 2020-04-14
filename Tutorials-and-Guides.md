@@ -42,12 +42,16 @@ Silex + Github = ♡
 
 ### French Language
 
-#### Playlists 
+#### Playlists
 
-[Introductory Silex Series](https://www.youtube.com/playlist?list=PLLW5YfXlahjMnHoiMoUaKRqGZO5V5diWC)  
-[Advanced Silex Series](https://www.youtube.com/playlist?list=PLLW5YfXlahjNucRoKj4fAal17fNlPmeht)
+[Silex Pour les Pros, Série d'ateliers en ligne](https://www.youtube.com/playlist?list=PL1YPyEPU8dDOGtRd9iJmlBihWgpVsmx9I)
 
 [Tutoriels vidéo Silex](https://www.silexlabs.org/tutoriels-video-silex/)
+
+[Silex série d'ateliers - initiation](https://www.youtube.com/playlist?list=PLLW5YfXlahjMnHoiMoUaKRqGZO5V5diWC)  
+
+[Silex série d'ateliers - fonctions avancées](https://www.youtube.com/playlist?list=PLLW5YfXlahjNucRoKj4fAal17fNlPmeht)
+
 
 #### Videos 
 
