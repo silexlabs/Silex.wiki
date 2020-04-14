@@ -17,12 +17,14 @@ We're always working to improve our documentation. If there is a document or vid
 
 ## Videos
 
-##### Playlists
+### In english
+
+#### Playlists
 
 [Introductory Demo Series](https://www.youtube.com/playlist?list=PL1YPyEPU8dDN4shc0WhmoSOvq_qVc1uw7)  
 [Getting started with Silex, all about texts](https://www.youtube.com/playlist?list=PL1YPyEPU8dDN2kjXCCFdDU5VI3NkW8ztq)
 
-##### Videos  
+#### Videos  
 [Inserting and Embedding](https://www.youtube.com/watch?v=n-JAXH_XDhg)  
 [Inserting Simple Elements](https://www.youtube.com/watch?v=fzscKP0rqAI)  
 [Make a Website in Under 30 mins Without Writing Code](https://www.youtube.com/watch?v=LZl_owOFQLQ&feature=youtu.be&t=20m19s)   
@@ -38,16 +40,16 @@ Silex + Github = ♡
 * [Collaborative web design](https://youtu.be/6nVdJNjWWiU)
 * [Free web hosting](https://youtu.be/_B7VyV_iTVw)
 
-#### French Language
+### French Language
 
-##### Playlists 
+#### Playlists 
 
 [Introductory Silex Series](https://www.youtube.com/playlist?list=PLLW5YfXlahjMnHoiMoUaKRqGZO5V5diWC)  
 [Advanced Silex Series](https://www.youtube.com/playlist?list=PLLW5YfXlahjNucRoKj4fAal17fNlPmeht)
 
 [Tutoriels vidéo Silex](https://www.silexlabs.org/tutoriels-video-silex/)
 
-##### Videos 
+#### Videos 
 
 [Publishing a Silex Website on Netlify](https://www.youtube.com/watch?v=eg_4QnQR4kw)  
 [Publishing a Silex Website on Netlify, version 2](https://www.youtube.com/watch?v=tJVIfFhZN4g)  
