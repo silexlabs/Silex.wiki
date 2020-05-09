@@ -51,7 +51,8 @@ Developers you can clone this repository and start Silex, with nodejs. To do thi
 Prerequisite :
 
 * Nodejs - **important**: see the [supported nodejs version here](https://github.com/silexlabs/Silex/blob/develop/.nvmrc), even if it might work with other versions, it is not tested
-* Python 2.7 installed and in the path
+* Python 2.7 installed and in the path (for node-gyp build)
+* With linux you will also need `g++` (for node-gyp build)
 * With windows 10 you need to use PowerShell instead of the default dos command line, and probably run as administrator
 * With windows you need to install [MS build tools](https://www.microsoft.com/en-us/download/details.aspx?id=40760) with this command: `npm install --global --production windows-build-tools`
 
@@ -147,8 +148,7 @@ Prerequisite:
 
 * [node.js](http://nodejs.org/) installed
 * [NPM](https://npmjs.org/) installed
-* [python](https://www.python.org/downloads/) (version >= V2.7)
-* [java](https://www.java.com/en/download/index.jsp) (version >= 7)
+* [python](https://www.python.org/downloads/) (version V2.7)
 
 Clone this repository
 
