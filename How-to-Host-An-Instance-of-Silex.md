@@ -221,7 +221,7 @@ If you develop or debug Silex, these npm scripts can be used with npm (they are 
 
 Silex config can be overriden with env vars or before passing the config to Silex
 
-* Here is [the default config](https://github.com/silexlabs/Silex/blob/develop/dist/server/DefaultConfig.js)
+* Here is [the default config](https://github.com/silexlabs/Silex/blob/develop/src/server/ServerConfig.ts)
 * For more advanced customizations, see [[Silex Developer Guide]]
 * [All the env vars in this definition file for heroku 1 click deploy](https://github.com/silexlabs/Silex/blob/develop/app.json)
 
