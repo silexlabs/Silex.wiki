@@ -756,6 +756,7 @@ If you like this widget, give us feedback. You can contribute by improving the w
 
 ### <h3 id="multi-column-section">11.2 Multi-Column Section</h3>
 
+> Note: this widget is outdated with the latest version of silex as of 2020-08-01, please [ask in the issues to get new instructions](https://github.com/silexlabs/Silex/issues)
 
 #### 11.2.1 Description
 This widget is like a section element with multiple embedded containers:
