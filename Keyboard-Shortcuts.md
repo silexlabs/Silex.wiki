@@ -25,6 +25,7 @@ Context menu
 
 2nd level menu items
 * Open Dashboard: **Alt N**
+* Open website settings: **Alt O**
 * Open website: **Ctrl O**
 * Save website: **Ctrl S**
 * Save website as: **⇧ Ctrl S**
@@ -39,7 +40,8 @@ Context menu
 * CSS editor: **Alt D**
 
 Pages
-* Add a page: Alt P
+* Add a page: **Alt P**
+* Open page 1, 2, 3, ..., 10: **1, 2, 3, ..., 0**
 
 Text editor shortcuts:
 * Edit text: **Enter**
