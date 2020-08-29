@@ -22,6 +22,8 @@ Context menu
 * Preview: **Alt V**
 * Responsize: **⇧ Alt V**
 * Toggle Mobile/Desktop editors: **Alt M**
+* Switch between tabs of the property pannel: **Alt L**, **⇧ Alt L**
+
 
 2nd level menu items
 * Open Dashboard: **Alt N**
@@ -41,7 +43,7 @@ Context menu
 
 Pages
 * Add a page: **Alt P**
-* Open page 1, 2, 3, ..., 10: **1, 2, 3, ..., 0**
+* Open page 1 to 12: **F1, F2, F3, ..., F12**
 
 Text editor shortcuts:
 * Edit text: **Enter**
