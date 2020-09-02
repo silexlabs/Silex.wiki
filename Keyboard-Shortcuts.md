@@ -44,6 +44,7 @@ Context menu
 Pages
 * Add a page: **Alt P**
 * Open page 1 to 12: **F1, F2, F3, ..., F12**
+* Open page 1 to 12 (for keyboard without F* keys): **Ctrl 1, Ctrl 2, Ctrl 3, ..., Ctrl 12**
 
 Text editor shortcuts:
 * Edit text: **Enter**
