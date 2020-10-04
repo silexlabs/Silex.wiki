@@ -1,4 +1,4 @@
-> This document is a outdated, there is an easier and cleaner way to add the components to the + menu, ask questions in an issue and fix the info here please
+> This document is a outdated, there is an easier and cleaner way to add the components to the "+" menu, ask questions in an issue and fix the info here please, or take a look at [this project uses the right method to add custom components](https://github.com/lexoyo/stastic-designer)
 
 > Please read the page [[How to Host An Instance of Silex]] before trying to create your own components
 
