@@ -1,7 +1,7 @@
 Stage
 * Edit: **↵** or double click
 * Delete: **SUPPR**
-* Move with keyboard arrow keys (5 px by default, 10px with **Alt**, 1px with **⇧**)
+* Move with keyboard arrow keys (5 px by default, 10px with **Ctrl**, 1px with **⇧**)
 * Select multiple: ⇧ + click
 * Move on the same axis: ⇧ + drag/drop
 * Resize and keep proportions: ⇧ + drag/drop
@@ -11,10 +11,10 @@ Context menu
 * Delete: **SUPPR**
 * Copy: **Ctrl C**
 * Paste: **Ctrl V**
-* Move to top - z-index or position depending on the positioning: **⇧ Alt UP**
-* Move Up: **Alt UP**
-* Move Down: **Alt DOWN**
-* Move to bottom - z-index or position depending on the positioning: **⇧ Alt DOWN**
+* Move to top - z-index and position in the DOM: **⇧ Alt UP** or just **UP** if the element is static
+* Move Up in the DOM: **Alt UP**
+* Move Down in the DOM: **Alt DOWN**
+* Move to bottom - z-index and position in the DOM: **⇧ Alt DOWN** or just **DOWN** if the element is static
 
 1st level menu items
 * Undo: **Ctrl Z**
