@@ -13,10 +13,10 @@ Context menu
 * Delete: **SUPPR**
 * Copy: **Ctrl C**
 * Paste: **Ctrl V**
-* Move to top - z-index and position in the DOM: **⇧ Alt UP** or just **UP** if the element is static
-* Move Up in the DOM: **Alt UP**
-* Move Down in the DOM: **Alt DOWN**
-* Move to bottom - z-index and position in the DOM: **⇧ Alt DOWN** or just **DOWN** if the element is static
+* Move to top - z-index and position in the DOM: **⇧ Alt UP**
+* Move Up in the DOM: **Alt UP** or just **UP** if the element is static
+* Move Down in the DOM: **Alt DOWN** or just **DOWN** if the element is static
+* Move to bottom - z-index and position in the DOM: **⇧ Alt DOWN**
 
 1st level menu items
 * Undo: **Ctrl Z**
