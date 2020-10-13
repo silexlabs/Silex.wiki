@@ -1,3 +1,5 @@
+> Note: in MacOS the special OS key and Ctrl are handled the same
+
 Stage
 * Edit: **↵** or double click
 * Delete: **SUPPR**
