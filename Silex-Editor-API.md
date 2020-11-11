@@ -5,6 +5,15 @@ Please ask questions about that in [the issues](https://github.com/silexlabs/Sil
 
 Here is a first draft of documentation.
 
+## Test
+
+In order to test Silex Editor API:
+
+1. Open Silex editor
+1. Open the browser console, type `silex`
+1. This will display all the functions of the API
+1. For example you can type `silex.openPage(silex.getPages()[0])` which will open the first page of the opened website
+
 ## Setup
 
 Start with a new project as described in [[How To Add Silex To Your Node.js Project]]
