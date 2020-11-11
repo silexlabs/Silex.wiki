@@ -60,11 +60,15 @@ Responsize is another project used by Silex and maintained by us. It is hosted o
 ## The 3 APIs of Silex
 ### 1- Front end API
 
+This is a way to customize the websites with CCS and Javascript code. Enter the code in [Silex JS editor](https://github.com/silexlabs/Silex/wiki/Silex-and-Javascript) and [CSS editor](https://github.com/silexlabs/Silex/wiki/Silex-CSS-editor)
+
 You can [read more about the front end API](https://github.com/silexlabs/Silex/wiki/Silex-and-Javascript) and how to add features to a website created with Silex with Javascript.
 
 ### 2- Editor's API 
 
-Please ask questions about that in [the issues](https://github.com/silexlabs/Silex/issues) and add the answers you get here.
+This API is available in the editor, you can [add Silex to a new project](#add-silex-as-an-npm-dependency-to-your-project) and use Silex editor's API to create new features or customize Silex editor.
+
+See [[Silex Editor API]] for more info on this topic
 
 ### 3- Back-end API
 
