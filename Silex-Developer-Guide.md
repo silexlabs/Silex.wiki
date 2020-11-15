@@ -5,6 +5,7 @@ Here you will find useful documentation and links for customizing and extending 
 Related pages:
 
 * [[How to Host An Instance of Silex]]
+* [[How To Add Silex To Your Node.js Project]]
 * [[Create templates for Silex]]
 * [[Create Silex components]]
 * [[Integrate Silex with your infrastructure]]
