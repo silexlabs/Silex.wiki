@@ -26,17 +26,15 @@ The next step for you will probably be to make it available to the public. If yo
 
 ### Publish to github pages
 
-As explained in the [videos of the "Silex + Github = ♡" series](https://github.com/silexlabs/Silex/wiki/tutorials-and-guides#videos) here is a quick guide to host your site on Github pages, which is free and let you use your own domain name for free. Please open an issue to discuss this if you need more info. Note that github pages do not support https.
+Simply select "Github pages" and then select the root folder of your website on Github, this will publish you website on Github pages and give you the link to your website
 
-To start, publish your site as described above, in a folder on github, let's call it `test-github`, and in a sub folder called `master` (this is important). Your publish settings should look like this:
+### Publish to Netlify
 
-![Your website's publish settings in Silex](https://cloud.githubusercontent.com/assets/715377/26556069/afa14ac6-4498-11e7-955e-e7cd75ba948c.png)
+Here is a quick guide to host your site on Github and host it at Netlify which is free and let you use your own domain name for free. Please open an issue to discuss this if you need more info. 
 
-Then open github.com and go to the `test-github` repository which has been created by silex, and open its settings. In the "github pages" section, choose "master branch" as the source and then click "save". This should look like this:
+To start, publish your site as described above, in a folder on github, let's call it `test-github`, and in a sub folder called `master` (this is important). Then open [netlify.com](https://netlify.com) and click "add a site". Select "github" and your `test-github` repository which has been created by silex. 
 
-![Your repository's settings, github pages section](https://cloud.githubusercontent.com/assets/715377/26556063/ab42f646-4498-11e7-9d26-bb24a92e9713.png)
-
-Finally click the adress which is given to you by github (as in the picture above), and you should see your website. Every time you publish your site, it will update it on github pages so be careful ;)
+Finally click the adress which is given to you by Netlify (click the website name), and you should see your website. Every time you publish your site, Silex will update it on Github and Netlify will re-deploy it automatically.
 
 ### Use Dropbox + a service provider
 
