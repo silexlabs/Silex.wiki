@@ -756,75 +756,66 @@ If you like this widget, give us feedback. You can contribute by improving the w
 
 ### <h3 id="multi-column-section">11.2 Multi-Column Section</h3>
 
-> Note: this widget is outdated with the latest version of silex as of 2020-08-01, please [ask in the issues to get new instructions](https://github.com/silexlabs/Silex/issues)
-
 #### 11.2.1 Description
 This widget is like a section element with multiple embedded containers:
 ![](https://cloud.githubusercontent.com/assets/715377/26037385/f0c3169a-38f1-11e7-90a9-838e709d0749.png)
 
+Or like this:
+
+![](https://user-images.githubusercontent.com/715377/100245720-a94cf880-2f38-11eb-9b02-dc61652cdbaf.png)
+
 Each container attempts to fill the entire element space. All elements in the containers are centered.
 
 #### 11.2.2 Setup
+
 Open the CSS editor and add this code anywhere
-```CSS  
+```CSS
 /* ********************* */
-
-
 /* Column section widget */
-
-
 /* ********************* */
 
-@media (min-width:481px) {
-    div.column-section {
-        display: flex;
-        position: relative;
-        top: auto;
-        left: auto;
-    }
-    div.column-section>.silex-element-content {
-        display: none;
-    }
-    div.column-section>.editable-style {
-        flex: 1 1 auto;
-        position: relative;
-        top: auto;
-        left: auto;
-        width: auto;
-        height: auto;
-        min-height: 20px;
-        margin: 15px;
-        transition: margin .2s ease;
-    }
-    div.editable-style.drop-zone-candidate>.editable-style {
-        margin-bottom: 55px;
-    }
-    .silex-runtime div.column-section>.editable-style {
-        margin: 0;
-    }
-    div.column-section>.editable-style>.editable-style {
-        position: relative;
-        top: auto;
-        left: auto;
-        margin: auto;
-    }
+body .editable-style.column-section.container-element {
+    padding: 0;
+    margin: 0;
 }
-
-
+/* section takes all width */
+div.column-section {
+  width: 100%;
+}
+div.column-section > div {
+  width: 100%;
+}
+@media (min-width:481px) {
+  .silex-editor div.column-section {
+    /* leave space to drop, only in the editor */
+    padding: 50px 0;
+  }
+  div.column-section > div {
+    /* 3 elements per line */
+    width: 33.333%;
+  }
+}
 /* ********************* */
 ```  
-The result should look like this
-![](https://cloud.githubusercontent.com/assets/715377/26037456/04c6785c-38f3-11e7-9b97-d28041bfb0e6.png)
 
 #### 11.2.3 Create a multi columns section
 
 Add a container to the stage as explained [here](https://github.com/silexlabs/Silex/wiki/Editor-UI#4-elements-1) move the container to the body element (move it somewhere where there is no section, like at the bottom of your site), set its class name to `column-section` like this:  
 
-![](https://cloud.githubusercontent.com/assets/715377/26037427/9ffd7614-38f2-11e7-8bc2-8849a5bf7a5b.png)  
+![](https://cloud.githubusercontent.com/assets/715377/26037427/9ffd7614-38f2-11e7-8bc2-8849a5bf7a5b.png)
+
+Then change the container properties, in the layout section like this:
+
+![](https://user-images.githubusercontent.com/715377/100248093-5b85bf80-2f3b-11eb-8e6b-5cfb4c58b06e.png)
 
 #### 11.2.4 Add columns
 
-Create additional containers and drop them into your section seperately, try to line them up on the border of your section box. It should look like this:  
+Create additional containers and drop them into your column section. For each container, change its properties like this:
+
+![](https://user-images.githubusercontent.com/715377/100248242-8b34c780-2f3b-11eb-8365-aa049eb8c83f.png)
+
+
+It should look like this:  
 
 ![](https://cloud.githubusercontent.com/assets/715377/26037466/46975486-38f3-11e7-90c9-dd79814c9903.png)
 
@@ -834,8 +825,12 @@ Add text or images into the containers like this:
 
 ![](https://cloud.githubusercontent.com/assets/715377/26037355/863aecb2-38f1-11e7-87c7-d6f851dc630f.png)
 
+For each new element, you need to set its layout property to `automatic` 
+
 #### 11.2.6 Move your section around
 Use the up/down arrows just like you do to move sections:	
 
 ![](https://cloud.githubusercontent.com/assets/715377/26079516/5438cd42-39c3-11e7-88b0-4ef998b5e6fc.png)
+
+
 [Back to Top](#table-of-contents)
