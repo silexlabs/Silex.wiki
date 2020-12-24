@@ -250,6 +250,7 @@ Here are the env vars:
 * `DROPBOX_CLIENT_ID` and `DROPBOX_CLIENT_SECRET`: optional, this will activate Dropbox service, you need to create a Dropbox app on developers.dropbox.com
 * `ENABLE_FTP`, `ENABLE_SFTP`, `ENABLE_WEBDAV`, `ENABLE_FS`: optional, used to activate the corresponding services
 * `FS_ROOT`: optional, sets the path to filesystem if `ENABLE_FS` is `true`. The default value is the home dir of the user who started the server
+* `FS_SHOW_HIDDEN`: [Optional] Let the local file system show hidden files, defaults to false. Can take the values `true`, `false` or nothing
 * `SILEX_ELECTRON`: this is set by Silex electron app, in order to activate the `fs` service and access your file system from within Silex
 * `SKIP_HOSTING_SELECTION`: [Optional] Skip the hosting selection dialog. This is a publication setting. Set this value to true if you want the user to be forced to publish in the first hosting provider you enable. This is useful when you provide hosting to your users.
 * `ENABLE_HOSTING_GH_PAGES`: [Optional] Enable Github Pages hosting provider. This is a publication setting. Set this value to true if you want your users to be able to publish to <a href='https://pages.github.com/'>Github Pages</a>.
