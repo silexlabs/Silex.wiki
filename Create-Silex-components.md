@@ -55,7 +55,7 @@ props:
 
 Then you need to change the HTML which loads Silex, in order to pass options to Silex. There is a proper way to do this without altering the code of Silex, so that you can keep your changes when updating Silex for example.
 
-1- create a [pug](https://pugjs.org/) file called `index.pug` which will "extend" Silex index.html page:
+Create a [pug](https://pugjs.org/) file called `index.pug` which will "extend" Silex index.html page:
 ```html
 // in index.pug
 extends ./node_modules/silex-website-builder/src/html/index.jade
@@ -63,20 +63,13 @@ append silex-options
   script.
     silex.config.componentFolders.push('components/')
 ```
-2- add the pug build to your `package.json` in order to generate a new HTML page to serve Silex
-```json
-{
-    "build": "npm run build:components && npm run build:html",
-    "build:html": "pug index.pug -o dist/",
-}
-```
-3- in order to serve the new HTML page in place of Silex `index.html`, add this line to your `index.js` (the file which creates the Silex server)
+In order to serve the new HTML page in place of Silex `index.html`, add this line to your `index.js` (the file which creates the Silex server). It will also serve the dist/components folder
 ```nodejs
 // serve modified html
 silex.app.use('/', serveStatic(path.resolve('./dist/')));
 ```
 
-### Build your components
+### Build your project
 
 Add Prodotype to your project with 
 
@@ -84,14 +77,19 @@ Add Prodotype to your project with
 $ npm install --save prodotype
 ```
 
-Add this to your package.json:
-
+Add the pug build to your `package.json` in order to generate a new HTML page to serve Silex and the components
 ```json
 {
-  "build": "prodotype components/ dist/components"
+    "build": "npm run build:components && npm run build:html",
+    "build:html": "pug index.pug -o dist/",
+    "build:components": "prodotype components/ dist/components"
+}
 ```
 
+> Note: if you need to build on windows, you will want to get rid of the `&&` so either call both `npm run build:html` and then `npm run build:components` or [read this article](https://medium.com/@chillypenguin/running-node-npm-scripts-sequentially-on-windows-8737dc24da1f)
+
 Now you can do 
+
 ```sh
 $ npm run build
 ```
