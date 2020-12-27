@@ -39,8 +39,7 @@ append silex-options
 2- add the pug build to your `package.json` in order to generate a new HTML page to serve Silex
 ```json
 {
-    "build": "npm run build:components && npm run build:html",
-    "build:html": "pug index.pug -o dist/",
+    "build": "pug index.pug -o dist/",
 }
 ```
 3- in order to serve the new HTML page in place of Silex `index.html`, add this line to your `index.js` (the file which creates the Silex server)
