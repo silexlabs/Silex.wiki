@@ -65,15 +65,16 @@ append silex-options
 In order to serve the new HTML page in place of Silex `index.html`, add this line to your `index.js` (the file which creates the Silex server). It will also serve the dist/components folder
 ```nodejs
 // serve modified html
+const serveStatic = require('serve-static')
 silex.app.use('/', serveStatic(path.resolve('./dist/')));
 ```
 
 ### Build your project
 
-Add Prodotype and pug to your project with 
+Add necessary npm packages to your project with 
 
 ```sh
-$ npm install --save prodotype pug-cli
+$ npm install --save prodotype pug-cli serve-static
 ```
 
 Add the pug build to your `package.json` in order to generate a new HTML page to serve Silex and the components
