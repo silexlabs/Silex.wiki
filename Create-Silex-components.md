@@ -1,5 +1,3 @@
-> This document is a outdated, there is an easier and cleaner way to add the components to the "+" menu, ask questions in an issue and fix the info here please, or take a look at [this project uses the right method to add custom components](https://github.com/lexoyo/stastic-designer)
-
 > Please read the page [[How to Host An Instance of Silex]] before trying to create your own components
 
 ## About components
@@ -24,16 +22,18 @@ You can add components to your instance for your users. Start by creating a new 
 
 ### Create a simple component 
 
-For now a simple component example. Below your will find more info about how to create components.
+For now here is a simple component example. Below your will find more info about how to create components.
 
-test.ejs:
+Create a folder `components/` at the root of your project.
+
+components/test.ejs:
 
 ```ejs
 <h1><%= title %></h1>
 <p><%= paragraph %></p>
 ```
 
-test.yml:
+components/test.yml:
 
 ```yaml
 ---
@@ -51,40 +51,55 @@ props:
   default: 'This is the default value'
 ```
 
-### Add the components to Silex
+### Custom index.html to pass options to Silex client side app
 
-Copy your component to Silex components folder: `node_modules/silex-website-builder/src/prodotype/components/`.
+Then you need to change the HTML which loads Silex, in order to pass options to Silex. There is a proper way to do this without altering the code of Silex, so that you can keep your changes when updating Silex for example.
 
-Rebuild components: 
-```sh
-$ cd node_modules/silex-website-builder/
-$ npm run build:components
+1- create a [pug](https://pugjs.org/) file called `index.pug` which will "extend" Silex index.html page:
+```html
+// in index.pug
+extends ./node_modules/silex-website-builder/src/html/index.jade
+append silex-options
+  script.
+    silex.config.componentFolders.push('components/')
+```
+2- add the pug build to your `package.json` in order to generate a new HTML page to serve Silex
+```json
+{
+    "build": "npm run build:components && npm run build:html",
+    "build:html": "pug index.pug -o dist/",
+}
+```
+3- in order to serve the new HTML page in place of Silex `index.html`, add this line to your `index.js` (the file which creates the Silex server)
+```nodejs
+// serve modified html
+silex.app.use('/', serveStatic(path.resolve('./dist/')));
 ```
 
-This will add your component to `node_modules/silex-website-builder/dist/prodotype/components/components.json` and make it available in the "+" menu of Silex.
+### Build your components
 
-Now run `npm start` in your project (created from [[How To Add Silex To Your Node.js Project]]) and open `http://localhost:6805/`.
+Add Prodotype to your project with 
 
-### Make things right
+```sh
+$ npm install --save prodotype
+```
 
-> This section is outdated. It should still work like that but there is a clean way to do that with Silex API.
-
-Now that it works, you need to cleanup all this. You are not supposed to write in the node_modules folder. If you do, when you update Silex, you will loose all your changes.
-
-Create a folder named `components/` in your project. Move your component's 2 files to this folder. Add this to your package.json:
+Add this to your package.json:
 
 ```json
 {
-  "build": "cp components/* node_modules/silex-website-builder/src/prodotype/components/ && cd node_modules/silex-website-builder/ && npm run build:components"
+  "build": "prodotype components/ dist/components"
 ```
 
 Now you can do 
 ```sh
 $ npm run build
-$ npm start
 ```
 
-To build and add your component(s) to your Silex instance. Just open `http://localhost:6805/` to test it/them.
+If you have any questions [please get in touch with Silex issues](https://github.com/silexlabs/Silex/issues/new)
+
+Now run `npm start` and open `http://localhost:6805/`, look for your component in the `+` menu
+
 
 ## How to contribute components
 
