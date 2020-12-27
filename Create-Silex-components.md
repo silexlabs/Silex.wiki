@@ -74,7 +74,7 @@ silex.app.use('/', serveStatic(path.resolve('./dist/')));
 Add Prodotype and pug to your project with 
 
 ```sh
-$ npm install --save prodotype pug
+$ npm install --save prodotype pug-cli
 ```
 
 Add the pug build to your `package.json` in order to generate a new HTML page to serve Silex and the components
