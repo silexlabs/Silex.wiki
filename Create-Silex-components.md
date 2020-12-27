@@ -57,7 +57,6 @@ Then you need to change the HTML which loads Silex, in order to pass options to 
 
 Create a [pug](https://pugjs.org/) file called `index.pug` which will "extend" Silex index.html page:
 ```html
-// in index.pug
 extends ./node_modules/silex-website-builder/src/html/index.jade
 append silex-options
   script.
