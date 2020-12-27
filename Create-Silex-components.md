@@ -65,7 +65,8 @@ append silex-options
 In order to serve the new HTML page in place of Silex `index.html`, add this line to your `index.js` (the file which creates the Silex server). It will also serve the dist/components folder
 ```nodejs
 // serve modified html
-const serveStatic = require('serve-static')
+const path = require('path');
+const serveStatic = require('serve-static');
 silex.app.use('/', serveStatic(path.resolve('./dist/')));
 ```
 
