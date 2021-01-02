@@ -19,6 +19,12 @@ In the case of FTP, we keep your data in a session cookie which lasts one week. 
 
 Remember Silex is open-source, so you can host it yourself and keep your data to yourself. See the [readme](https://github.com/silexlabs/Silex/blob/develop/readme.md) for more information about hosting an instance.
 
+### Why do you say Silex is "mobile friendly"? Is it the same as "responsive"?
+
+Mobile friendly means that your websites will look good on any device, and will be presented to Google bots as they expect it.
+
+Responsive is a technical term meaning that the website elements size changes with the size of the windows. In the case of Silex this is not completely true: Silex has 2 states (breakpoints), which are "mobile" and "not mobile". The websites scale as a whole when the window width is too small, not every element resizes independently. This keeps Silex sites always pixel perfect. [See how Silex websites are scaled here](http://www.responsize.org/?url=https://www.silex.me)
+
 ### Why am I routed to GitHub when I select the help menu? I want to ask a question, but I don't want to have to log into GitHub. 
 
 If you don't want to ask a question on GitHub, you can ask on [Twitter](https://twitter.com/silexlabs) or 
