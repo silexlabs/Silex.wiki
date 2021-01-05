@@ -16,8 +16,7 @@ The Silex editor is where you build and edit your website. Here we'll go through
 [10 Settings](#settings)  
 [11 Stage](#stage)   
 [12 Widgets](#widgets)  
-[13.1 Side Menu](#side-menu-widget-for-silex)  
-[13.2 Multi-Column Section](#multi-column-section)
+[12.1 Multi-Column Section](#multi-column-section)
 
 
 ## <h2 id="editing-techniques">1 Editing Techniques</h2>
@@ -615,148 +614,9 @@ Double click on a text, HTML box or image to open an editor and change it.
 
 > This section is written but needs to be copied over. [View the issue here](https://github.com/silexlabs/Silex/issues/605). (help needed)
 
+### <h3 id="multi-column-section">12.1 Multi-Column Section</h3>
 
-### <h3 id="side-menu-widget-for-silex">11.1 Side Menu</h3>
-
-#### 11.1.1 About This Widget
-A drop-down menu or hamburger menu is a great way to add a discreet and clean navigation menu to your site. Here is an example of a side menu:
-
-![](https://user-images.githubusercontent.com/715377/32691300-c92a2cb6-c705-11e7-8b28-acf5ca113e5e.gif)
-
-#### 11.1.2 Add it to your site
-1. Create an html box, and put it in the background of your site, on the side, in the sections background for example.
-2. Double click on the HTML box and paste the code below into the editor.
-3. Save and preview your site to confirm that it's working.
-
-```HTML
-<style>
-/* Navigation Menu - Background */
-
-.navigation {
-    /* critical sizing and position styles */
-    height: 100%;
-    position: fixed;
-    top: 0;
-    bottom: 0;
-    left: -250px;
-    z-index: 10;
-    /* non-critical appearance styles */
-    list-style: none;
-    background: #111;
-    margin: 0;
-}
-/* Navigation Menu - List items */
-
-.nav-item {
-    /* non-critical appearance styles */
-    width: 200px;
-    border-top: 1px solid #111;
-    border-bottom: 1px solid #000;
-}
-
-.nav-item a {
-    /* non-critical appearance styles */
-    display: block;
-    padding: 1em;
-    color: white;
-    font-size: 1.2em;
-    text-decoration: none;
-}
-
-.nav-item a:hover,
-.nav-item a.page-link-active {
-    color: #2b4b98;
-}
-/* Nav Trigger */
-
-.nav-trigger {
-    /* critical styles - hide the checkbox input */
-    position: absolute;
-    clip: rect(0, 0, 0, 0);
-}
-
-label[for="nav-trigger"] {
-    position: absolute;
-    left: 15px;
-    top: 15px;
-    z-index: 2;
-    height: 30px;
-    width: 30px;
-    cursor: pointer;
-}
-label[for="nav-trigger"]:before {
-    content: "";
-    position: absolute;
-    width: 100%;
-    height: 5px;
-    background: white;
-    box-shadow: 
-    0 10px 0 0 white,
-    0 20px 0 0 white;
-}                    
-.silex-runtime label[for="nav-trigger"] {
-    /* only at runtime, needed as the nav is fixed*/
-    position: fixed;
-}
-/* Make the Magic Happen */
-
-.nav-trigger+label,
-.navigation {
-    transition: left 0.2s;
-}
-
-.nav-trigger:checked+label {
-    left: 275px;
-}
-
-.nav-trigger:checked~.navigation {
-    left: 0;
-}
-
-body {
-    /* Without this, the body has excess horizontal scroll when the menu is open */
-    overflow-x: hidden;
-}
-/* Additional non-critical styles */
-</style>
-<script>
-// when Silex says a page changed, close the menu
-$('body').on('pageChanged', function (event, pageName) {
-    $('#nav-trigger').prop('checked', false);
-});
-</script>
-<input id="nav-trigger" class="nav-trigger" type="checkbox">
-<label for="nav-trigger"></label>
-<ul class="navigation">
-<li class="nav-item"><a href="#!page-home" class="page-link-active">Home</a></li>
-<li class="nav-item"><a href="#!page-details" class="">Some details</a></li>
-<li class="nav-item"><a href="#!page-details2" class="">Sum expectantes</a></li>
-<li class="nav-item"><a href="#!page-contact" class="">Contact</a></li>
-</ul>
-
-```
-
-#### 11.1.3 Customization
-
-Double click on the HTML box again to edit the HTML code. In the code below, replace the all **href** values with links to your corresponding pages. Replace all titles between `<a href>` and `</a>` tags with your own page names. For example, for "My Home Page", the line should look like this:
-
-```HTML
-
-<li class="nav-item"><a href="#!page-my-home-page">My Home Page</a></li>
-
-```
-
-#### 11.1.4 Support
->Help wanted.
-
-If you like this widget, give us feedback. You can contribute by improving the widget or transforming it into a component that appears in the **+** menu to the right. Let us know if you are able to do this.
-
-[Back to Top](#table-of-contents)
-
-
-### <h3 id="multi-column-section">11.2 Multi-Column Section</h3>
-
-#### 11.2.1 Description
+#### 12.1.1 Description
 This widget is like a section element with multiple embedded containers:
 ![](https://cloud.githubusercontent.com/assets/715377/26037385/f0c3169a-38f1-11e7-90a9-838e709d0749.png)
 
@@ -766,7 +626,7 @@ Or like this:
 
 Each container attempts to fill the entire element space. All elements in the containers are centered.
 
-#### 11.2.2 Setup
+#### 12.1.2 Setup
 
 Open the CSS editor and add this code anywhere
 ```CSS
@@ -798,7 +658,7 @@ div.column-section > div {
 /* ********************* */
 ```  
 
-#### 11.2.3 Create a multi columns section
+#### 12.1.3 Create a multi columns section
 
 Add a container to the stage as explained [here](https://github.com/silexlabs/Silex/wiki/Editor-UI#4-elements-1) move the container to the body element (move it somewhere where there is no section, like at the bottom of your site), set its class name to `column-section` like this:  
 
@@ -808,7 +668,7 @@ Then change the container properties, in the layout section like this:
 
 ![](https://user-images.githubusercontent.com/715377/100248093-5b85bf80-2f3b-11eb-8e6b-5cfb4c58b06e.png)
 
-#### 11.2.4 Add columns
+#### 12.1.4 Add columns
 
 Create additional containers and drop them into your column section. For each container, change its properties like this:
 
@@ -819,7 +679,7 @@ It should look like this:
 
 ![](https://cloud.githubusercontent.com/assets/715377/26037466/46975486-38f3-11e7-90c9-dd79814c9903.png)
 
-#### 11.2.5 Add content
+#### 12.1.5 Add content
 
 Add text or images into the containers like this:  
 
@@ -827,7 +687,7 @@ Add text or images into the containers like this:
 
 For each new element, you need to set its layout property to `automatic` 
 
-#### 11.2.6 Move your section around
+#### 12.1.6 Move your section around
 Use the up/down arrows just like you do to move sections:	
 
 ![](https://cloud.githubusercontent.com/assets/715377/26079516/5438cd42-39c3-11e7-88b0-4ef998b5e6fc.png)
