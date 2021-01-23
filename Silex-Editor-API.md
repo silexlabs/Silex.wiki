@@ -73,7 +73,7 @@ Now restart your Silex Server, load Silex in a browser and open a website. This 
 
 ## API documentation
 
-Once you have a custom script running in Silex editor (see [[#setup]] section), use the `silex` object to call Silex Editor API methods.
+Once you have a custom script running in Silex editor (see [setup section](./#setup)), use the `silex` object to call Silex Editor API methods.
 
 For example this will display the title of the website currently opened in the editor:
 
