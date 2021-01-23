@@ -4,9 +4,9 @@
 
 ## Context
 
-This documentation is dedicated to developers who want to provide a website builder to their users, white labeled or not. It is also about how to provide the users with a hosting, i.e. do not use Dropbox or FTP or Github, etc. but your hosting instead.
+This documentation is dedicated to developers who want to provide a website builder to their users, white labeled or not. 
 
-This is a work in progress and will make it possible to use Silex as any other website builder (Wix or squarespace...), so that your users do not need an FTP account or a Github account. 
+It is about how to provide hosting, i.e. users do not use Dropbox or FTP or Github, etc. but your hosting instead. It makes it possible to make Silex behave like the other website builders (Wix or squarespace...): your users will not need an FTP account or a Github account. 
 
 Links
 * [issue #803: add custom unifile services](https://github.com/silexlabs/Silex/issues/803)
