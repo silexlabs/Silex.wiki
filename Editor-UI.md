@@ -405,7 +405,7 @@ Here you can define the following link attributes:
 * type
 * download
 
-#### Style manager
+### Style manager
 
 The style manager is located on the right of the website editor. The style manager makes it easy to make style changes to specific blocks. These style choices can be applied on every page of your website, or just on one text box. To begin edit text and format it with the text format bar (see description above). You can change text styles here:
 
@@ -438,6 +438,25 @@ This is like a CSS rule saying `h1,h2,p {color:red;}`
 This is because when you select a text box, then select "All Style", Silex understands that you want to apply "All Style" to the text box. What you want to do is Deselect everything (esc or click on "Body" in the bread crumbs as shown in screen shot bellow), then "All Style" will be selected in the style manager.
 
 ![Silex bread crumbs](https://user-images.githubusercontent.com/715377/52372561-17e85b80-2a1e-11e9-9259-9837bc9373b1.png)
+
+### Embedded fonts
+
+Located in the website settings, here is how the embedded fonts manager looks like:
+
+![Screenshot: the embedded fonts manager](https://user-images.githubusercontent.com/715377/105605984-ff061b80-5d96-11eb-965b-9e5d7b78ca34.png)
+
+You can add and remove fonts from [google fonts](https://fonts.google.com/), [the open font library](https://fontlibrary.org/) or other web font sites (feel free to add some to the list)
+
+![Screenshot of a font site](https://user-images.githubusercontent.com/715377/105606075-805dae00-5d97-11eb-8638-f08b9af28469.png)
+
+Each web font has a URL (`http://fontlibrary.org/face/absortile-bold` in the example above) and a name, which can include "backup" fonts used while the font is loading (`'AbsortileBoldBold'` in the example above, which should be `'AbsortileBoldBold', serif` to be safe)
+
+These URL and name are what Silex asks for when you add or replace a font:
+
+![Screenshot of the first step to add a font in Silex](https://user-images.githubusercontent.com/715377/105606186-27424a00-5d98-11eb-84c2-799b415831dd.png)
+![Screenshot of the second step to add a font in Silex](https://user-images.githubusercontent.com/715377/105606187-27dae080-5d98-11eb-8d6d-5e63532dbe96.png)
+
+
 
 
 ## <h2 id="main-menu">6 Main Menu</h2>
