@@ -16,8 +16,6 @@ Here are some ways for you to help out and become a member of our informal volun
  * [Recommend](http://alternativeto.net/software/silex-live-web-creation/) us on AlternativeTo
   * [Share](https://www.facebook.com/sharer/sharer.php?u=www.silex.me&t=Silex,%20html%20website%20builder) and [like](https://www.facebook.com/silexlabs/) us on Facebook
   * [Share](https://twitter.com/intent/tweet?source=//www.silex.me/&text=Silex,%20html%20website%20builder:%20http://www.silex.me/&via=silexlabs) and [follow](https://twitter.com/silexlabs) us on Twitter
-  * [Share](https://plus.google.com/share?url=http://www.silex.me/) us on Google+ 
-  * **Share Silex with the ones you love** - If you tell someone about Silex and they release a website, we'll send you a free t-shirt!
   * **Get the word out** - If you're talking about Silex in public, let us know and we will send you stickers!
 
 ## Become a beta tester
