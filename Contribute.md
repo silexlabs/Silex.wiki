@@ -1,3 +1,5 @@
+**[This page moved here](https://www.silex.me/community/)**
+
 # Contribute to Silex
 
 Free and open source software is not a product. It's a shared commons of code developed collaboratively by the people who choose to participate. We choose to do so for many reasons: free minds need free tools (free as in free speech), we like to be part of a community, caring is sharing, learning is important, software should be free and accessible to anyone, open source is cool, ... 
