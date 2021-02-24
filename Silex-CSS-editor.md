@@ -87,7 +87,7 @@ This is an example of what can be added in the CSS editor to change the font of 
 
 To discuss these classes and know more about how to use them, see [https://github.com/silexlabs/Silex/issues/129](https://github.com/silexlabs/Silex/issues/129 "this") discussion about styles in Silex.
 
-## Custom CSS classes  ##
+## Custom CSS classes
 The CSS rules may select an element, e.g. this changes the background color of the elements with class name `my-css-class`:
 
 ```CSS
@@ -102,7 +102,15 @@ Then select an element. In the properties you will see a text filed named "CSS c
 
 ![](https://cloud.githubusercontent.com/assets/715377/3142177/8a2d050c-e9ae-11e3-859b-c375821b3bee.png)
 
-## CSS effects ##
+## HTML attributes
+
+When you need to add HTML attributes to the selected element(s), you can write them to this field
+
+![HTML attributes](https://user-images.githubusercontent.com/715377/109010557-31fe4080-76b0-11eb-8784-d0dda943311d.png)
+
+For example it can be useful to set an [HTML ID (for anchors or else)](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/id), [Aria accessibility attributes](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA), ...
+
+## CSS effects
 
 Several useful links which discuss styles, effects and CSS techniques in Silex:
 
