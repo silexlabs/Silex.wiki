@@ -3,6 +3,37 @@ Here are some frequently asked questions to help you along your way. Feel free t
 
 You might also be interested in [[Silex vocabulary]].
 
+### What is Silex and what can it be used for?
+
+Whether you’re a maker about to create your project's website or you’re a designer making websites for customers, you will love Silex.
+
+Your Design, Your Way! Free is not just about price. #Freedom
+
+### How does Silex work?
+
+Silex can be used online or installed on your computer. You can use drag and drop to create a website, then click publish to push it online.
+
+### Can users take payments using Silex?
+
+Silex integrate well with [Snipcart](https://snipcart.com) and Paypal for example. Use the HTML box to paste the code these tools give you for the "add to cart" button.
+
+### Does Silex offer templates?
+
+It does offer a few basic templates, see this section to know [Why is Silex so crude compared to other web page/site building tools?](https://github.com/silexlabs/Silex/wiki/FAQ/#why-is-silex-so-crude-compared-to-other-web-pagesite-building-tools-)
+
+### What's included?
+
+A drag and drop editor, nothing more. You will need to bring in hosting, domain name, design...
+
+### Does Silex offer custom domains?
+
+Silex integrates well with Netlify and Github pages, which offer free custom domains along with quality hosting (and no ads).
+
+### How to get started with Silex?
+
+You probably want to check the tutorials, guides and collaborative documentation
+https://github.com/silexlabs/Silex/wiki
+
 ### Is Silex really free?
 
 We are passionate project contributors and designers who use Silex for personal and professional projects. Silex Labs uses Silex to teach web design to beginners. We work together as a community to develop our tool our way.
