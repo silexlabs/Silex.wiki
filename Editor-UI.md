@@ -4,20 +4,18 @@ The Silex editor is where you build and edit your website. Here we'll go through
 
 ## <h2 id="table-of-contents">Table of Contents</h2>
 
-[1 Editing Techniques](#editing-techniques)  
-[2 Context Menu](#context-menu)  
-[3 Dashboard](#dashboard)  
-[4 Elements](#elements)  
-[5 Components](#components)  
-[6 Text, fonts and styles](#text-editor)  
-[7 Main Menu](#main-menu)  
-[8 Pages and links](#pages)  
-[9 Properties](#properties)  
-[10 Settings](#settings)  
-[11 Stage](#stage)   
-[12 Widgets](#widgets)  
-[12.1 Multi-Column Section](#multi-column-section)
-
+[Editing Techniques](#editing-techniques)  
+[Context Menu](#context-menu)  
+[Dashboard](#dashboard)  
+[Elements](#elements)  
+[Components](#components)  
+[Text, fonts and styles](#text-editor)  
+[Main Menu](#main-menu)  
+[Pages and links](#pages)  
+[Properties](#properties)  
+[Settings](#settings)  
+[Stage](#stage)   
+[Widgets](#widgets)
 
 ## <h2 id="editing-techniques">1 Editing Techniques</h2>
 
