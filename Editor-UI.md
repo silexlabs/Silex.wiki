@@ -560,7 +560,9 @@ All pages need to have links which lead to them so that users can visit the page
 
 This is where you can edit the properties of the elements selected on the [stage](#stage):
 
-* **Position and size** - adjust X and Y values to change position on the stage. Adjust height and width to change element size   t
+* **Position and size** - adjust X and Y values to change position on the stage. Adjust height and width to change element size
+
+* **Layout** - make a container "flex" and some elements in it "position automatic, this will make elements stack on top of one another, center them automatically or distributed evenly.
 
 * **SEO** - search engine optimization tha adds tool tips and alt-ids to images   
 
