@@ -118,6 +118,10 @@ You can add additional [variables](#environment-variables) within _enviornmentVa
 
 If you need to run Silex from source code on Windows, the best way to go is to use Docker. A `Dockerfile` is already in the sources so it is easy to do. If you plan to add components or templates to Silex, or customize it in any way, then the best way is to add it as a dependency, not run it from source code, see [[How To Add Silex To Your Node.js Project]].
 
+You can use [Silex official docker image](https://hub.docker.com/repository/docker/silexlabs/silex) or follow instructions bellow to build the docker image yourself
+
+##### Build the docker image from source
+
 Prerequisite :
 * [docker](https://www.docker.com/)
 
