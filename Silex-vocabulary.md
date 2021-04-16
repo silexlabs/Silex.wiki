@@ -16,11 +16,28 @@ Silex has a "desktop" or "offline" version you can download and install on your 
 
 Before you host your website somewhere, it is best to publish it. Here is the details: [[Publishing and Releasing Your Website]]
 
+### Section
+
+Sections in Silex is an important element. They have 2 parts: the background element which is a container with a 100% width, and a container inside the background element which is centered and always visible at any screen size.
+
+Here is [a screenshot of 2 sections in Silex editor](https://user-images.githubusercontent.com/715377/115021433-3da20280-9ebc-11eb-8995-3477a4efe383.png)
+
+Here is [a screenshot of 2 sections in Silex editor, the second section has its background element in green and the centered element in blue](https://user-images.githubusercontent.com/715377/115021429-3c70d580-9ebc-11eb-8fb7-1c2c42341c81.png)
+
+Here is [a screenshot on a wide screen](https://user-images.githubusercontent.com/715377/115021428-3bd83f00-9ebc-11eb-8bbf-a9dc4683a9eb.png)
+
+Here is [a screenshot on a medium size screen](https://user-images.githubusercontent.com/715377/115021425-3b3fa880-9ebc-11eb-883d-1a3ca41b31d2.png)
+
+Here is [a screenshot on a small screen](https://user-images.githubusercontent.com/715377/115021424-3a0e7b80-9ebc-11eb-83ac-a939d936e50b.png)
+
+You can see that the inner element is always visible on all screens, and centered
+
+
 ### component
 
 They are listed in the "+" menu, e.g. "interactive map" component
 
-## Advanced
+## For developers
 
 ### Unifile service
 
