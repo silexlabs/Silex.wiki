@@ -10,7 +10,7 @@ Note that the free instance provided by Silex Labs is "basic", you can enhance a
 
 ### Desktop version / offline version
 
-Silex has a "desktop" or "offline" version you can download and install on your computer. It is in beta, [available here](https://github.com/silexlabs/Silex/releases)
+Silex has a "desktop" or "offline" version you can download and install on your computer. It is in beta, [available here](https://github.com/silexlabs/silex-desktop/releases)
 
 ### Publication
 
