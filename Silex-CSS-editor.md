@@ -68,6 +68,7 @@ You also can target specific elements with the CSS classes which are applied by 
   * `prevent-resizable` to prevent the resize UI in the editor
   * `prevent-draggable` to make the element "not draggable" in the editor
   * `prevent-droppable` to prevent a container to receive new elements in it
+  * `prevent-mobile-style` to prevent mobile styles to apply to the element (you will be able to apply the styles like in desktop mode)
 * context: Silex adds these CSS classes to the body depending on the context, [read this doc for mode details](https://github.com/silexlabs/Silex/wiki/Silex-and-Javascript/#Runtime-vs-in-editor-vs-published)
   * `silex-editor`: in the editor
   * `silex-runtime`: outside the editor (preview and published)
