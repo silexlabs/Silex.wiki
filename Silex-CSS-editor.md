@@ -108,6 +108,7 @@ Then select an element. In the properties you will see a text filed named "CSS c
 When you need to add HTML attributes to the selected element(s), you can write them to this field
 
 ![HTML attributes](https://user-images.githubusercontent.com/715377/109010557-31fe4080-76b0-11eb-8784-d0dda943311d.png)
+![HTML attributes](https://user-images.githubusercontent.com/715377/120101502-aaa8e900-c146-11eb-8deb-3af118e560f2.png)
 
 For example it can be useful to set an [HTML ID (for anchors or else)](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/id), [Aria accessibility attributes](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA), ...
 
