@@ -54,7 +54,7 @@ Remember Silex is open-source, so you can host it yourself and keep your data to
 
 Mobile friendly means that your websites will look good on any device, and will be presented to Google bots as they expect it.
 
-Responsive is a technical term meaning that the website elements size changes with the size of the windows. In the case of Silex this is not completely true: Silex has 2 states (breakpoints), which are "mobile" and "not mobile". The websites scale as a whole when the window width is too small, not every element resizes independently. This keeps Silex sites always pixel perfect. [See how Silex websites are scaled here](http://www.responsize.org/?url=https://www.silex.me)
+Responsive is a technical term meaning that the website elements size changes with the size of the windows. In the case of Silex this is not completely true: Silex has 2 states (breakpoints), which are "mobile" and "desktop". The websites scale as a whole when the window width is too small, not every element resizes independently. This keeps Silex sites always pixel perfect. [See how Silex websites are scaled here](http://www.responsize.org/?url=https://www.silex.me)
 
 ### Why am I routed to GitHub when I select the help menu? I want to ask a question, but I don't want to have to log into GitHub. 
 
