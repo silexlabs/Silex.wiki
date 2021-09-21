@@ -49,5 +49,7 @@ This term means a "storage" displayed in the file explorer, where you can save o
 
 ### Hosting provider
 
-This means an "option" to publish your website, which is displayed in the list when you publish your website, e.g. "Github Pages". Read more about [[Silex for hosting providers]].
+A hosting provider in Silex is like a "folder" where users can publish the website to make it live on the web. So it is a server or a hosting service.
+
+Hosting providers are presented to the user as an option in the dropdown list when you click "publish", e.g. "Github Pages". Read more about [[Silex for hosting providers]].
 
