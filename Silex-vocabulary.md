@@ -33,9 +33,11 @@ Here is [a screenshot on a small screen](https://user-images.githubusercontent.c
 You can see that the inner element is always visible on all screens, and centered
 
 
-### component
+### Component
 
 They are listed in the "+" menu, e.g. "interactive map" component
+
+Developers can add components to a Silex instance, read [[Create Silex components]]
 
 ## For developers
 
