@@ -75,6 +75,8 @@ See [[Silex Editor API]] for more info on this topic
 
 Usually you will want to customize Silex backend in order to add "cloud services" or "unifile services" which give your users the ability to read/write their site and assets from/to your servers. Or you may want your users to publish to your servers. Please read more about this in the page [[Silex for hosting providers]].
 
+Also you can add code to Silex server app which is a nodejs app and has many hooks. Unfortunately this is not documented yet, please ask the forum and help make a doc. In order to get you started, you can look at [the stastic project](https://github.com/lexoyo/stastic-designer/tree/master/server) which [add routes](https://github.com/lexoyo/stastic-designer/blob/master/server/web.js#L48), loads custom script on the front end etc.
+
 ## Submit your code
 
 ### Issue to discuss the feature and implementation
