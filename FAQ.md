@@ -56,7 +56,7 @@ Mobile friendly means that your websites will look good on any device, and will 
 
 Responsive is a technical term meaning that the website elements size changes with the size of the windows. In the case of Silex this is not completely true: Silex has 2 states (breakpoints), which are "mobile" and "desktop". The websites scale as a whole when the window width is too small, not every element resizes independently. This keeps Silex sites always pixel perfect. [See how Silex websites are scaled here](http://www.responsize.org/?url=https://www.silex.me)
 
-### Why am I routed to GitHub when I select the help menu? I want to ask a question, but I don't want to have to log into GitHub. 
+### Why am I directed to GitHub when I select the help menu? I want to ask a question, but I don't want to have to log into GitHub. 
 
 If you don't want to ask a question on GitHub, you can ask on [Twitter](https://twitter.com/silexlabs) or 
 [Facebook](https://www.facebook.com/silexlabs) or even email us at contact[at]silexlabs[dot]org.
@@ -64,9 +64,9 @@ If you don't want to ask a question on GitHub, you can ask on [Twitter](https://
 ### Will you sell my personal information or the information of my site visitors? 
 
 Never!
-We don't have your data anyway, it is stored in your account and served by your hosting company or server. The websites created with silex do not send or receive any data from us.
+We don't have your data anyway, it is stored in your account (ftp, github, dropbox, owncloud...) and served by your hosting company or server. The websites created with silex do not send or receive any data from us, it is easy to make sure it does not as you have all the files and you can host them anywhere.
 
-### Why is Silex so crude compared to other web page/site building tools? ﻿
+### Why is Silex so "crude" compared to other web page/site building tools? ﻿
 
 Silex is developed by its users. We are a team of volunteers, giving our time and energy freely, so the Silex Website Builder has fewer features than commercial web development tools. In addition to its price (FREE), and its customizability, Silex allows you to roll up your sleeves, and start to learn web design standards and understand code.
 
@@ -122,3 +122,14 @@ This is an error which ocures when you try to open a published website for editi
 
 
 Sections are useful to have things centered in the website and always visible whaterver size your window. See [the FAQ about sections](https://github.com/silexlabs/Silex/wiki/Silex-vocabulary#section)
+
+### Integration of Silex with php project
+
+> It is possible to use only the client part of web editor and integrate the other functions into my own code (e.g. Symfony/php project)?
+
+Silex is made to interact with other applications through these ways:
+
+1. [Hosting provider](https://github.com/silexlabs/Silex/wiki/Silex-vocabulary#hosting-provider)
+2. [Cloud services](https://github.com/silexlabs/Silex/wiki/Silex-vocabulary#cloud-services) - Developers can add a custom cloud service to host the users files, which make Silex behave like a classic website builder - no login to third party service. Please [read this doc for more info](https://github.com/silexlabs/Silex/wiki/Silex-for-hosting-providers)
+3. [Components](https://github.com/silexlabs/Silex/wiki/Silex-vocabulary#component) or the [HTML box](https://github.com/silexlabs/Silex/wiki/editor-ui#html) which lets you embed any HTML/JS/CSS code
+4. Add features to the front end and back end thanks to [Silex APIs](https://github.com/silexlabs/Silex/wiki/Silex-Developer-Guide#the-3-apis-of-silex)
