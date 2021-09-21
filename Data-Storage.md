@@ -2,7 +2,7 @@ Silex uses online "drives" (or cloud services) to store your files. This is a wa
 
 So when you want to open a website, save it, or insert an image, Silex will ask you for permission to access one of your accounts.
 
-There is a way for developers to host an instance of Silex with a "custom service" so that the users will not need to have a third party account and will simply store their files on a provided service (as it usually happens in other proprietary website builders, you just save your work there). Please [read this doc for more info](https://github.com/silexlabs/Silex/wiki/Silex-for-hosting-providers).
+Developers can add custom data storage or cloud services to host the users files - e.g. to avoid the need to have a third party account and will simply store their files on a provided service (as it usually happens in other proprietary website builders, you just save your work there). Please [read this doc for more info](https://github.com/silexlabs/Silex/wiki/Silex-for-hosting-providers).
 
 ## Github
 
