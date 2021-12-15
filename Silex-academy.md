@@ -11,6 +11,8 @@ Context
 
 [[Silex vocabulary]]
 
+[[Getting Started With Silex Website Builder]]
+
 [Silex UI](https://github.com/silexlabs/Silex/wiki/editor-ui)
 
 File browser
