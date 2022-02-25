@@ -246,6 +246,8 @@ In the parameters you can change the button colors and the side panel's backgrou
 
 ![Hamburger menu custom design](https://user-images.githubusercontent.com/715377/155700735-e728de30-1b92-4985-a8aa-88abe73f85f7.png)
 
+> Pro tip: if you remove the background color, the side panel's background will be transparent
+
 To change the links appearance / design, just do the same as for any element, select it and open the [Style manager](https://github.com/silexlabs/Silex/wiki/editor-ui#style-manager), select the links styles (
 ![Button for links styles](https://user-images.githubusercontent.com/715377/155701538-75f7fee6-b1b1-4b87-adf9-55d44338a6da.png)
 ) and change the properties - color, line height... You can also edit the hover style in this same editor :
