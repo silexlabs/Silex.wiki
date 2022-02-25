@@ -252,6 +252,7 @@ To change the links appearance / design, just do the same as for any element, se
 
 ![Edit hover style](https://user-images.githubusercontent.com/715377/155701729-ef9586ca-9fc0-4651-af70-805c7f9beabd.png)
 
+[Back to Top](#table-of-contents) 
 
 ### <h3 id="live-map">Live Map</h3>
 
