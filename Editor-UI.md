@@ -223,10 +223,12 @@ There are three input fields included that allow users to customize the titles a
 
 The hamburger menu component is a button you add to your website, when clicked it opens a panel on the side, which contains links.
 
-In the preview, when you click the button, the hamburger's side panel slides in: 
+In the preview, when you click the button, the hamburger's side panel slides in:
+
 ![The hamburger's side panel](https://user-images.githubusercontent.com/715377/155699392-368a68c1-f8a6-4eda-b4c1-983f04dca9bc.png)
 
-Here is how it looks on mobile: 
+Here is how it looks on mobile:
+
 ![The hamburger's side panel on mobile](https://user-images.githubusercontent.com/715377/155699328-95b57573-377a-4aa0-ad43-b4d1857942ef.png)
 
 #### How to use the hamburger component
@@ -241,7 +243,14 @@ Here is how it looks on mobile:
 In the parameters you can change the button colors and the side panel's background color, for example:
 
 ![The hamburger menu parameters](https://user-images.githubusercontent.com/715377/155700721-94f60e76-5e4e-4175-8231-89b9a237d7b4.png)
+
 ![Hamburger menu custom design](https://user-images.githubusercontent.com/715377/155700735-e728de30-1b92-4985-a8aa-88abe73f85f7.png)
+
+To change the links appearance / design, just do the same as for any element, select it and open the [Style manager](https://github.com/silexlabs/Silex/wiki/editor-ui#style-manager), select the links styles (
+![Button for links styles](https://user-images.githubusercontent.com/715377/155701538-75f7fee6-b1b1-4b87-adf9-55d44338a6da.png)
+) and change the properties - color, line height... You can also edit the hover style in this same editor :
+
+![Edit hover style](https://user-images.githubusercontent.com/715377/155701729-ef9586ca-9fc0-4651-af70-805c7f9beabd.png)
 
 
 ### <h3 id="live-map">Live Map</h3>
