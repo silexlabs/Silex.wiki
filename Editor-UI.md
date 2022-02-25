@@ -159,6 +159,7 @@ Components can be added using the "+" menu bar. They have [properties](#properti
 
 Here are the available components:
 * [Contact Form](#contact-form)
+* [Hamburger menu](#hamburger-menu)
 * [Live Map](#live-map)
 * [Share Bar](#share-bar)
 * [Slideshow](#slideshow)
@@ -166,7 +167,7 @@ Here are the available components:
 
 
 
-### <h3 id="technical-overview">5.1.1 Technical overview of Silex components</h3> 
+### <h3 id="technical-overview">Technical overview of Silex components</h3> 
 
 In Silex, components are made of two files:
 * a template file (.ejs) which contains HTML code (it may include Javascript and CSS)
@@ -179,7 +180,7 @@ Silex uses [Prodotype](https://github.com/lexoyo/Prodotype) to compile the compo
 
 
 
-### <h3 id="contact-form">5.2 Contact Form</h3>
+### <h3 id="contact-form">Contact Form</h3>
 
 This is a form which let your visitors get in touch with you.
 
@@ -218,8 +219,32 @@ There are three input fields included that allow users to customize the titles a
 ****
 [Back to Top](#table-of-contents) 
 
+### <h3 id="hamburger-menu">Hamburger menu</h3>
 
-### <h3 id="live-map">5.3 Live Map</h3>
+The hamburger menu component is a button you add to your website, when clicked it opens a panel on the side, which contains links.
+
+In the preview, when you click the button, the hamburger's side panel slides in: 
+![The hamburger's side panel](https://user-images.githubusercontent.com/715377/155699392-368a68c1-f8a6-4eda-b4c1-983f04dca9bc.png)
+
+Here is how it looks on mobile: 
+![The hamburger's side panel on mobile](https://user-images.githubusercontent.com/715377/155699328-95b57573-377a-4aa0-ad43-b4d1857942ef.png)
+
+#### How to use the hamburger component
+
+1. Open the "+" menu
+1. Click "Hamburger menu" to create a button on the stage (![The hamburger's button](https://user-images.githubusercontent.com/715377/155698822-a2e0288b-5291-4717-8296-02f39895b8be.png))
+1. Double click this new button to open its parameters on the right panel
+1. click the "+" button in the parameters to add links
+
+#### Design the menu
+
+In the parameters you can change the button colors and the side panel's background color, for example:
+
+![The hamburger menu parameters](https://user-images.githubusercontent.com/715377/155700721-94f60e76-5e4e-4175-8231-89b9a237d7b4.png)
+![Hamburger menu custom design](https://user-images.githubusercontent.com/715377/155700735-e728de30-1b92-4985-a8aa-88abe73f85f7.png)
+
+
+### <h3 id="live-map">Live Map</h3>
 
 This component is based on the great [OpenLayer project](https://openlayers.org/) by [OpenStreetMap](http://www.openstreetmap.org/).
 
@@ -263,7 +288,7 @@ The OSM map will appear in the component block on the Silex page that is being e
 [Back to Top](#table-of-contents) 
 
 
-### <h3 id="share-bar">5.4 Share Bar</h3>
+### <h3 id="share-bar">Share Bar</h3>
 
 This component is based on the awesome project [Simple Sharing Buttons Generator](https://simplesharingbuttons.com/#info)
 
@@ -283,7 +308,7 @@ This component is based on the awesome project [Simple Sharing Buttons Generator
 
 [Back to Top](#table-of-contents) 
 
-### <h3 id="slideshow">5.5 Slideshow</h3>
+### <h3 id="slideshow">Slideshow</h3>
 
 This component lets you display pictures with captions. It has many parameters to play with.
 
@@ -305,7 +330,7 @@ It is based on the great [Unslider project](http://idiot.github.io/unslider/)
 
 [Back to Top](#table-of-contents) 
 
-### <h3 id="skill-bar">5.6 Skill Bar</h3>
+### <h3 id="skill-bar">Skill Bar</h3>
 
 A skill bar is often used in online CV's/resumes to display your skills in different subjects: HTML. 90%. CSS. 80%. JavaScript. 65%. PHP. 60% ...
 
