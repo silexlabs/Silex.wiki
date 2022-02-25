@@ -238,7 +238,7 @@ Here is how it looks on mobile:
 1. Double click this new button to open its parameters on the right panel
 1. click the "+" button in the parameters to add links
 
-#### Design the menu
+#### Hamburger menu design
 
 In the parameters you can change the button colors and the side panel's background color, for example:
 
