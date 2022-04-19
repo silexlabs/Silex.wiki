@@ -761,3 +761,38 @@ Use the up/down arrows just like you do to move sections:
 
 
 [Back to Top](#table-of-contents)
+
+### <h3 id="details-cards">Details cards widget</h3>
+
+#### About this widget
+
+Here is a widget to create cards which are "foldable", i.e. they have open and closed states.
+
+Here is an example of a closed "details card": 
+
+![a closed "details card"](https://user-images.githubusercontent.com/715377/163976755-51292b82-442e-4166-8d4f-c3bfd0c9ae9f.png)
+
+And here is the same card open:
+
+![an open "details card"](https://user-images.githubusercontent.com/715377/163976895-09aeb0d2-7a9a-43d4-be29-0c33c7f098a2.png)
+
+#### How to
+
+Drop a container in your website and change its tag name to `DETAILS`:
+![tag name setting](https://user-images.githubusercontent.com/715377/163977353-5bbf3548-2f4d-445a-8dac-5d7b03fa845b.png)
+
+In the container properties, write `open` - this is to make it open while we are designing
+
+![Screenshot from 2022-04-19 11-49-01](https://user-images.githubusercontent.com/715377/163977603-99953768-e88e-4fc2-8703-1a609bdd3b8f.png)
+
+Inside this container you can add any content you want to the card, it will be hidden when the user clicks on the "details" header
+
+#### Customize the "details" header
+
+Here is the default "details" header: 
+![widget header](https://user-images.githubusercontent.com/715377/163977915-bfbed441-3041-40f2-ba68-2062f2d08e0d.png)
+
+
+In order to change this header, simply drag a new element in the card and set its tag name to `SUMMARY`. This element will then replace the default header
+
+[Back to Top](#table-of-contents)
