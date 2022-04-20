@@ -795,4 +795,27 @@ Here is the default "details" header:
 
 In order to change this header, simply drag a new element in the card and set its tag name to `SUMMARY`. This element will then replace the default header
 
+#### Animated arrow to show the open state
+
+In the custom "details" header, add an arrow somewhere and add the css class `details-rotate` to it, like this:
+
+![an arrow with the css class "details-rotate"](https://user-images.githubusercontent.com/715377/164224993-dba11bbd-2f77-4511-88b2-16933c4a3500.png)
+
+Then paste this CSS code in the CSS editor
+
+```css
+details .details-rotate {
+    transition: transform .25s ease;
+}
+details:not([open]) .details-rotate {
+    transform: rotate(180deg);
+}
+```
+
+This will rotate the arrow when the details widget opens / closes
+
+![The details widget with custom summary and animated arrow](https://user-images.githubusercontent.com/715377/164226214-5281d58b-bac3-409a-b435-7bd8bc3018a9.png)
+![The details widget with custom summary and animated arrow](https://user-images.githubusercontent.com/715377/164226281-5a694f18-7388-476f-903b-08d522febd1a.png)
+
+
 [Back to Top](#table-of-contents)
