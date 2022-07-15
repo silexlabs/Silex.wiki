@@ -143,7 +143,7 @@ Open http://localhost:6805/ and you are ready!
 The default env vars can be overriden using the `-e` option in docker run, see the [section about env vars](#environment-variables)
 
 ```
-$ docker run -p 6805:6805 -t silex-image -e ENABLE_FTP=true -e ENABLE_SFTP=true
+$ docker run -p 6805:6805 -t -e ENABLE_FS=true -e FS_ROOT=/ -e GITHUB_CLIENT_ID=false silex-image
 ```
 
 #### local installation on linux or macos or cloud9
