@@ -249,6 +249,7 @@ Here are the env vars:
 * `SILEX_SSL_CERTIFICATE`, optional (see ssl section bellow), [used here in this source file](https://github.com/silexlabs/Silex/blob/develop/dist/server/SslRouter.js)
 * `SILEX_FORCE_HTTPS_TRUST_XFP_HEADER`: optional, useful only if `SILEX_FORCE_HTTPS` is true, [see the param `trustXFPHeader` in this doc](https://www.npmjs.com/package/express-force-ssl)
 * `SILEX_SESSION_SECRET`, optional, session secret, [see the cookie-session module for more info](https://www.npmjs.com/package/cookie-session) (used [in this source file](https://github.com/silexlabs/Silex/blob/ac84e17154baf5c2bd7c8225e967ce09403959a7/dist/server/SilexServer.js))
+* `SILEX_BEAUTIFY_EDITABLE`: optional, ensure that Silex saves the HTML page and JSON data in a human readable format. This is especially useful if you work with git and several people are working on the same website at the same time, so that git can merge the files.
 * `SILEX_DEBUG`, optional, default: `false`, when `true` this will enable the service "www" (storage on the local server in `www/`) with login `admin` and pass `admin`
 * `GITHUB_CLIENT_ID` and `GITHUB_CLIENT_SECRET`: optional, to activate github service, you need to create a github app to get these info ([create a github app](https://github.com/settings/applications/new) to get those)
 * `DROPBOX_CLIENT_ID` and `DROPBOX_CLIENT_SECRET`: optional, this will activate Dropbox service, you need to create a Dropbox app on developers.dropbox.com
