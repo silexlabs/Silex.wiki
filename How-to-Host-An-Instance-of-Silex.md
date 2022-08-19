@@ -244,6 +244,7 @@ Here are the env vars:
 * `SERVER_URL` base URL of your Silex instance, passed to OAuth services like github si they can come back to you with a token
 * `PORT`, optional, default: 6805, [used here in the code](https://github.com/silexlabs/Silex/blob/develop/dist/server/SilexServer.js#L95)
 * `SSL_PORT`, optional, default: to 443, [used here in the code](https://github.com/silexlabs/Silex/blob/develop/dist/server/SslRouter.js#L36)
+* `SILEX_PATH`, optional, default is '', useful if you serve Silex in a folder - not at the root of the domain, this will be added to `SERVER_URL` and cloud explorer paths automatically
 * `SILEX_FORCE_HTTPS`, optional [used here in the code](https://github.com/silexlabs/Silex/blob/develop/dist/server/SslRouter.js#L9) to force https/ssl (default is `false`)
 * `SILEX_SSL_PRIVATE_KEY`, optional (see ssl section bellow), [used here in this source file](https://github.com/silexlabs/Silex/blob/develop/dist/server/SslRouter.js)
 * `SILEX_SSL_CERTIFICATE`, optional (see ssl section bellow), [used here in this source file](https://github.com/silexlabs/Silex/blob/develop/dist/server/SslRouter.js)
