@@ -133,3 +133,17 @@ Silex is made to interact with other applications through these ways:
 2. [Cloud services](https://github.com/silexlabs/Silex/wiki/Silex-vocabulary#cloud-services) - Developers can add a custom cloud service to host the users files, which make Silex behave like a classic website builder - no login to third party service. Please [read this doc for more info](https://github.com/silexlabs/Silex/wiki/Silex-for-hosting-providers)
 3. [Components](https://github.com/silexlabs/Silex/wiki/Silex-vocabulary#component) or the [HTML box](https://github.com/silexlabs/Silex/wiki/editor-ui#html) which lets you embed any HTML/JS/CSS code
 4. Add features to the front end and back end thanks to [Silex APIs](https://github.com/silexlabs/Silex/wiki/Silex-Developer-Guide#the-3-apis-of-silex)
+
+### Integration in my product
+
+> I am interested in a whitelabel drag and drop builder to integrate with my product. My users should be able to create small websites with custom components from inside my product
+
+Silex is made to be integrated and customized so technically it is possible. But I don't think Silex is the right tool for this kind of jobs, because it is more of a Webflow than a Wix, so people need to learn it in order to use it.
+
+Please take a look at these tools:
+
+* [GrapesJs](https://grapesjs.com/)
+* [Grapesjs gramateria](https://github.com/ronaldaug/gramateria)
+* [Grapesjs destack](https://github.com/LiveDuo/destack)
+* [grapesjs desktop](https://github.com/niutech/grapesjs-desktop)
+* [paperbits](https://paperbits.io/)
