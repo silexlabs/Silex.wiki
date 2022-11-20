@@ -147,3 +147,15 @@ Please take a look at these tools:
 * [Grapesjs destack](https://github.com/LiveDuo/destack)
 * [grapesjs desktop](https://github.com/niutech/grapesjs-desktop)
 * [paperbits](https://paperbits.io/)
+
+### About white labeling
+
+> Is it possible to remove this logo and change the links from the editor?
+> [From this issue](https://github.com/silexlabs/Silex/issues/1199)
+
+Yes it is possible
+
+[Here is an example for the logo](https://github.com/lexoyo/stastic-designer/blob/master/client/index.pug)
+
+Every element of silex is customizable, check [Silex Developer Guide](https://github.com/silexlabs/Silex/wiki/Silex-Developer-Guide) for more info 
+
