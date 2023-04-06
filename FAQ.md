@@ -147,6 +147,7 @@ Please take a look at these tools:
 * [Grapesjs destack](https://github.com/LiveDuo/destack)
 * [grapesjs desktop](https://github.com/niutech/grapesjs-desktop)
 * [paperbits](https://paperbits.io/)
+* [vvveb](https://github.com/givanz/VvvebJs)
 
 ### About white labeling
 
