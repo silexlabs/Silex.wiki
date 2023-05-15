@@ -148,6 +148,7 @@ Please take a look at these tools:
 * [grapesjs desktop](https://github.com/niutech/grapesjs-desktop)
 * [paperbits](https://paperbits.io/)
 * [vvveb](https://github.com/givanz/VvvebJs)
+* [Webstudio](https://webstudio.is/)
 
 ### About white labeling
 
