@@ -138,7 +138,7 @@ Silex is made to interact with other applications through these ways:
 
 > I am interested in a whitelabel drag and drop builder to integrate with my product. My users should be able to create small websites with custom components from inside my product
 
-Silex is made to be [integrated and customized](https://github.com/silexlabs/Silex/wiki/Silex-for-hosting-providers) so technically it is possible. Also Silex has a double lisence in order to make it possible legally. But I don't think Silex is the right tool in the specific use case you describe, because it is more of a Webflow than a Wix, so people need to learn it in order to use it. It is not intended for general public but for makers who are willing to learn new skills, i.e. webdesign.
+Silex is made to be [integrated and customized](https://github.com/silexlabs/Silex/wiki/Silex-for-hosting-providers) so technically it is possible. The licence allows it too. But I don't think Silex is the right tool in the specific use case you describe, because it is more of a Webflow than a Wix, so people need to learn it in order to use it. It is not intended for general public but for makers who are willing to learn new skills, i.e. webdesign.
 
 Please take a look at these tools:
 
