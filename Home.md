@@ -1,4 +1,4 @@
-[This wiki is slowly movinge to Silex v3 docs](https://docs.silex.me/)
+## [This wiki is slowly movinge to Silex v3 docs](https://docs.silex.me/)
 
 <p align="center"><img src="https://user-images.githubusercontent.com/715377/39317117-1c71742c-497b-11e8-97c7-cebbae558dc7.png" alt="Silex Logo"/></p>
 
