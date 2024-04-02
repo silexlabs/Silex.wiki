@@ -1,1 +1,1 @@
-This page has [moved to the new Silex v3 documentation](https://docs.silex.me/en/user/faq)
+## This page has [moved to the new Silex v3 documentation](https://docs.silex.me/en/user/faq)
