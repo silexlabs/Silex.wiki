@@ -1,4 +1,12 @@
-> ⚠️ **This page is obsolete:** It concerns Silex v2. Please read [Silex v3 "Getting started with self hosting" docs](https://docs.silex.me/en/dev/run)
+<hr>
+
+# This wiki is obsolete, it concerns Silex v2
+
+> ⚠️ WARNING: Support for Silex v2 has stopped.
+> 
+> Please read [Silex v3 "Getting started with self hosting" docs](https://docs.silex.me/en/dev/run)
+
+<hr>
 
 This page explain how to run Silex yourself, in these contexts:
 
