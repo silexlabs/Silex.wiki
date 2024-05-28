@@ -1,3 +1,19 @@
+<hr>
+
+# This wiki is obsolete, it concerns Silex v2
+
+> ⚠️ WARNING: Support for Silex v2 has stopped.
+> 
+> [Go to Silex v3 documentation instead](https://short.silex.me/docs),
+>
+> [Try Silex v3 here](https://short.silex.me/v3),
+>
+> [Read about it](https://short.silex.me/blog),
+>
+> [Subscribe to the newsletter](https://short.silex.me/news_en) (En [francais ici](https://short.silex.me/news_fr)
+
+<hr>
+
 # Main Silex contributors
 
 Feel free to congratulate each one of these exceptional people, and also to hire them for challenging missions in their field of expertise.
