@@ -1,4 +1,8 @@
-## This wiki is slowly [moving to Silex v3 docs](https://docs.silex.me/)
+<hr>
+
+# This wiki is obsolete, it concerns Silex v2, [go to Silex v3 documentation instead](https://docs.silex.me/)
+
+<hr>
 
 <p align="center"><img src="https://user-images.githubusercontent.com/715377/39317117-1c71742c-497b-11e8-97c7-cebbae558dc7.png" alt="Silex Logo"/></p>
 
