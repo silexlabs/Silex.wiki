@@ -1,3 +1,19 @@
+<hr>
+
+# This wiki is obsolete, it concerns Silex v2
+
+> ⚠️ WARNING: Support for Silex v2 has stopped.
+> 
+> [Go to Silex v3 documentation instead](https://short.silex.me/docs),
+>
+> [Try Silex v3 here](https://short.silex.me/v3),
+>
+> [Read about it](https://short.silex.me/blog),
+>
+> [Subscribe to the newsletter](https://short.silex.me/news_en) (En [francais ici](https://short.silex.me/news_fr)
+
+<hr>
+
 Silex uses online "drives" (or cloud services) for [data storage](data-storage).
 
 Contributing to someone else's website is easy with Silex+Github. Here are the steps you need to follow to contribute to the [Silex website](http://www.silex.me/) project.
