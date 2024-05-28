@@ -1,3 +1,5 @@
+> ⚠️ **This page is obsolete:** It concerns Silex v2. Please read [Silex v3 "Getting started with self hosting" docs](https://docs.silex.me/en/dev/run)
+
 This page explain how to run Silex yourself, in these contexts:
 
 * on a server
