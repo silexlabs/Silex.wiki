@@ -4,13 +4,13 @@
 
 > ⚠️ WARNING: Support for Silex v2 has stopped.
 > 
-> [Go to Silex v3 documentation instead](https://docs.silex.me/),
+> [Go to Silex v3 documentation instead](https://short.silex.me/docs),
 >
-> [Try Silex v3 here](https://v3.silex.me/),
+> [Try Silex v3 here](https://short.silex.me/v3),
 >
-> [Read about it](https://www.silexlabs.org/tag/v3/),
+> [Read about it](https://short.silex.me/blog),
 >
-> [Subscribe to the newsletter](https://mail-list.silexlabs.org/subscription/cemnfkaVrK?locale=en-US&source=silex.me)
+> [Subscribe to the newsletter](https://short.silex.me/news_en) (En [francais ici](https://short.silex.me/news_fr)
 
 <hr>
 
