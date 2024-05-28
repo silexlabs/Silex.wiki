@@ -1,6 +1,6 @@
 <hr>
 
-# This wiki is obsolete, it concerns Silex v2
+## This wiki is obsolete, it concerns Silex v2
 
 > ⚠️ WARNING: Support for Silex v2 has stopped.
 > 
