@@ -1,3 +1,5 @@
+> ⚠️ **This page is obsolete:** It concerns Silex v2. Please read [Silex v3 "Getting started with self hosting" docs](https://docs.silex.me/en/dev/run) and [Silex v3 "Connect Silex with your data storage and website hosting services"](https://docs.silex.me/en/dev/connect)
+
 > Here is [the code which is explained in this page](https://github.com/silexlabs/custom-silex-infra)
 
 The idea behind integrating Silex with your infrastructure is to customize how files are store in Silex:
