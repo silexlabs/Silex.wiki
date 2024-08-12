@@ -10,7 +10,7 @@
 >
 > [Read about it](https://short.silex.me/blog),
 >
-> [Subscribe to the newsletter](https://short.silex.me/news_en) (En [francais ici](https://short.silex.me/news_fr)
+> [Subscribe to the newsletter](https://short.silex.me/news_en) (En [francais ici](https://short.silex.me/news_fr))
 
 <hr>
 
